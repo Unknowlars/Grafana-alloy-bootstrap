@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: software-inventory-demo
+    type: file
+    options:
+      path: /generated

@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 30s
+
+scrape_configs:
+  - job_name: software-inventory-demo
+    # job/instance come from the generated file (one file holds all fake hosts)
+    honor_labels: true
+    metrics_path: /metrics.txt
+    fallback_scrape_protocol: PrometheusText0.0.4
+    static_configs:
+      - targets: ["metrics:8000"]

@@ -1,0 +1,4 @@
+# Generated on every "docker compose up"
+generated/
+# Raw harvest output describes the machine running Docker - never commit it
+data/*.raw.prom

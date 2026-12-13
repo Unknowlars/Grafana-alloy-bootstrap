@@ -47,7 +47,9 @@ EOL_RETRIES=3             # number of curl retries per product
 
 # --- Setup ---
 mkdir -p "$TEXTFILE_COLLECTOR_DIR"
-TMP_OUTPUT_FILE=$(mktemp)
+# Temp file lives in the collector dir so the final mv is atomic (same filesystem).
+# The textfile collector only reads *.prom, so it never sees the dot-file.
+TMP_OUTPUT_FILE=$(mktemp "$TEXTFILE_COLLECTOR_DIR/.linux_inventory.XXXXXX")
 TMP_EOL_FILE=$(mktemp)
 chmod 644 "$TMP_OUTPUT_FILE" "$TMP_EOL_FILE"
 trap 'rm -f "$TMP_OUTPUT_FILE" "$TMP_EOL_FILE"' EXIT
@@ -218,7 +220,8 @@ TIMEZONE=$(timedatectl 2>/dev/null | awk -F: '/Time zone/ {gsub(/^ +/,"",$2); pr
 # NTP sync status (1=synced, 0=not synced)
 NTP_SYNCED=0
 if command -v timedatectl &>/dev/null; then
-    if timedatectl status 2>/dev/null | grep -qiE '(NTP synchronized|System clock synchronized):\s*yes'; then
+    # here-string, not a pipe: with pipefail, grep -q exiting early can fail the pipeline (SIGPIPE)
+    if grep -qiE '(NTP synchronized|System clock synchronized):\s*yes' <<< "$(timedatectl status 2>/dev/null)"; then
         NTP_SYNCED=1
     fi
 fi
@@ -233,7 +236,7 @@ if command -v firewall-cmd &>/dev/null; then
     fi
 elif command -v ufw &>/dev/null; then
     FIREWALL="ufw"
-    if ufw status 2>/dev/null | grep -q "Status: active"; then
+    if grep -q "Status: active" <<< "$(ufw status 2>/dev/null)"; then
         FIREWALL_ACTIVE=1
     fi
 elif command -v iptables &>/dev/null; then
@@ -447,16 +450,19 @@ elif [[ "$PKG_FAMILY" == "deb" ]]; then
 
     # Build origin/repo lookup from apt-cache policy (best effort, one call)
     declare -A DEB_REPO_MAP
+    # shellcheck disable=SC2046  # word splitting intended: one package name per argument
     while IFS=$'\t' read -r pkg origin; do
         [[ -n "$pkg" ]] && DEB_REPO_MAP["$pkg"]="$origin"
-    done < <(apt-cache policy $(dpkg-query -W -f='${Package}\n' 2>/dev/null) 2>/dev/null | awk '
+    done < <(apt-cache policy $(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\n' 2>/dev/null | awk -F'\t' '$1 ~ /^ii/ {print $2}') 2>/dev/null | awk '
         /^[a-zA-Z0-9]/ { pkg=$1; sub(/:$/,"",pkg) }
         /\*\*\*/ { getline; if ($0 ~ /http/ || $0 ~ /\//) { origin=$2; sub(/^.*\/\//,"",origin); sub(/\/.*/,"",origin); print pkg "\t" origin } }
     ' 2>/dev/null || true)
 
     # SINGLE dpkg-query — all fields in one pass
-    while IFS=$'\t' read -r name version arch size_kb section maintainer summary; do
+    while IFS=$'\t' read -r status name version arch size_kb section maintainer summary; do
         [[ -z "$name" ]] && continue
+        # Only fully installed packages ("ii"); skip removed-but-config-left ("rc") etc.
+        [[ "$status" == ii* ]] || continue
 
         repo="${DEB_REPO_MAP[$name]:-unknown}"
         vendor="$maintainer"
@@ -509,7 +515,7 @@ elif [[ "$PKG_FAMILY" == "deb" ]]; then
             [[ -z "$newest_install" || "$installtime" -gt "$newest_install" ]] && newest_install="$installtime"
         fi
 
-    done < <(dpkg-query -W -f='${Package}\t${Version}\t${Architecture}\t${Installed-Size}\t${Section}\t${Maintainer}\t${binary:Summary}\n' 2>/dev/null) >> "$TMP_OUTPUT_FILE"
+    done < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\t${Version}\t${Architecture}\t${Installed-Size}\t${Section}\t${Maintainer}\t${binary:Summary}\n' 2>/dev/null) >> "$TMP_OUTPUT_FILE"
 fi
 
 
@@ -538,7 +544,8 @@ if [[ "$PKG_MGR" == "dnf" ]]; then
         echo "linux_package_update_available{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((updates_total++)) || true
     done < <(safe_run dnf check-update --quiet | awk 'NF>=3 && $1 !~ /^(Obsoleting|Security:)/ {
-        split($1, a, "."); name=a[1]; arch=a[length(a)];
+        # name.arch — split on the LAST dot only (names like python3.11 contain dots)
+        name=$1; sub(/\.[^.]+$/, "", name); arch=$1; sub(/^.*\./, "", arch);
         print name "\t" $2 "\t" arch
     }') >> "$TMP_OUTPUT_FILE"
 
@@ -551,7 +558,8 @@ if [[ "$PKG_MGR" == "dnf" ]]; then
         echo "linux_package_update_security{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((security_total++)) || true
     done < <(safe_run dnf check-update --security --quiet | awk 'NF>=3 && $1 !~ /^(Obsoleting|Security:)/ {
-        split($1, a, "."); name=a[1]; arch=a[length(a)];
+        # name.arch — split on the LAST dot only (names like python3.11 contain dots)
+        name=$1; sub(/\.[^.]+$/, "", name); arch=$1; sub(/^.*\./, "", arch);
         print name "\t" $2 "\t" arch
     }') >> "$TMP_OUTPUT_FILE"
 
@@ -567,7 +575,7 @@ elif [[ "$PKG_MGR" == "apt" ]]; then
         e_arch=$(prom_escape "$arch")
         echo "linux_package_update_available{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((updates_total++)) || true
-    done < <(apt list --upgradable 2>/dev/null | grep -v "^Listing" | awk -F'[/ ]' '{print $1 "\t" $2 "\t" $3}') >> "$TMP_OUTPUT_FILE"
+    done < <(apt list --upgradable 2>/dev/null | grep -v "^Listing" | awk -F'[/ ]' '{print $1 "\t" $3 "\t" $4}') >> "$TMP_OUTPUT_FILE"
 
     # Security updates (from -security repos)
     while IFS=$'\t' read -r name new_version arch; do
@@ -577,7 +585,7 @@ elif [[ "$PKG_MGR" == "apt" ]]; then
         e_arch=$(prom_escape "$arch")
         echo "linux_package_update_security{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((security_total++)) || true
-    done < <(apt list --upgradable 2>/dev/null | grep -i "\-security" | awk -F'[/ ]' '{print $1 "\t" $2 "\t" $3}') >> "$TMP_OUTPUT_FILE"
+    done < <(apt list --upgradable 2>/dev/null | grep -i "\-security" | awk -F'[/ ]' '{print $1 "\t" $3 "\t" $4}') >> "$TMP_OUTPUT_FILE"
 
 elif [[ "$PKG_MGR" == "zypper" ]]; then
     while IFS='|' read -r _ name _ new_version arch _; do
@@ -694,8 +702,9 @@ if command -v openssl &>/dev/null; then
 
         # Scan common certificate directories for real certificates
         while IFS= read -r cert_file; do
-            # Skip CA bundles, symlinks, and trust stores to avoid noise
-            [[ -L "$cert_file" ]] && continue
+            # Skip CA bundles, symlinks, and trust stores to avoid noise.
+            # Exception: Let's Encrypt live/*/cert.pem are always symlinks into archive/.
+            [[ -L "$cert_file" && "$cert_file" != /etc/letsencrypt/live/* ]] && continue
             [[ "$cert_file" == */ca-certificates* ]] && continue
             [[ "$cert_file" == */ca-bundle* ]] && continue
             [[ "$cert_file" == */trust/* ]] && continue
@@ -714,15 +723,18 @@ if command -v openssl &>/dev/null; then
             echo "linux_ssl_certificate_expiry_days{path=\"$(prom_escape "$cert_file")\",subject=\"$(prom_escape "$subject")\",issuer=\"$(prom_escape "$issuer")\"} $days_remaining"
             ((cert_count++)) || true
 
-        done < <(find /etc/ssl/certs /etc/ssl/private \
-                      /etc/pki/tls/certs /etc/pki/tls/private \
-                      /etc/letsencrypt/live \
-                      /etc/nginx/ssl /etc/apache2/ssl /etc/httpd/ssl \
-                      /etc/haproxy/ssl /etc/haproxy/certs \
-                      /opt/certs /etc/certs \
-                      -maxdepth 3 -type f \
-                      \( -name "*.pem" -o -name "*.crt" -o -name "*.cer" \) \
-                      2>/dev/null | head -100)  # cap at 100 to avoid runaway scans
+        done < <({
+                    find /etc/ssl/certs /etc/ssl/private \
+                         /etc/pki/tls/certs /etc/pki/tls/private \
+                         /etc/nginx/ssl /etc/apache2/ssl /etc/httpd/ssl \
+                         /etc/haproxy/ssl /etc/haproxy/certs \
+                         /opt/certs /etc/certs \
+                         -maxdepth 3 -type f \
+                         \( -name "*.pem" -o -name "*.crt" -o -name "*.cer" \) \
+                         2>/dev/null || true   # missing dirs make find exit 1; set -e applies here too
+                    # Let's Encrypt: follow symlinks, leaf cert only (skip chain/fullchain duplicates)
+                    find -L /etc/letsencrypt/live -maxdepth 2 -name cert.pem 2>/dev/null || true
+                 } | head -100)  # cap at 100 to avoid runaway scans
 
         echo ""
         echo "# HELP linux_ssl_certificates_total Number of SSL certificates scanned."
@@ -825,7 +837,7 @@ fi
 # Checks installed software against the endoflife.date lifecycle database.
 # Requires: jq (gracefully skipped if missing).
 #
-# AUTO-MATCH MODE (when eol-full.json exists — pushed by Ansible):
+# AUTO-MATCH MODE (when eol-full.json exists — downloaded automatically, refreshed weekly):
 #   1. Reads ALL ~430 products from the v1 full API dump
 #   2. Scans every installed package (rpm -qa / dpkg -l)
 #   3. Automatically matches installed packages → EOL products
@@ -873,9 +885,9 @@ check_eol() {
             [[ -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
         done < <(rpm -qa --qf '%{NAME}\t%{VERSION}\n')
     elif [[ "$PKG_FAMILY" == "deb" ]]; then
-        while IFS=$'\t' read -r pkg ver; do
-            [[ -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
-        done < <(dpkg-query -W -f='${Package}\t${Version}\n' 2>/dev/null)
+        while IFS=$'\t' read -r status pkg ver; do
+            [[ "$status" == ii* && -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
+        done < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\t${Version}\n' 2>/dev/null)
     fi
 
     # =========================================================================
@@ -1414,11 +1426,26 @@ check_eol() {
     } >> "$TMP_EOL_FILE"
 }
 
-# --- Run EOL check in PARALLEL (runs in background while main output finalises) ---
+# --- Refresh the endoflife.date full dump (if missing or older than 7 days) ---
+# Best effort: on any failure the existing file (if any) is kept as-is.
+EOL_DUMP_MAX_AGE=$((7 * 86400))
+if command -v curl &>/dev/null && command -v jq &>/dev/null; then
+    dump_age=$EOL_DUMP_MAX_AGE
+    [[ -f "$EOL_FULL_DUMP" ]] && dump_age=$(( $(date +%s) - $(stat -c %Y "$EOL_FULL_DUMP" 2>/dev/null || echo 0) ))
+    if [[ $dump_age -ge $EOL_DUMP_MAX_AGE ]]; then
+        if curl -sf --max-time 60 -H "Accept: application/json" \
+                "${EOL_API_BASE}/products/full" -o "${EOL_FULL_DUMP}.tmp" 2>/dev/null \
+           && jq -e '.result | length > 0' "${EOL_FULL_DUMP}.tmp" &>/dev/null; then
+            mv "${EOL_FULL_DUMP}.tmp" "$EOL_FULL_DUMP"
+        else
+            rm -f "${EOL_FULL_DUMP}.tmp"
+        fi
+    fi
+fi
+
+# --- Run EOL check in a subshell so a failure there never blocks the inventory ---
 check_eol &
 eol_pid=$!
-
-# --- Wait for the parallel EOL check to finish, then merge its output ---
 wait "$eol_pid" 2>/dev/null || true
 if [[ -s "$TMP_EOL_FILE" ]]; then
     cat "$TMP_EOL_FILE" >> "$TMP_OUTPUT_FILE"
@@ -1427,7 +1454,7 @@ fi
 # --- Final total duration (including EOL) ---
 {
     echo ""
-    echo "# HELP linux_inventory_script_duration_total_seconds Total wall-clock time including parallel EOL checks."
+    echo "# HELP linux_inventory_script_duration_total_seconds Total wall-clock time including EOL checks."
     echo "# TYPE linux_inventory_script_duration_total_seconds gauge"
     echo "linux_inventory_script_duration_total_seconds $SECONDS"
 } >> "$TMP_OUTPUT_FILE"

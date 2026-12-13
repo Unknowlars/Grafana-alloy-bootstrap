@@ -1,0 +1,610 @@
+linux_system_info{os_id="almalinux",os_name="AlmaLinux",os_version="8.10",os_pretty="AlmaLinux 8.10 (Cerulean Leopard)",pkg_manager="dnf"} 1
+linux_installed_package{package="gpg-pubkey",version="ced7258b-6525146f",arch="(none)",repo="unknown",vendor="unknown",group="Public Keys",summary="gpg(AlmaLinux OS 8)",install_epoch="1794679338"} 1
+linux_package_install_time_seconds{package="gpg-pubkey",version="ced7258b-6525146f",arch="(none)"} 1794679338
+linux_package_size_bytes{package="gpg-pubkey",version="ced7258b-6525146f",arch="(none)"} 0
+linux_installed_package{package="crypto-policies",version="20230731-1.git3177e06.el8",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="System-wide crypto policies",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="crypto-policies",version="20230731-1.git3177e06.el8",arch="noarch"} 1794679346
+linux_package_size_bytes{package="crypto-policies",version="20230731-1.git3177e06.el8",arch="noarch"} 73739
+linux_installed_package{package="python3-setuptools-wheel",version="39.2.0-9.el8_10",arch="noarch",repo="unknown",vendor="AlmaLinux",group="Applications/System",summary="The setuptools wheel",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="python3-setuptools-wheel",version="39.2.0-9.el8_10",arch="noarch"} 1794679346
+linux_package_size_bytes{package="python3-setuptools-wheel",version="39.2.0-9.el8_10",arch="noarch"} 345327
+linux_installed_package{package="ncurses-base",version="6.1-10.20180224.el8",arch="noarch",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="Descriptions of common terminals",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="ncurses-base",version="6.1-10.20180224.el8",arch="noarch"} 1794679346
+linux_package_size_bytes{package="ncurses-base",version="6.1-10.20180224.el8",arch="noarch"} 290089
+linux_installed_package{package="dnf-data",version="4.7.0-21.el8_10.alma.1",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Common data and configuration files for DNF",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="dnf-data",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 1794679346
+linux_package_size_bytes{package="dnf-data",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 38760
+linux_installed_package{package="setup",version="2.12.2-9.el8",arch="noarch",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="A set of system configuration and setup files",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="setup",version="2.12.2-9.el8",arch="noarch"} 1794679347
+linux_package_size_bytes{package="setup",version="2.12.2-9.el8",arch="noarch"} 724747
+linux_installed_package{package="basesystem",version="11-5.el8",arch="noarch",repo="unknown",vendor="CloudLinux",group="System Environment/Base",summary="The skeleton package which defines a simple  system",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="basesystem",version="11-5.el8",arch="noarch"} 1794679347
+linux_package_size_bytes{package="basesystem",version="11-5.el8",arch="noarch"} 0
+linux_installed_package{package="libselinux",version="2.9-11.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="SELinux library and simple utilities",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="libselinux",version="2.9-11.el8_10",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="libselinux",version="2.9-11.el8_10",arch="x86_64"} 173176
+linux_installed_package{package="glibc-minimal-langpack",version="2.28-251.el8_10.53",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Minimal language packs for glibc.",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="glibc-minimal-langpack",version="2.28-251.el8_10.53",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="glibc-minimal-langpack",version="2.28-251.el8_10.53",arch="x86_64"} 0
+linux_installed_package{package="glibc",version="2.28-251.el8_10.53",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="The GNU libc libraries",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="glibc",version="2.28-251.el8_10.53",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="glibc",version="2.28-251.el8_10.53",arch="x86_64"} 7020864
+linux_installed_package{package="libsepol",version="2.9-3.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="SELinux binary policy manipulation library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libsepol",version="2.9-3.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libsepol",version="2.9-3.el8",arch="x86_64"} 761592
+linux_installed_package{package="xz-libs",version="5.2.4-4.el8_6",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Libraries for decoding LZMA compression",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="xz-libs",version="5.2.4-4.el8_6",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="xz-libs",version="5.2.4-4.el8_6",arch="x86_64"} 164967
+linux_installed_package{package="libacl",version="2.4.0-1.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Dynamic library for access control list support",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libacl",version="2.4.0-1.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libacl",version="2.4.0-1.el8_10",arch="x86_64"} 46112
+linux_installed_package{package="info",version="6.5-7.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A stand-alone TTY-based reader for GNU texinfo documentation",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="info",version="6.5-7.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="info",version="6.5-7.el8",arch="x86_64"} 386466
+linux_installed_package{package="libcap",version="2.48-6.el8_10.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Library for getting and setting POSIX.1e capabilities",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libcap",version="2.48-6.el8_10.1",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libcap",version="2.48-6.el8_10.1",arch="x86_64"} 164965
+linux_installed_package{package="elfutils-libelf",version="0.190-2.el8.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Library to read and write ELF files",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="elfutils-libelf",version="0.190-2.el8.alma.1",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="elfutils-libelf",version="0.190-2.el8.alma.1",arch="x86_64"} 1024034
+linux_installed_package{package="libxml2",version="2.9.7-21.el8_10.10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Library providing XML and HTML support",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libxml2",version="2.9.7-21.el8_10.10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libxml2",version="2.9.7-21.el8_10.10",arch="x86_64"} 1754514
+linux_installed_package{package="libuuid",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Universally unique ID library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libuuid",version="2.32.1-50.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libuuid",version="2.32.1-50.el8_10",arch="x86_64"} 34000
+linux_installed_package{package="chkconfig",version="1.19.2-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A system tool for maintaining the /etc/rc*.d hierarchy",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="chkconfig",version="1.19.2-1.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="chkconfig",version="1.19.2-1.el8",arch="x86_64"} 827758
+linux_installed_package{package="sed",version="4.5-5.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/Text",summary="A GNU stream text editor",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="sed",version="4.5-5.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="sed",version="4.5-5.el8_10",arch="x86_64"} 764966
+linux_installed_package{package="json-c",version="0.13.1-3.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="JSON implementation in C",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="json-c",version="0.13.1-3.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="json-c",version="0.13.1-3.el8",arch="x86_64"} 69282
+linux_installed_package{package="libsmartcols",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Formatting library for ls-like programs.",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libsmartcols",version="2.32.1-50.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libsmartcols",version="2.32.1-50.el8_10",arch="x86_64"} 247482
+linux_installed_package{package="lua-libs",version="5.3.4-12.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Languages",summary="Libraries for lua",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="lua-libs",version="5.3.4-12.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="lua-libs",version="5.3.4-12.el8",arch="x86_64"} 247888
+linux_installed_package{package="file-libs",version="5.33-27.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/File",summary="Libraries for applications using libmagic",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="file-libs",version="5.33-27.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="file-libs",version="5.33-27.el8_10",arch="x86_64"} 6385855
+linux_installed_package{package="audit-libs",version="3.1.2-1.el8_10.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Dynamic library for libaudit",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="audit-libs",version="3.1.2-1.el8_10.1",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="audit-libs",version="3.1.2-1.el8_10.1",arch="x86_64"} 308530
+linux_installed_package{package="p11-kit",version="0.23.22-2.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Library for loading and sharing PKCS#11 modules",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="p11-kit",version="0.23.22-2.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="p11-kit",version="0.23.22-2.el8",arch="x86_64"} 1650594
+linux_installed_package{package="libunistring",version="0.9.9-3.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="GNU Unicode string library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libunistring",version="0.9.9-3.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libunistring",version="0.9.9-3.el8",arch="x86_64"} 1855932
+linux_installed_package{package="libassuan",version="2.5.1-3.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="GnuPG IPC library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libassuan",version="2.5.1-3.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libassuan",version="2.5.1-3.el8",arch="x86_64"} 202763
+linux_installed_package{package="keyutils-libs",version="1.5.10-9.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="Key utilities library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="keyutils-libs",version="1.5.10-9.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="keyutils-libs",version="1.5.10-9.el8",arch="x86_64"} 43766
+linux_installed_package{package="coreutils-single",version="8.30-21.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="coreutils multicall binary",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="coreutils-single",version="8.30-21.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="coreutils-single",version="8.30-21.el8_10",arch="x86_64"} 1359641
+linux_installed_package{package="libmount",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Device mounting library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libmount",version="2.32.1-50.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libmount",version="2.32.1-50.el8_10",arch="x86_64"} 401426
+linux_installed_package{package="p11-kit-trust",version="0.23.22-2.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="System trust module from p11-kit",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="p11-kit-trust",version="0.23.22-2.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="p11-kit-trust",version="0.23.22-2.el8",arch="x86_64"} 483265
+linux_installed_package{package="grep",version="3.1-6.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="Applications/Text",summary="Pattern matching utilities",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="grep",version="3.1-6.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="grep",version="3.1-6.el8",arch="x86_64"} 835205
+linux_installed_package{package="dbus-libs",version="1.12.8-28.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Libraries for accessing D-BUS",install_epoch="1794679350"} 1
+linux_package_install_time_seconds{package="dbus-libs",version="1.12.8-28.el8_10",arch="x86_64"} 1794679350
+linux_package_size_bytes{package="dbus-libs",version="1.12.8-28.el8_10",arch="x86_64"} 380760
+linux_installed_package{package="libusbx",version="1.0.30-1.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Library for accessing USB devices",install_epoch="1794679350"} 1
+linux_package_install_time_seconds{package="libusbx",version="1.0.30-1.el8_10",arch="x86_64"} 1794679350
+linux_package_size_bytes{package="libusbx",version="1.0.30-1.el8_10",arch="x86_64"} 181119
+linux_installed_package{package="libdb-utils",version="5.3.28-42.el8_4",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/Databases",summary="Command line tools for managing Berkeley DB databases",install_epoch="1794679351"} 1
+linux_package_install_time_seconds{package="libdb-utils",version="5.3.28-42.el8_4",arch="x86_64"} 1794679351
+linux_package_size_bytes{package="libdb-utils",version="5.3.28-42.el8_4",arch="x86_64"} 369615
+linux_installed_package{package="libarchive",version="3.3.3-7.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A library for handling streaming archive formats",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="libarchive",version="3.3.3-7.el8_10",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="libarchive",version="3.3.3-7.el8_10",arch="x86_64"} 838287
+linux_installed_package{package="gzip",version="1.9-15.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/File",summary="The GNU data compression program",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="gzip",version="1.9-15.el8_10",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="gzip",version="1.9-15.el8_10",arch="x86_64"} 352342
+linux_installed_package{package="cracklib-dicts",version="2.9.6-15.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="The standard CrackLib dictionaries",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="cracklib-dicts",version="2.9.6-15.el8",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="cracklib-dicts",version="2.9.6-15.el8",arch="x86_64"} 9815016
+linux_installed_package{package="libsemanage",version="2.9-12.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="SELinux binary policy manipulation library",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="libsemanage",version="2.9-12.el8_10",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="libsemanage",version="2.9-12.el8_10",arch="x86_64"} 312384
+linux_installed_package{package="libutempter",version="1.1.6-14.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="A privileged helper for utmp/wtmp updates",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="libutempter",version="1.1.6-14.el8",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="libutempter",version="1.1.6-14.el8",arch="x86_64"} 52637
+linux_installed_package{package="ima-evm-utils",version="1.3.2-12.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="IMA/EVM support utilities",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="ima-evm-utils",version="1.3.2-12.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="ima-evm-utils",version="1.3.2-12.el8",arch="x86_64"} 137650
+linux_installed_package{package="nettle",version="3.4.1-7.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="A low-level cryptographic library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="nettle",version="3.4.1-7.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="nettle",version="3.4.1-7.el8",arch="x86_64"} 572241
+linux_installed_package{package="glib2",version="2.56.4-178.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A library of handy utility functions",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="glib2",version="2.56.4-178.el8_10",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="glib2",version="2.56.4-178.el8_10",arch="x86_64"} 12280664
+linux_installed_package{package="libcomps",version="0.1.18-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Comps XML file manipulation library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libcomps",version="0.1.18-1.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libcomps",version="0.1.18-1.el8",arch="x86_64"} 219236
+linux_installed_package{package="acl",version="2.4.0-1.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Access control list utilities",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="acl",version="2.4.0-1.el8_10",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="acl",version="2.4.0-1.el8_10",arch="x86_64"} 223666
+linux_installed_package{package="libseccomp",version="2.5.2-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Enhanced seccomp library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libseccomp",version="2.5.2-1.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libseccomp",version="2.5.2-1.el8",arch="x86_64"} 169805
+linux_installed_package{package="gawk",version="4.2.1-5.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="The GNU version of the AWK text processing utility",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="gawk",version="4.2.1-5.el8_10",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="gawk",version="4.2.1-5.el8_10",arch="x86_64"} 2692870
+linux_installed_package{package="krb5-libs",version="1.18.2-34.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="The non-admin shared libraries used by Kerberos 5",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="krb5-libs",version="1.18.2-34.el8_10",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="krb5-libs",version="1.18.2-34.el8_10",arch="x86_64"} 2242746
+linux_installed_package{package="libnsl2",version="1.2.0-2.20180605git4a062cf.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="Public client interface library for NIS(YP) and NIS+",install_epoch="1794679354"} 1
+linux_package_install_time_seconds{package="libnsl2",version="1.2.0-2.20180605git4a062cf.el8",arch="x86_64"} 1794679354
+linux_package_size_bytes{package="libnsl2",version="1.2.0-2.20180605git4a062cf.el8",arch="x86_64"} 147122
+linux_installed_package{package="platform-python",version="3.6.8-80.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Internal interpreter of the Python programming language",install_epoch="1794679354"} 1
+linux_package_install_time_seconds{package="platform-python",version="3.6.8-80.el8_10.alma.1",arch="x86_64"} 1794679354
+linux_package_size_bytes{package="platform-python",version="3.6.8-80.el8_10.alma.1",arch="x86_64"} 40670
+linux_installed_package{package="libpwquality",version="1.4.4-6.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A library for password generation and password quality checking",install_epoch="1794679355"} 1
+linux_package_install_time_seconds{package="libpwquality",version="1.4.4-6.el8",arch="x86_64"} 1794679355
+linux_package_size_bytes{package="libpwquality",version="1.4.4-6.el8",arch="x86_64"} 396846
+linux_installed_package{package="util-linux",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="A collection of basic system utilities",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="util-linux",version="2.32.1-50.el8_10",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="util-linux",version="2.32.1-50.el8_10",arch="x86_64"} 11525733
+linux_installed_package{package="libcurl-minimal",version="7.61.1-34.el8_10.18",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Conservatively configured build of libcurl for minimal installations",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="libcurl-minimal",version="7.61.1-34.el8_10.18",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="libcurl-minimal",version="7.61.1-34.el8_10.18",arch="x86_64"} 563512
+linux_installed_package{package="rpm-libs",version="4.14.3-32.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Libraries for manipulating RPM packages",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="rpm-libs",version="4.14.3-32.el8_10",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="rpm-libs",version="4.14.3-32.el8_10",arch="x86_64"} 743680
+linux_installed_package{package="libsolv",version="0.7.20-7.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Package dependency solver",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="libsolv",version="0.7.20-7.el8_10",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="libsolv",version="0.7.20-7.el8_10",arch="x86_64"} 803755
+linux_installed_package{package="device-mapper-libs",version="1.02.181-15.el8_10.3",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Device-mapper shared library",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="device-mapper-libs",version="1.02.181-15.el8_10.3",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="device-mapper-libs",version="1.02.181-15.el8_10.3",arch="x86_64"} 415671
+linux_installed_package{package="elfutils-default-yama-scope",version="0.190-2.el8.alma.1",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Default yama attach scope sysctl setting",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="elfutils-default-yama-scope",version="0.190-2.el8.alma.1",arch="noarch"} 1794679356
+linux_package_size_bytes{package="elfutils-default-yama-scope",version="0.190-2.el8.alma.1",arch="noarch"} 1810
+linux_installed_package{package="dbus-common",version="1.12.8-28.el8_10",arch="noarch",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="D-BUS message bus configuration",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="dbus-common",version="1.12.8-28.el8_10",arch="noarch"} 1794679356
+linux_package_size_bytes{package="dbus-common",version="1.12.8-28.el8_10",arch="noarch"} 11044
+linux_installed_package{package="systemd-pam",version="239-82.el8_10.19",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="systemd PAM module",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="systemd-pam",version="239-82.el8_10.19",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="systemd-pam",version="239-82.el8_10.19",arch="x86_64"} 944536
+linux_installed_package{package="dbus",version="1.12.8-28.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="D-BUS message bus",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="dbus",version="1.12.8-28.el8_10",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="dbus",version="1.12.8-28.el8_10",arch="x86_64"} 0
+linux_installed_package{package="python3-systemd",version="234-8.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="Python module wrapping systemd functionality",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="python3-systemd",version="234-8.el8",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="python3-systemd",version="234-8.el8",arch="x86_64"} 253633
+linux_installed_package{package="python3-dateutil",version="2.6.1-6.el8",arch="noarch",repo="unknown",vendor="CloudLinux",group="Development/Languages",summary="Powerful extensions to the standard datetime module",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="python3-dateutil",version="2.6.1-6.el8",arch="noarch"} 1794679357
+linux_package_size_bytes{package="python3-dateutil",version="2.6.1-6.el8",arch="noarch"} 596677
+linux_installed_package{package="openldap",version="2.4.46-21.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="LDAP support libraries",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="openldap",version="2.4.46-21.el8_10",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="openldap",version="2.4.46-21.el8_10",arch="x86_64"} 1006691
+linux_installed_package{package="libmodulemd",version="2.13.0-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Module metadata manipulation library",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="libmodulemd",version="2.13.0-1.el8",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="libmodulemd",version="2.13.0-1.el8",arch="x86_64"} 722313
+linux_installed_package{package="gnupg2",version="2.2.20-4.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Utility for secure communication and data storage",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="gnupg2",version="2.2.20-4.el8_10",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="gnupg2",version="2.2.20-4.el8_10",arch="x86_64"} 9919099
+linux_installed_package{package="librepo",version="1.14.2-5.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Repodata downloading library",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="librepo",version="1.14.2-5.el8",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="librepo",version="1.14.2-5.el8",arch="x86_64"} 217572
+linux_installed_package{package="python3-libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Python 3 bindings for the libdnf library.",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="python3-libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 4063706
+linux_installed_package{package="python3-gpg",version="1.13.1-12.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="gpgme bindings for Python 3",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-gpg",version="1.13.1-12.el8",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="python3-gpg",version="1.13.1-12.el8",arch="x86_64"} 1402082
+linux_installed_package{package="python3-rpm",version="4.14.3-32.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Python 3 bindings for apps which will manipulate RPM packages",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-rpm",version="4.14.3-32.el8_10",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="python3-rpm",version="4.14.3-32.el8_10",arch="x86_64"} 398541
+linux_installed_package{package="dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Package manager",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 1794679358
+linux_package_size_bytes{package="dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 2086199
+linux_installed_package{package="python3-dnf-plugins-core",version="4.0.21-25.el8",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Core Plugins for DNF",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-dnf-plugins-core",version="4.0.21-25.el8",arch="noarch"} 1794679358
+linux_package_size_bytes{package="python3-dnf-plugins-core",version="4.0.21-25.el8",arch="noarch"} 908005
+linux_installed_package{package="xz",version="5.2.4-4.el8_6",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="LZMA compression utilities",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="xz",version="5.2.4-4.el8_6",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="xz",version="5.2.4-4.el8_6",arch="x86_64"} 424234
+linux_installed_package{package="findutils",version="4.6.0-24.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/File",summary="The GNU versions of find utilities (find and xargs)",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="findutils",version="4.6.0-24.el8_10",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="findutils",version="4.6.0-24.el8_10",arch="x86_64"} 1768980
+linux_installed_package{package="vim-minimal",version="8.0.1763-34.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A minimal version of the VIM editor",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="vim-minimal",version="8.0.1763-34.el8_10",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="vim-minimal",version="8.0.1763-34.el8_10",arch="x86_64"} 1186036
+linux_installed_package{package="less",version="530-3.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/Text",summary="A text file browser similar to more, but better",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="less",version="530-3.el8_10",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="less",version="530-3.el8_10",arch="x86_64"} 328474
+linux_installed_package{package="rootfiles",version="8.1-22.el8",arch="noarch",repo="unknown",vendor="CloudLinux",group="System Environment/Base",summary="The basic required files for the root user's directory",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="rootfiles",version="8.1-22.el8",arch="noarch"} 1794679359
+linux_package_size_bytes{package="rootfiles",version="8.1-22.el8",arch="noarch"} 599
+linux_installed_package{package="httpd-filesystem",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="noarch",repo="appstream",vendor="AlmaLinux",group="System Environment/Daemons",summary="The basic directory layout for the Apache HTTP server",install_epoch="1797178004"} 1
+linux_package_install_time_seconds{package="httpd-filesystem",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="noarch"} 1797178004
+linux_package_size_bytes{package="httpd-filesystem",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="noarch"} 400
+linux_installed_package{package="apr-util-bdb",version="1.6.1-9.el8_10.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="Development/Libraries",summary="APR utility library Berkeley DB driver",install_epoch="1797178005"} 1
+linux_package_install_time_seconds{package="apr-util-bdb",version="1.6.1-9.el8_10.1",arch="x86_64"} 1797178005
+linux_package_size_bytes{package="apr-util-bdb",version="1.6.1-9.el8_10.1",arch="x86_64"} 11264
+linux_installed_package{package="apr-util",version="1.6.1-9.el8_10.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Libraries",summary="Apache Portable Runtime Utility library",install_epoch="1797178005"} 1
+linux_package_install_time_seconds{package="apr-util",version="1.6.1-9.el8_10.1",arch="x86_64"} 1797178005
+linux_package_size_bytes{package="apr-util",version="1.6.1-9.el8_10.1",arch="x86_64"} 220751
+linux_installed_package{package="npm",version="6.14.11-1.10.24.0.1.module_el8.3.0+2047+b07ac28e",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="Development/Languages",summary="Node.js Package Manager",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="npm",version="6.14.11-1.10.24.0.1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 1797178006
+linux_package_size_bytes{package="npm",version="6.14.11-1.10.24.0.1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 15703234
+linux_installed_package{package="httpd-tools",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Daemons",summary="Tools for use with the Apache HTTP Server",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="httpd-tools",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64"} 1797178006
+linux_package_size_bytes{package="httpd-tools",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64"} 191123
+linux_installed_package{package="php-fpm",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="other",summary="PHP FastCGI Process Manager",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="php-fpm",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 1797178006
+linux_package_size_bytes{package="php-fpm",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 5094386
+linux_installed_package{package="mailcap",version="2.1.48-3.el8",arch="noarch",repo="baseos",vendor="CloudLinux",group="other",summary="Helper application and MIME type associations for file types",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="mailcap",version="2.1.48-3.el8",arch="noarch"} 1797178006
+linux_package_size_bytes{package="mailcap",version="2.1.48-3.el8",arch="noarch"} 72931
+linux_installed_package{package="php-cli",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="other",summary="Command-line interface for PHP",install_epoch="1797178007"} 1
+linux_package_install_time_seconds{package="php-cli",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 1797178007
+linux_package_size_bytes{package="php-cli",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 10058712
+linux_installed_package{package="mod_http2",version="1.15.7-10.module_el8.10.0+4409+62f892d0.8",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Daemons",summary="module implementing HTTP/2 for Apache 2",install_epoch="1797178007"} 1
+linux_package_install_time_seconds{package="mod_http2",version="1.15.7-10.module_el8.10.0+4409+62f892d0.8",arch="x86_64"} 1797178007
+linux_package_size_bytes{package="mod_http2",version="1.15.7-10.module_el8.10.0+4409+62f892d0.8",arch="x86_64"} 405254
+linux_installed_package{package="php",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="other",summary="PHP scripting language for creating dynamic web sites",install_epoch="1797178007"} 1
+linux_package_install_time_seconds{package="php",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 1797178007
+linux_package_size_bytes{package="php",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 4975704
+linux_installed_package{package="openssl",version="1.1.1k-19.el8_10",arch="x86_64",repo="baseos",vendor="AlmaLinux",group="other",summary="Utilities from the general purpose cryptography library with TLS implementation",install_epoch="1797178010"} 1
+linux_package_install_time_seconds{package="openssl",version="1.1.1k-19.el8_10",arch="x86_64"} 1797178010
+linux_package_size_bytes{package="openssl",version="1.1.1k-19.el8_10",arch="x86_64"} 1184371
+linux_installed_package{package="oniguruma",version="6.8.2-3.el8",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Libraries",summary="Regular expressions library",install_epoch="1797178010"} 1
+linux_package_install_time_seconds{package="oniguruma",version="6.8.2-3.el8",arch="x86_64"} 1797178010
+linux_package_size_bytes{package="oniguruma",version="6.8.2-3.el8",arch="x86_64"} 692619
+linux_installed_package{package="gpg-pubkey",version="3abb34f8-5ffd890e",arch="(none)",repo="unknown",vendor="unknown",group="Public Keys",summary="gpg(AlmaLinux)",install_epoch="1794679338"} 1
+linux_package_install_time_seconds{package="gpg-pubkey",version="3abb34f8-5ffd890e",arch="(none)"} 1794679338
+linux_package_size_bytes{package="gpg-pubkey",version="3abb34f8-5ffd890e",arch="(none)"} 0
+linux_installed_package{package="libgcc",version="8.5.0-31.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="GCC version 8 shared support library",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="libgcc",version="8.5.0-31.el8_10.alma.1",arch="x86_64"} 1794679346
+linux_package_size_bytes{package="libgcc",version="8.5.0-31.el8_10.alma.1",arch="x86_64"} 190232
+linux_installed_package{package="tzdata",version="2026f-1.el8_10",arch="noarch",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="Timezone data",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="tzdata",version="2026f-1.el8_10",arch="noarch"} 1794679346
+linux_package_size_bytes{package="tzdata",version="2026f-1.el8_10",arch="noarch"} 2015771
+linux_installed_package{package="python3-pip-wheel",version="9.0.3-24.el8",arch="noarch",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="The pip wheel",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="python3-pip-wheel",version="9.0.3-24.el8",arch="noarch"} 1794679346
+linux_package_size_bytes{package="python3-pip-wheel",version="9.0.3-24.el8",arch="noarch"} 897991
+linux_installed_package{package="libreport-filesystem",version="2.9.5-15.el8.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Filesystem layout for libreport",install_epoch="1794679346"} 1
+linux_package_install_time_seconds{package="libreport-filesystem",version="2.9.5-15.el8.alma.1",arch="x86_64"} 1794679346
+linux_package_size_bytes{package="libreport-filesystem",version="2.9.5-15.el8.alma.1",arch="x86_64"} 0
+linux_installed_package{package="almalinux-release",version="8.10-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="AlmaLinux release file",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="almalinux-release",version="8.10-1.el8",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="almalinux-release",version="8.10-1.el8",arch="x86_64"} 40011
+linux_installed_package{package="filesystem",version="3.8-6.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="The basic directory layout for a Linux system",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="filesystem",version="3.8-6.el8",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="filesystem",version="3.8-6.el8",arch="x86_64"} 0
+linux_installed_package{package="pcre2",version="10.32-4.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Perl-compatible regular expression library",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="pcre2",version="10.32-4.el8_10",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="pcre2",version="10.32-4.el8_10",arch="x86_64"} 655190
+linux_installed_package{package="ncurses-libs",version="6.1-10.20180224.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Ncurses libraries",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="ncurses-libs",version="6.1-10.20180224.el8",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="ncurses-libs",version="6.1-10.20180224.el8",arch="x86_64"} 955832
+linux_installed_package{package="glibc-common",version="2.28-251.el8_10.53",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Common binaries and locale data for glibc",install_epoch="1794679347"} 1
+linux_package_install_time_seconds{package="glibc-common",version="2.28-251.el8_10.53",arch="x86_64"} 1794679347
+linux_package_size_bytes{package="glibc-common",version="2.28-251.el8_10.53",arch="x86_64"} 7984268
+linux_installed_package{package="bash",version="4.4.20-6.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="The GNU Bourne Again shell",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="bash",version="4.4.20-6.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="bash",version="4.4.20-6.el8_10",arch="x86_64"} 6865564
+linux_installed_package{package="zlib",version="1.2.11-25.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="The compression and decompression library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="zlib",version="1.2.11-25.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="zlib",version="1.2.11-25.el8",arch="x86_64"} 199959
+linux_installed_package{package="bzip2-libs",version="1.0.6-28.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Libraries for applications using bzip2",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="bzip2-libs",version="1.0.6-28.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="bzip2-libs",version="1.0.6-28.el8_10",arch="x86_64"} 75061
+linux_installed_package{package="libgpg-error",version="1.31-1.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="Library for error values used by GnuPG components",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libgpg-error",version="1.31-1.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libgpg-error",version="1.31-1.el8",arch="x86_64"} 902818
+linux_installed_package{package="sqlite-libs",version="3.26.0-21.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Shared library for the sqlite3 embeddable SQL database engine.",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="sqlite-libs",version="3.26.0-21.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="sqlite-libs",version="3.26.0-21.el8_10",arch="x86_64"} 1166537
+linux_installed_package{package="libzstd",version="1.4.4-1.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="Zstd shared library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libzstd",version="1.4.4-1.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libzstd",version="1.4.4-1.el8",arch="x86_64"} 698061
+linux_installed_package{package="libxcrypt",version="4.1.1-6.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Extended crypt library for DES, MD5, Blowfish and others",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libxcrypt",version="4.1.1-6.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libxcrypt",version="4.1.1-6.el8",arch="x86_64"} 185860
+linux_installed_package{package="expat",version="2.5.0-6.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="An XML parser library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="expat",version="2.5.0-6.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="expat",version="2.5.0-6.el8_10",arch="x86_64"} 367360
+linux_installed_package{package="popt",version="1.18-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="C library for parsing command line parameters",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="popt",version="1.18-1.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="popt",version="1.18-1.el8",arch="x86_64"} 126618
+linux_installed_package{package="readline",version="7.0-10.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="A library for editing typed command lines",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="readline",version="7.0-10.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="readline",version="7.0-10.el8",arch="x86_64"} 466321
+linux_installed_package{package="gmp",version="6.1.2-11.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="A GNU arbitrary precision library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="gmp",version="6.1.2-11.el8",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="gmp",version="6.1.2-11.el8",arch="x86_64"} 766316
+linux_installed_package{package="libcom_err",version="1.45.6-7.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Common error description library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libcom_err",version="1.45.6-7.el8_10",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libcom_err",version="1.45.6-7.el8_10",arch="x86_64"} 61393
+linux_installed_package{package="libstdc++",version="8.5.0-31.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="GNU Standard C++ Library",install_epoch="1794679348"} 1
+linux_package_install_time_seconds{package="libstdc++",version="8.5.0-31.el8_10.alma.1",arch="x86_64"} 1794679348
+linux_package_size_bytes{package="libstdc++",version="8.5.0-31.el8_10.alma.1",arch="x86_64"} 1941014
+linux_installed_package{package="libgcrypt",version="1.8.5-8.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A general-purpose cryptography library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libgcrypt",version="1.8.5-8.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libgcrypt",version="1.8.5-8.el8_10",arch="x86_64"} 1269750
+linux_installed_package{package="libcap-ng",version="0.7.11-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="An alternate posix capabilities library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libcap-ng",version="0.7.11-1.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libcap-ng",version="0.7.11-1.el8",arch="x86_64"} 51470
+linux_installed_package{package="libffi",version="3.1-24.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="A portable foreign function interface library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libffi",version="3.1-24.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libffi",version="3.1-24.el8",arch="x86_64"} 53844
+linux_installed_package{package="lz4-libs",version="1.8.3-5.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Libaries for lz4",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="lz4-libs",version="1.8.3-5.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="lz4-libs",version="1.8.3-5.el8_10",arch="x86_64"} 121151
+linux_installed_package{package="libidn2",version="2.2.0-1.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="Library to support IDNA2008 internationalized domain names",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libidn2",version="2.2.0-1.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libidn2",version="2.2.0-1.el8",arch="x86_64"} 253706
+linux_installed_package{package="gdbm-libs",version="1.18-2.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Libraries files for gdbm",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="gdbm-libs",version="1.18-2.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="gdbm-libs",version="1.18-2.el8",arch="x86_64"} 118448
+linux_installed_package{package="libattr",version="2.6.0-1.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Dynamic library for extended attribute support",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libattr",version="2.6.0-1.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libattr",version="2.6.0-1.el8_10",arch="x86_64"} 25716
+linux_installed_package{package="libblkid",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Block device ID library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libblkid",version="2.32.1-50.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libblkid",version="2.32.1-50.el8_10",arch="x86_64"} 347016
+linux_installed_package{package="libtasn1",version="4.13-6.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="The ASN.1 library used in GNUTLS",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="libtasn1",version="4.13-6.el8_10",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="libtasn1",version="4.13-6.el8_10",arch="x86_64"} 165309
+linux_installed_package{package="pcre",version="8.42-6.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Perl-compatible regular expression library",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="pcre",version="8.42-6.el8",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="pcre",version="8.42-6.el8",arch="x86_64"} 509819
+linux_installed_package{package="systemd-libs",version="239-82.el8_10.19",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="systemd libraries",install_epoch="1794679349"} 1
+linux_package_install_time_seconds{package="systemd-libs",version="239-82.el8_10.19",arch="x86_64"} 1794679349
+linux_package_size_bytes{package="systemd-libs",version="239-82.el8_10.19",arch="x86_64"} 4698670
+linux_installed_package{package="dbus-tools",version="1.12.8-28.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="D-BUS Tools and Utilities",install_epoch="1794679350"} 1
+linux_package_install_time_seconds{package="dbus-tools",version="1.12.8-28.el8_10",arch="x86_64"} 1794679350
+linux_package_size_bytes{package="dbus-tools",version="1.12.8-28.el8_10",arch="x86_64"} 124962
+linux_installed_package{package="ca-certificates",version="2026.2.92_v9.0.319-81.3.el8_10",arch="noarch",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="The Mozilla CA root certificate bundle",install_epoch="1794679350"} 1
+linux_package_install_time_seconds{package="ca-certificates",version="2026.2.92_v9.0.319-81.3.el8_10",arch="noarch"} 1794679350
+linux_package_size_bytes{package="ca-certificates",version="2026.2.92_v9.0.319-81.3.el8_10",arch="noarch"} 2602436
+linux_installed_package{package="libdb",version="5.3.28-42.el8_4",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="The Berkeley DB database library for C",install_epoch="1794679351"} 1
+linux_package_install_time_seconds{package="libdb",version="5.3.28-42.el8_4",arch="x86_64"} 1794679351
+linux_package_size_bytes{package="libdb",version="5.3.28-42.el8_4",arch="x86_64"} 1903352
+linux_installed_package{package="kmod-libs",version="25-20.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Libraries to handle kernel module loading and unloading",install_epoch="1794679351"} 1
+linux_package_install_time_seconds{package="kmod-libs",version="25-20.el8",arch="x86_64"} 1794679351
+linux_package_size_bytes{package="kmod-libs",version="25-20.el8",arch="x86_64"} 126632
+linux_installed_package{package="libfdisk",version="2.32.1-50.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Partitioning library for fdisk-like programs.",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="libfdisk",version="2.32.1-50.el8_10",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="libfdisk",version="2.32.1-50.el8_10",arch="x86_64"} 441818
+linux_installed_package{package="cracklib",version="2.9.6-15.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="A password-checking library",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="cracklib",version="2.9.6-15.el8",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="cracklib",version="2.9.6-15.el8",arch="x86_64"} 239047
+linux_installed_package{package="gdbm",version="1.18-2.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A GNU set of database routines which use extensible hashing",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="gdbm",version="1.18-2.el8",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="gdbm",version="1.18-2.el8",arch="x86_64"} 389593
+linux_installed_package{package="shadow-utils",version="4.6-23.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="Utilities for managing accounts and shadow password files",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="shadow-utils",version="4.6-23.el8_10",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="shadow-utils",version="4.6-23.el8_10",arch="x86_64"} 4072286
+linux_installed_package{package="tpm2-tss",version="2.3.2-6.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="TPM2.0 Software Stack",install_epoch="1794679352"} 1
+linux_package_install_time_seconds{package="tpm2-tss",version="2.3.2-6.el8",arch="x86_64"} 1794679352
+linux_package_size_bytes{package="tpm2-tss",version="2.3.2-6.el8",arch="x86_64"} 1209206
+linux_installed_package{package="mpfr",version="3.1.6-1.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="A C library for multiple-precision floating-point computations",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="mpfr",version="3.1.6-1.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="mpfr",version="3.1.6-1.el8",arch="x86_64"} 612625
+linux_installed_package{package="gnutls",version="3.6.16-8.el8_10.6",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="A TLS protocol implementation",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="gnutls",version="3.6.16-8.el8_10.6",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="gnutls",version="3.6.16-8.el8_10.6",arch="x86_64"} 3016295
+linux_installed_package{package="dbus-glib",version="0.110-2.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="GLib bindings for D-Bus",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="dbus-glib",version="0.110-2.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="dbus-glib",version="0.110-2.el8",arch="x86_64"} 367078
+linux_installed_package{package="libksba",version="1.3.5-9.el8_7",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="CMS and X.509 library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libksba",version="1.3.5-9.el8_7",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libksba",version="1.3.5-9.el8_7",arch="x86_64"} 334047
+linux_installed_package{package="libnghttp2",version="1.33.0-6.el8_10.3",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="A library implementing the HTTP/2 protocol",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libnghttp2",version="1.33.0-6.el8_10.3",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libnghttp2",version="1.33.0-6.el8_10.3",arch="x86_64"} 168244
+linux_installed_package{package="libsigsegv",version="2.11-5.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="Library for handling page faults in user mode",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libsigsegv",version="2.11-5.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libsigsegv",version="2.11-5.el8",arch="x86_64"} 47034
+linux_installed_package{package="libverto",version="0.3.2-2.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Main loop abstraction library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libverto",version="0.3.2-2.el8",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libverto",version="0.3.2-2.el8",arch="x86_64"} 26797
+linux_installed_package{package="libtirpc",version="1.1.4-12.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Transport Independent RPC Library",install_epoch="1794679353"} 1
+linux_package_install_time_seconds{package="libtirpc",version="1.1.4-12.el8_10",arch="x86_64"} 1794679353
+linux_package_size_bytes{package="libtirpc",version="1.1.4-12.el8_10",arch="x86_64"} 228758
+linux_installed_package{package="platform-python-setuptools",version="39.2.0-9.el8_10",arch="noarch",repo="unknown",vendor="AlmaLinux",group="Applications/System",summary="Easily build and distribute Python 3 packages",install_epoch="1794679354"} 1
+linux_package_install_time_seconds{package="platform-python-setuptools",version="39.2.0-9.el8_10",arch="noarch"} 1794679354
+linux_package_size_bytes{package="platform-python-setuptools",version="39.2.0-9.el8_10",arch="noarch"} 2916767
+linux_installed_package{package="python3-libs",version="3.6.8-80.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Python runtime libraries",install_epoch="1794679355"} 1
+linux_package_install_time_seconds{package="python3-libs",version="3.6.8-80.el8_10.alma.1",arch="x86_64"} 1794679355
+linux_package_size_bytes{package="python3-libs",version="3.6.8-80.el8_10.alma.1",arch="x86_64"} 32486304
+linux_installed_package{package="pam",version="1.3.1-40.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="An extensible library which provides authentication for applications",install_epoch="1794679355"} 1
+linux_package_install_time_seconds{package="pam",version="1.3.1-40.el8_10",arch="x86_64"} 1794679355
+linux_package_size_bytes{package="pam",version="1.3.1-40.el8_10",arch="x86_64"} 2654567
+linux_installed_package{package="python3-dbus",version="1.2.4-15.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="D-Bus bindings for python3",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="python3-dbus",version="1.2.4-15.el8",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="python3-dbus",version="1.2.4-15.el8",arch="x86_64"} 489189
+linux_installed_package{package="curl",version="7.61.1-34.el8_10.18",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A utility for getting files from remote servers (FTP, HTTP, and others)",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="curl",version="7.61.1-34.el8_10.18",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="curl",version="7.61.1-34.el8_10.18",arch="x86_64"} 699960
+linux_installed_package{package="rpm",version="4.14.3-32.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Base",summary="The RPM package management system",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="rpm",version="4.14.3-32.el8_10",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="rpm",version="4.14.3-32.el8_10",arch="x86_64"} 2087838
+linux_installed_package{package="device-mapper",version="1.02.181-15.el8_10.3",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Device mapper utility",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="device-mapper",version="1.02.181-15.el8_10.3",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="device-mapper",version="1.02.181-15.el8_10.3",arch="x86_64"} 357932
+linux_installed_package{package="cryptsetup-libs",version="2.3.7-7.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Cryptsetup shared library",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="cryptsetup-libs",version="2.3.7-7.el8",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="cryptsetup-libs",version="2.3.7-7.el8",arch="x86_64"} 2145935
+linux_installed_package{package="elfutils-libs",version="0.190-2.el8.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Libraries to handle compiled objects",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="elfutils-libs",version="0.190-2.el8.alma.1",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="elfutils-libs",version="0.190-2.el8.alma.1",arch="x86_64"} 738263
+linux_installed_package{package="dbus-daemon",version="1.12.8-28.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="D-BUS message bus",install_epoch="1794679356"} 1
+linux_package_install_time_seconds{package="dbus-daemon",version="1.12.8-28.el8_10",arch="x86_64"} 1794679356
+linux_package_size_bytes{package="dbus-daemon",version="1.12.8-28.el8_10",arch="x86_64"} 559341
+linux_installed_package{package="systemd",version="239-82.el8_10.19",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="System and Service Manager",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="systemd",version="239-82.el8_10.19",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="systemd",version="239-82.el8_10.19",arch="x86_64"} 11371964
+linux_installed_package{package="python3-libcomps",version="0.1.18-1.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Python 3 bindings for libcomps library",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="python3-libcomps",version="0.1.18-1.el8",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="python3-libcomps",version="0.1.18-1.el8",arch="x86_64"} 143998
+linux_installed_package{package="python3-six",version="1.11.0-8.el8",arch="noarch",repo="unknown",vendor="CloudLinux",group="other",summary="Python 2 and 3 compatibility utilities",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="python3-six",version="1.11.0-8.el8",arch="noarch"} 1794679357
+linux_package_size_bytes{package="python3-six",version="1.11.0-8.el8",arch="noarch"} 100282
+linux_installed_package{package="cyrus-sasl-lib",version="2.1.27-6.el8_5",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Libraries",summary="Shared libraries needed by applications which use Cyrus SASL",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="cyrus-sasl-lib",version="2.1.27-6.el8_5",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="cyrus-sasl-lib",version="2.1.27-6.el8_5",arch="x86_64"} 726138
+linux_installed_package{package="libyaml",version="0.1.7-5.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Libraries",summary="YAML 1.1 parser and emitter written in C",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="libyaml",version="0.1.7-5.el8",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="libyaml",version="0.1.7-5.el8",arch="x86_64"} 136478
+linux_installed_package{package="npth",version="1.5-4.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="other",summary="The New GNU Portable Threads library",install_epoch="1794679357"} 1
+linux_package_install_time_seconds{package="npth",version="1.5-4.el8",arch="x86_64"} 1794679357
+linux_package_size_bytes{package="npth",version="1.5-4.el8",arch="x86_64"} 47909
+linux_installed_package{package="gpgme",version="1.13.1-12.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="GnuPG Made Easy - high level crypto API",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="gpgme",version="1.13.1-12.el8",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="gpgme",version="1.13.1-12.el8",arch="x86_64"} 1005040
+linux_installed_package{package="libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Library providing simplified C and Python API to libsolv",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="libdnf",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 2421878
+linux_installed_package{package="python3-hawkey",version="0.63.0-21.el8_10.alma.1",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="Python 3 bindings for the hawkey library",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-hawkey",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="python3-hawkey",version="0.63.0-21.el8_10.alma.1",arch="x86_64"} 300704
+linux_installed_package{package="rpm-build-libs",version="4.14.3-32.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Development/Libraries",summary="Libraries for building and signing RPM packages",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="rpm-build-libs",version="4.14.3-32.el8_10",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="rpm-build-libs",version="4.14.3-32.el8_10",arch="x86_64"} 216152
+linux_installed_package{package="python3-dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Python 3 interface to DNF",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="python3-dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 1794679358
+linux_package_size_bytes{package="python3-dnf",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 1916968
+linux_installed_package{package="yum",version="4.7.0-21.el8_10.alma.1",arch="noarch",repo="unknown",vendor="AlmaLinux",group="other",summary="Package manager",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="yum",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 1794679358
+linux_package_size_bytes{package="yum",version="4.7.0-21.el8_10.alma.1",arch="noarch"} 77895
+linux_installed_package{package="iputils",version="20180629-11.el8",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="System Environment/Daemons",summary="Network monitoring tools including ping",install_epoch="1794679358"} 1
+linux_package_install_time_seconds{package="iputils",version="20180629-11.el8",arch="x86_64"} 1794679358
+linux_package_size_bytes{package="iputils",version="20180629-11.el8",arch="x86_64"} 331716
+linux_installed_package{package="binutils",version="2.30-128.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="other",summary="A GNU collection of binary utilities",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="binutils",version="2.30-128.el8_10",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="binutils",version="2.30-128.el8_10",arch="x86_64"} 24836755
+linux_installed_package{package="tar",version="1.30-13.el8_10",arch="x86_64",repo="unknown",vendor="AlmaLinux",group="Applications/Archiving",summary="A GNU file archiving program",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="tar",version="1.30-13.el8_10",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="tar",version="1.30-13.el8_10",arch="x86_64"} 2885478
+linux_installed_package{package="hostname",version="3.20-6.el8",arch="x86_64",repo="unknown",vendor="CloudLinux",group="System Environment/Base",summary="Utility to set/show the host name or domain name",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="hostname",version="3.20-6.el8",arch="x86_64"} 1794679359
+linux_package_size_bytes{package="hostname",version="3.20-6.el8",arch="x86_64"} 43979
+linux_installed_package{package="langpacks-en",version="1.0-12.el8",arch="noarch",repo="unknown",vendor="CloudLinux",group="other",summary="English langpacks meta-package",install_epoch="1794679359"} 1
+linux_package_install_time_seconds{package="langpacks-en",version="1.0-12.el8",arch="noarch"} 1794679359
+linux_package_size_bytes{package="langpacks-en",version="1.0-12.el8",arch="noarch"} 400
+linux_installed_package{package="php-common",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="other",summary="Common files for PHP",install_epoch="1797178004"} 1
+linux_package_install_time_seconds{package="php-common",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 1797178004
+linux_package_size_bytes{package="php-common",version="7.2.24-1.module_el8.10.0+4315+7b734bf3.alma.1",arch="x86_64"} 6342009
+linux_installed_package{package="apr",version="1.6.3-12.el8",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Libraries",summary="Apache Portable Runtime library",install_epoch="1797178005"} 1
+linux_package_install_time_seconds{package="apr",version="1.6.3-12.el8",arch="x86_64"} 1797178005
+linux_package_size_bytes{package="apr",version="1.6.3-12.el8",arch="x86_64"} 278042
+linux_installed_package{package="apr-util-openssl",version="1.6.1-9.el8_10.1",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="Development/Libraries",summary="APR utility library OpenSSL crypto support",install_epoch="1797178005"} 1
+linux_package_install_time_seconds{package="apr-util-openssl",version="1.6.1-9.el8_10.1",arch="x86_64"} 1797178005
+linux_package_size_bytes{package="apr-util-openssl",version="1.6.1-9.el8_10.1",arch="x86_64"} 19784
+linux_installed_package{package="nodejs-full-i18n",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="Development/Languages",summary="Non-English locale data for Node.js",install_epoch="1797178005"} 1
+linux_package_install_time_seconds{package="nodejs-full-i18n",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 1797178005
+linux_package_size_bytes{package="nodejs-full-i18n",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 27531792
+linux_installed_package{package="nodejs",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="Development/Languages",summary="JavaScript runtime",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="nodejs",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 1797178006
+linux_package_size_bytes{package="nodejs",version="10.24.0-1.module_el8.3.0+2047+b07ac28e",arch="x86_64"} 31476543
+linux_installed_package{package="nginx-filesystem",version="1.14.1-9.module_el8.10.0+4171+d7eec01b.alma.1",arch="noarch",repo="appstream",vendor="AlmaLinux",group="System Environment/Daemons",summary="The basic directory layout for the Nginx server",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="nginx-filesystem",version="1.14.1-9.module_el8.10.0+4171+d7eec01b.alma.1",arch="noarch"} 1797178006
+linux_package_size_bytes{package="nginx-filesystem",version="1.14.1-9.module_el8.10.0+4171+d7eec01b.alma.1",arch="noarch"} 0
+linux_installed_package{package="almalinux-logos-httpd",version="84.5-1.el8",arch="noarch",repo="appstream",vendor="AlmaLinux",group="System Environment/Base",summary="AlmaLinux-related icons and pictures used by httpd",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="almalinux-logos-httpd",version="84.5-1.el8",arch="noarch"} 1797178006
+linux_package_size_bytes{package="almalinux-logos-httpd",version="84.5-1.el8",arch="noarch"} 11406
+linux_installed_package{package="libedit",version="3.1-23.20170329cvs.el8",arch="x86_64",repo="baseos",vendor="CloudLinux",group="System Environment/Libraries",summary="The NetBSD Editline library",install_epoch="1797178006"} 1
+linux_package_install_time_seconds{package="libedit",version="3.1-23.20170329cvs.el8",arch="x86_64"} 1797178006
+linux_package_size_bytes{package="libedit",version="3.1-23.20170329cvs.el8",arch="x86_64"} 247168
+linux_installed_package{package="brotli",version="1.0.6-5.el8_10",arch="x86_64",repo="baseos",vendor="AlmaLinux",group="other",summary="Lossless compression algorithm",install_epoch="1797178007"} 1
+linux_package_install_time_seconds{package="brotli",version="1.0.6-5.el8_10",arch="x86_64"} 1797178007
+linux_package_size_bytes{package="brotli",version="1.0.6-5.el8_10",arch="x86_64"} 1518260
+linux_installed_package{package="httpd",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="System Environment/Daemons",summary="Apache HTTP Server",install_epoch="1797178007"} 1
+linux_package_install_time_seconds{package="httpd",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64"} 1797178007
+linux_package_size_bytes{package="httpd",version="2.4.37-65.module_el8.10.0+4409+62f892d0.14",arch="x86_64"} 4438603
+linux_installed_package{package="openssl-libs",version="1.1.1k-19.el8_10",arch="x86_64",repo="baseos",vendor="AlmaLinux",group="other",summary="A general purpose cryptography library with TLS implementation",install_epoch="1797178010"} 1
+linux_package_install_time_seconds{package="openssl-libs",version="1.1.1k-19.el8_10",arch="x86_64"} 1797178010
+linux_package_size_bytes{package="openssl-libs",version="1.1.1k-19.el8_10",arch="x86_64"} 3774274
+linux_installed_package{package="openssl-pkcs11",version="0.4.10-3.el8",arch="x86_64",repo="baseos",vendor="AlmaLinux",group="other",summary="A PKCS#11 engine for use with OpenSSL",install_epoch="1797178010"} 1
+linux_package_install_time_seconds{package="openssl-pkcs11",version="0.4.10-3.el8",arch="x86_64"} 1797178010
+linux_package_size_bytes{package="openssl-pkcs11",version="0.4.10-3.el8",arch="x86_64"} 204090
+linux_installed_package{package="jq",version="1.6-12.el8_10",arch="x86_64",repo="appstream",vendor="AlmaLinux",group="other",summary="Command-line JSON processor",install_epoch="1797178010"} 1
+linux_package_install_time_seconds{package="jq",version="1.6-12.el8_10",arch="x86_64"} 1797178010
+linux_package_size_bytes{package="jq",version="1.6-12.el8_10",arch="x86_64"} 450341
+linux_package_update_available{package="curl",new_version="7.61.1-34.el8_10.21",arch="x86_64"} 1
+linux_package_update_available{package="expat",new_version="2.5.0-10.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="glib2",new_version="2.56.4-179.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="glibc",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_available{package="glibc-common",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_available{package="glibc-minimal-langpack",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_available{package="krb5-libs",new_version="1.18.2-34.el8_10.1",arch="x86_64"} 1
+linux_package_update_available{package="libcurl-minimal",new_version="7.61.1-34.el8_10.21",arch="x86_64"} 1
+linux_package_update_available{package="libmodulemd",new_version="2.13.0-2.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="platform-python",new_version="3.6.8-82.el8_10.alma.1",arch="x86_64"} 1
+linux_package_update_available{package="python3-libs",new_version="3.6.8-82.el8_10.alma.1",arch="x86_64"} 1
+linux_package_update_available{package="python3-rpm",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="rpm",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="rpm-build-libs",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="rpm-libs",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="sqlite-libs",new_version="3.26.0-28.el8_10",arch="x86_64"} 1
+linux_package_update_available{package="systemd",new_version="239-82.el8_10.21",arch="x86_64"} 1
+linux_package_update_available{package="systemd-libs",new_version="239-82.el8_10.21",arch="x86_64"} 1
+linux_package_update_available{package="systemd-pam",new_version="239-82.el8_10.21",arch="x86_64"} 1
+linux_package_update_security{package="curl",new_version="7.61.1-34.el8_10.21",arch="x86_64"} 1
+linux_package_update_security{package="expat",new_version="2.5.0-10.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="glib2",new_version="2.56.4-179.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="glibc",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_security{package="glibc-common",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_security{package="glibc-minimal-langpack",new_version="2.28-251.el8_10.55",arch="x86_64"} 1
+linux_package_update_security{package="krb5-libs",new_version="1.18.2-34.el8_10.1",arch="x86_64"} 1
+linux_package_update_security{package="libcurl-minimal",new_version="7.61.1-34.el8_10.21",arch="x86_64"} 1
+linux_package_update_security{package="libmodulemd",new_version="2.13.0-2.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="platform-python",new_version="3.6.8-82.el8_10.alma.1",arch="x86_64"} 1
+linux_package_update_security{package="python3-libs",new_version="3.6.8-82.el8_10.alma.1",arch="x86_64"} 1
+linux_package_update_security{package="python3-rpm",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="rpm",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="rpm-build-libs",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="rpm-libs",new_version="4.14.3-34.el8_10",arch="x86_64"} 1
+linux_package_update_security{package="sqlite-libs",new_version="3.26.0-28.el8_10",arch="x86_64"} 1
+linux_inventory_packages_total 180
+linux_inventory_size_bytes_total 357096140
+linux_inventory_packages_by_repo{repo="appstream"} 19
+linux_inventory_packages_by_repo{repo="unknown"} 155
+linux_inventory_packages_by_repo{repo="baseos"} 6
+linux_inventory_packages_by_vendor{vendor="AlmaLinux"} 152
+linux_inventory_packages_by_vendor{vendor="CloudLinux"} 26
+linux_inventory_packages_by_vendor{vendor="unknown"} 2
+linux_inventory_packages_by_arch{arch="x86_64"} 154
+linux_inventory_packages_by_arch{arch="noarch"} 24
+linux_inventory_packages_by_arch{arch="(none)"} 2
+linux_inventory_packages_by_group{group="Applications/System"} 2
+linux_inventory_packages_by_group{group="other"} 89
+linux_inventory_packages_by_group{group="System Environment/Libraries"} 35
+linux_inventory_packages_by_group{group="Applications/Databases"} 1
+linux_inventory_packages_by_group{group="System Environment/Daemons"} 6
+linux_inventory_packages_by_group{group="Development/Libraries"} 17
+linux_inventory_packages_by_group{group="Applications/File"} 3
+linux_inventory_packages_by_group{group="Applications/Archiving"} 1
+linux_inventory_packages_by_group{group="Development/Languages"} 5
+linux_inventory_packages_by_group{group="Applications/Text"} 3
+linux_inventory_packages_by_group{group="Public Keys"} 2
+linux_inventory_packages_by_group{group="System Environment/Base"} 16
+linux_eol_product_info{product="AlmaLinux",cycle="8",installed="8.10",eol_date="2029-05-31",latest="8.10",status="supported"} 1
+linux_eol_supported_until{product="AlmaLinux",cycle="8"} 1874880000
+linux_eol_product_info{product="Apache HTTP Server",cycle="2.4",installed="2.4.37",eol_date="unknown",latest="2.4.72",status="supported"} 1
+linux_eol_supported_until{product="Apache HTTP Server",cycle="2.4"} 0
+linux_eol_product_info{product="Node.js",cycle="10",installed="10.24.0",eol_date="2021-04-30",latest="10.24.1",status="eol"} 1
+linux_eol_supported_until{product="Node.js",cycle="10"} 1619740800
+linux_eol_product_info{product="Oniguruma",cycle="6",installed="6.8.2",eol_date="2025-04-24",latest="6.9.10",status="eol"} 1
+linux_eol_supported_until{product="Oniguruma",cycle="6"} 1745452800
+linux_eol_product_info{product="PHP",cycle="7.2",installed="7.2.24",eol_date="2020-11-30",latest="7.2.34",status="eol"} 1
+linux_eol_supported_until{product="PHP",cycle="7.2"} 1606694400
+linux_eol_data_source{source="full_dump",file="eol-full.json"} 1

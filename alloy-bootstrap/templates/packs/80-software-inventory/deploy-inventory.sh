@@ -2,12 +2,12 @@
 # =============================================================================
 # Linux Software Inventory — All-in-One Installer
 # =============================================================================
-# Self-contained deployment script. Does everything the Ansible role does:
-#   1. Installs dependencies (jq, openssl)
+# Self-contained deployment script (also used by the alloy-bootstrap setup.sh pack):
+#   1. Installs dependencies (jq, curl, openssl)
 #   2. Creates directories
 #   3. Deploys linux_inventory.sh + eol-products.conf
 #   4. Fetches full EOL dump from endoflife.date API
-#   5. Sets up cron (every 6 hours)
+#   5. Sets up cron (/etc/cron.d/linux-inventory, every 6 hours)
 #   6. Runs initial collection
 #
 # Usage:
@@ -18,10 +18,10 @@
 #
 # Options:
 #   --no-cron       Skip cron job creation
-#   --no-fetch      Skip EOL API fetch (use if no internet — deploy cache later)
+#   --no-fetch      Skip EOL API fetch at install (the script still retries weekly)
 #   --no-run        Skip initial inventory run
 #   --uninstall     Remove everything
-#   --dir <path>    Override install directory (default: /data/software/application_scripts/software_inventory)
+#   --dir <path>    Override install directory (default: /opt/linux-inventory)
 #   --cron <expr>   Override cron schedule (default: "0 */6 * * *")
 #
 # Supports: RHEL, Oracle Linux, Rocky, Alma, CentOS, Fedora, Debian, Ubuntu, SUSE
@@ -30,8 +30,10 @@
 set -euo pipefail
 
 # --- Defaults ---
-INSTALL_DIR="/data/software/application_scripts/software_inventory"
+INSTALL_DIR="/opt/linux-inventory"
 TEXTFILE_DIR="/var/lib/prometheus/node-exporter"
+CRON_FILE="/etc/cron.d/linux-inventory"
+LEGACY_SCRIPT="/usr/local/bin/linux_inventory.sh"   # location used by older setup.sh installs
 CRON_SCHEDULE="0 */6 * * *"
 EOL_API_URL="https://endoflife.date/api/v1/products/full"
 DO_CRON=true
@@ -65,7 +67,7 @@ while [[ $# -gt 0 ]]; do
             echo ""
             echo "Options:"
             echo "  --no-cron       Skip cron job creation"
-            echo "  --no-fetch      Skip EOL API fetch (deploy without internet)"
+            echo "  --no-fetch      Skip EOL API fetch at install (the script still retries weekly)"
             echo "  --no-run        Skip initial inventory run"
             echo "  --uninstall     Remove everything"
             echo "  --dir <path>    Install directory (default: $INSTALL_DIR)"
@@ -93,9 +95,13 @@ echo ""
 if [[ "$DO_UNINSTALL" == "true" ]]; then
     info "Uninstalling software inventory..."
 
-    # Remove cron
+    # Remove cron (cron.d file + any entry left in root's crontab by older versions)
+    rm -f "$CRON_FILE"
     crontab -l 2>/dev/null | grep -v "linux_inventory.sh" | crontab - 2>/dev/null || true
     log "Removed cron job"
+
+    # Remove script left by older setup.sh installs
+    rm -f "$LEGACY_SCRIPT"
 
     # Remove prom file
     rm -f "${TEXTFILE_DIR}/linux_inventory.prom"
@@ -116,21 +122,25 @@ fi
 # =================================================================
 info "Installing dependencies..."
 
-if command -v dnf &>/dev/null; then
-    dnf install -y -q jq openssl 2>/dev/null
-    log "Installed jq, openssl (dnf)"
+# Only install what's missing (e.g. RHEL 9 ships curl-minimal, which conflicts with "curl")
+DEPS=()
+for cmd in jq curl openssl; do
+    command -v "$cmd" &>/dev/null || DEPS+=("$cmd")
+done
+if [[ ${#DEPS[@]} -eq 0 ]]; then
+    log "Dependencies already installed (jq, curl, openssl)"
+elif command -v dnf &>/dev/null; then
+    dnf install -y -q "${DEPS[@]}" >/dev/null 2>&1 && log "Installed ${DEPS[*]} (dnf)" || warn "dnf install failed"
 elif command -v yum &>/dev/null; then
-    yum install -y -q jq openssl 2>/dev/null
-    log "Installed jq, openssl (yum)"
+    yum install -y -q "${DEPS[@]}" >/dev/null 2>&1 && log "Installed ${DEPS[*]} (yum)" || warn "yum install failed"
 elif command -v apt-get &>/dev/null; then
-    apt-get update -qq 2>/dev/null
-    apt-get install -y -qq jq openssl 2>/dev/null
-    log "Installed jq, openssl (apt)"
+    apt-get update -qq >/dev/null 2>&1 || true
+    DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${DEPS[@]}" >/dev/null 2>&1 \
+        && log "Installed ${DEPS[*]} (apt)" || warn "apt-get install failed"
 elif command -v zypper &>/dev/null; then
-    zypper --non-interactive install jq openssl 2>/dev/null
-    log "Installed jq, openssl (zypper)"
+    zypper --non-interactive install "${DEPS[@]}" >/dev/null 2>&1 && log "Installed ${DEPS[*]} (zypper)" || warn "zypper install failed"
 else
-    warn "Unknown package manager — please install jq and openssl manually."
+    warn "Unknown package manager — please install ${DEPS[*]} manually."
 fi
 
 # Verify jq is available
@@ -206,7 +216,9 @@ EOL_RETRIES=3             # number of curl retries per product
 
 # --- Setup ---
 mkdir -p "$TEXTFILE_COLLECTOR_DIR"
-TMP_OUTPUT_FILE=$(mktemp)
+# Temp file lives in the collector dir so the final mv is atomic (same filesystem).
+# The textfile collector only reads *.prom, so it never sees the dot-file.
+TMP_OUTPUT_FILE=$(mktemp "$TEXTFILE_COLLECTOR_DIR/.linux_inventory.XXXXXX")
 TMP_EOL_FILE=$(mktemp)
 chmod 644 "$TMP_OUTPUT_FILE" "$TMP_EOL_FILE"
 trap 'rm -f "$TMP_OUTPUT_FILE" "$TMP_EOL_FILE"' EXIT
@@ -377,7 +389,8 @@ TIMEZONE=$(timedatectl 2>/dev/null | awk -F: '/Time zone/ {gsub(/^ +/,"",$2); pr
 # NTP sync status (1=synced, 0=not synced)
 NTP_SYNCED=0
 if command -v timedatectl &>/dev/null; then
-    if timedatectl status 2>/dev/null | grep -qiE '(NTP synchronized|System clock synchronized):\s*yes'; then
+    # here-string, not a pipe: with pipefail, grep -q exiting early can fail the pipeline (SIGPIPE)
+    if grep -qiE '(NTP synchronized|System clock synchronized):\s*yes' <<< "$(timedatectl status 2>/dev/null)"; then
         NTP_SYNCED=1
     fi
 fi
@@ -392,7 +405,7 @@ if command -v firewall-cmd &>/dev/null; then
     fi
 elif command -v ufw &>/dev/null; then
     FIREWALL="ufw"
-    if ufw status 2>/dev/null | grep -q "Status: active"; then
+    if grep -q "Status: active" <<< "$(ufw status 2>/dev/null)"; then
         FIREWALL_ACTIVE=1
     fi
 elif command -v iptables &>/dev/null; then
@@ -606,16 +619,19 @@ elif [[ "$PKG_FAMILY" == "deb" ]]; then
 
     # Build origin/repo lookup from apt-cache policy (best effort, one call)
     declare -A DEB_REPO_MAP
+    # shellcheck disable=SC2046  # word splitting intended: one package name per argument
     while IFS=$'\t' read -r pkg origin; do
         [[ -n "$pkg" ]] && DEB_REPO_MAP["$pkg"]="$origin"
-    done < <(apt-cache policy $(dpkg-query -W -f='${Package}\n' 2>/dev/null) 2>/dev/null | awk '
+    done < <(apt-cache policy $(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\n' 2>/dev/null | awk -F'\t' '$1 ~ /^ii/ {print $2}') 2>/dev/null | awk '
         /^[a-zA-Z0-9]/ { pkg=$1; sub(/:$/,"",pkg) }
         /\*\*\*/ { getline; if ($0 ~ /http/ || $0 ~ /\//) { origin=$2; sub(/^.*\/\//,"",origin); sub(/\/.*/,"",origin); print pkg "\t" origin } }
     ' 2>/dev/null || true)
 
     # SINGLE dpkg-query — all fields in one pass
-    while IFS=$'\t' read -r name version arch size_kb section maintainer summary; do
+    while IFS=$'\t' read -r status name version arch size_kb section maintainer summary; do
         [[ -z "$name" ]] && continue
+        # Only fully installed packages ("ii"); skip removed-but-config-left ("rc") etc.
+        [[ "$status" == ii* ]] || continue
 
         repo="${DEB_REPO_MAP[$name]:-unknown}"
         vendor="$maintainer"
@@ -668,7 +684,7 @@ elif [[ "$PKG_FAMILY" == "deb" ]]; then
             [[ -z "$newest_install" || "$installtime" -gt "$newest_install" ]] && newest_install="$installtime"
         fi
 
-    done < <(dpkg-query -W -f='${Package}\t${Version}\t${Architecture}\t${Installed-Size}\t${Section}\t${Maintainer}\t${binary:Summary}\n' 2>/dev/null) >> "$TMP_OUTPUT_FILE"
+    done < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\t${Version}\t${Architecture}\t${Installed-Size}\t${Section}\t${Maintainer}\t${binary:Summary}\n' 2>/dev/null) >> "$TMP_OUTPUT_FILE"
 fi
 
 
@@ -697,7 +713,8 @@ if [[ "$PKG_MGR" == "dnf" ]]; then
         echo "linux_package_update_available{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((updates_total++)) || true
     done < <(safe_run dnf check-update --quiet | awk 'NF>=3 && $1 !~ /^(Obsoleting|Security:)/ {
-        split($1, a, "."); name=a[1]; arch=a[length(a)];
+        # name.arch — split on the LAST dot only (names like python3.11 contain dots)
+        name=$1; sub(/\.[^.]+$/, "", name); arch=$1; sub(/^.*\./, "", arch);
         print name "\t" $2 "\t" arch
     }') >> "$TMP_OUTPUT_FILE"
 
@@ -710,7 +727,8 @@ if [[ "$PKG_MGR" == "dnf" ]]; then
         echo "linux_package_update_security{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((security_total++)) || true
     done < <(safe_run dnf check-update --security --quiet | awk 'NF>=3 && $1 !~ /^(Obsoleting|Security:)/ {
-        split($1, a, "."); name=a[1]; arch=a[length(a)];
+        # name.arch — split on the LAST dot only (names like python3.11 contain dots)
+        name=$1; sub(/\.[^.]+$/, "", name); arch=$1; sub(/^.*\./, "", arch);
         print name "\t" $2 "\t" arch
     }') >> "$TMP_OUTPUT_FILE"
 
@@ -726,7 +744,7 @@ elif [[ "$PKG_MGR" == "apt" ]]; then
         e_arch=$(prom_escape "$arch")
         echo "linux_package_update_available{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((updates_total++)) || true
-    done < <(apt list --upgradable 2>/dev/null | grep -v "^Listing" | awk -F'[/ ]' '{print $1 "\t" $2 "\t" $3}') >> "$TMP_OUTPUT_FILE"
+    done < <(apt list --upgradable 2>/dev/null | grep -v "^Listing" | awk -F'[/ ]' '{print $1 "\t" $3 "\t" $4}') >> "$TMP_OUTPUT_FILE"
 
     # Security updates (from -security repos)
     while IFS=$'\t' read -r name new_version arch; do
@@ -736,7 +754,7 @@ elif [[ "$PKG_MGR" == "apt" ]]; then
         e_arch=$(prom_escape "$arch")
         echo "linux_package_update_security{package=\"$e_name\",new_version=\"$e_new\",arch=\"$e_arch\"} 1"
         ((security_total++)) || true
-    done < <(apt list --upgradable 2>/dev/null | grep -i "\-security" | awk -F'[/ ]' '{print $1 "\t" $2 "\t" $3}') >> "$TMP_OUTPUT_FILE"
+    done < <(apt list --upgradable 2>/dev/null | grep -i "\-security" | awk -F'[/ ]' '{print $1 "\t" $3 "\t" $4}') >> "$TMP_OUTPUT_FILE"
 
 elif [[ "$PKG_MGR" == "zypper" ]]; then
     while IFS='|' read -r _ name _ new_version arch _; do
@@ -853,8 +871,9 @@ if command -v openssl &>/dev/null; then
 
         # Scan common certificate directories for real certificates
         while IFS= read -r cert_file; do
-            # Skip CA bundles, symlinks, and trust stores to avoid noise
-            [[ -L "$cert_file" ]] && continue
+            # Skip CA bundles, symlinks, and trust stores to avoid noise.
+            # Exception: Let's Encrypt live/*/cert.pem are always symlinks into archive/.
+            [[ -L "$cert_file" && "$cert_file" != /etc/letsencrypt/live/* ]] && continue
             [[ "$cert_file" == */ca-certificates* ]] && continue
             [[ "$cert_file" == */ca-bundle* ]] && continue
             [[ "$cert_file" == */trust/* ]] && continue
@@ -873,15 +892,18 @@ if command -v openssl &>/dev/null; then
             echo "linux_ssl_certificate_expiry_days{path=\"$(prom_escape "$cert_file")\",subject=\"$(prom_escape "$subject")\",issuer=\"$(prom_escape "$issuer")\"} $days_remaining"
             ((cert_count++)) || true
 
-        done < <(find /etc/ssl/certs /etc/ssl/private \
-                      /etc/pki/tls/certs /etc/pki/tls/private \
-                      /etc/letsencrypt/live \
-                      /etc/nginx/ssl /etc/apache2/ssl /etc/httpd/ssl \
-                      /etc/haproxy/ssl /etc/haproxy/certs \
-                      /opt/certs /etc/certs \
-                      -maxdepth 3 -type f \
-                      \( -name "*.pem" -o -name "*.crt" -o -name "*.cer" \) \
-                      2>/dev/null | head -100)  # cap at 100 to avoid runaway scans
+        done < <({
+                    find /etc/ssl/certs /etc/ssl/private \
+                         /etc/pki/tls/certs /etc/pki/tls/private \
+                         /etc/nginx/ssl /etc/apache2/ssl /etc/httpd/ssl \
+                         /etc/haproxy/ssl /etc/haproxy/certs \
+                         /opt/certs /etc/certs \
+                         -maxdepth 3 -type f \
+                         \( -name "*.pem" -o -name "*.crt" -o -name "*.cer" \) \
+                         2>/dev/null || true   # missing dirs make find exit 1; set -e applies here too
+                    # Let's Encrypt: follow symlinks, leaf cert only (skip chain/fullchain duplicates)
+                    find -L /etc/letsencrypt/live -maxdepth 2 -name cert.pem 2>/dev/null || true
+                 } | head -100)  # cap at 100 to avoid runaway scans
 
         echo ""
         echo "# HELP linux_ssl_certificates_total Number of SSL certificates scanned."
@@ -984,7 +1006,7 @@ fi
 # Checks installed software against the endoflife.date lifecycle database.
 # Requires: jq (gracefully skipped if missing).
 #
-# AUTO-MATCH MODE (when eol-full.json exists — pushed by Ansible):
+# AUTO-MATCH MODE (when eol-full.json exists — downloaded automatically, refreshed weekly):
 #   1. Reads ALL ~430 products from the v1 full API dump
 #   2. Scans every installed package (rpm -qa / dpkg -l)
 #   3. Automatically matches installed packages → EOL products
@@ -1032,9 +1054,9 @@ check_eol() {
             [[ -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
         done < <(rpm -qa --qf '%{NAME}\t%{VERSION}\n')
     elif [[ "$PKG_FAMILY" == "deb" ]]; then
-        while IFS=$'\t' read -r pkg ver; do
-            [[ -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
-        done < <(dpkg-query -W -f='${Package}\t${Version}\n' 2>/dev/null)
+        while IFS=$'\t' read -r status pkg ver; do
+            [[ "$status" == ii* && -n "$pkg" ]] && INSTALLED_PKGS["$pkg"]="$ver"
+        done < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\t${Version}\n' 2>/dev/null)
     fi
 
     # =========================================================================
@@ -1573,11 +1595,26 @@ check_eol() {
     } >> "$TMP_EOL_FILE"
 }
 
-# --- Run EOL check in PARALLEL (runs in background while main output finalises) ---
+# --- Refresh the endoflife.date full dump (if missing or older than 7 days) ---
+# Best effort: on any failure the existing file (if any) is kept as-is.
+EOL_DUMP_MAX_AGE=$((7 * 86400))
+if command -v curl &>/dev/null && command -v jq &>/dev/null; then
+    dump_age=$EOL_DUMP_MAX_AGE
+    [[ -f "$EOL_FULL_DUMP" ]] && dump_age=$(( $(date +%s) - $(stat -c %Y "$EOL_FULL_DUMP" 2>/dev/null || echo 0) ))
+    if [[ $dump_age -ge $EOL_DUMP_MAX_AGE ]]; then
+        if curl -sf --max-time 60 -H "Accept: application/json" \
+                "${EOL_API_BASE}/products/full" -o "${EOL_FULL_DUMP}.tmp" 2>/dev/null \
+           && jq -e '.result | length > 0' "${EOL_FULL_DUMP}.tmp" &>/dev/null; then
+            mv "${EOL_FULL_DUMP}.tmp" "$EOL_FULL_DUMP"
+        else
+            rm -f "${EOL_FULL_DUMP}.tmp"
+        fi
+    fi
+fi
+
+# --- Run EOL check in a subshell so a failure there never blocks the inventory ---
 check_eol &
 eol_pid=$!
-
-# --- Wait for the parallel EOL check to finish, then merge its output ---
 wait "$eol_pid" 2>/dev/null || true
 if [[ -s "$TMP_EOL_FILE" ]]; then
     cat "$TMP_EOL_FILE" >> "$TMP_OUTPUT_FILE"
@@ -1586,7 +1623,7 @@ fi
 # --- Final total duration (including EOL) ---
 {
     echo ""
-    echo "# HELP linux_inventory_script_duration_total_seconds Total wall-clock time including parallel EOL checks."
+    echo "# HELP linux_inventory_script_duration_total_seconds Total wall-clock time including EOL checks."
     echo "# TYPE linux_inventory_script_duration_total_seconds gauge"
     echo "linux_inventory_script_duration_total_seconds $SECONDS"
 } >> "$TMP_OUTPUT_FILE"
@@ -1601,6 +1638,12 @@ INVENTORY_SCRIPT_EOF
 chmod 755 "${INSTALL_DIR}/linux_inventory.sh"
 log "Deployed linux_inventory.sh ($(wc -l < "${INSTALL_DIR}/linux_inventory.sh") lines)"
 
+# Older setup.sh installs put the script in /usr/local/bin — remove that copy
+if [[ -f "$LEGACY_SCRIPT" && "$LEGACY_SCRIPT" != "${INSTALL_DIR}/linux_inventory.sh" ]]; then
+    rm -f "$LEGACY_SCRIPT"
+    log "Removed old copy at $LEGACY_SCRIPT"
+fi
+
 # =================================================================
 # STEP 4: Deploy eol-products.conf (only if not already present)
 # =================================================================
@@ -1611,12 +1654,12 @@ else
 
     cat > "${INSTALL_DIR}/eol-products.conf" << 'EOL_CONFIG_EOF'
 # =============================================================================
-# EOL Product Overrides — /data/software/.../eol-products.conf
+# EOL Product Overrides — eol-products.conf (next to linux_inventory.sh)
 # =============================================================================
 #
 # *** YOU PROBABLY DON'T NEED TO ADD ANYTHING HERE ***
 #
-# When eol-full.json is present (pushed by Ansible), the script AUTO-MATCHES
+# When eol-full.json is present (downloaded automatically), the script AUTO-MATCHES
 # every installed package against all 430+ products in endoflife.date.
 # Docker, PostgreSQL, Nginx, Redis, RabbitMQ, etc. are found automatically.
 #
@@ -1698,13 +1741,25 @@ fi
 if [[ "$DO_CRON" == "true" ]]; then
     info "Setting up cron job..."
 
-    CRON_JOB="${CRON_SCHEDULE} ${INSTALL_DIR}/linux_inventory.sh > /dev/null 2>&1"
-    CRON_COMMENT="# Linux software inventory collection"
+    mkdir -p "$(dirname "$CRON_FILE")"
+    if ! command -v cron &>/dev/null && ! command -v crond &>/dev/null; then
+        warn "No cron daemon found — install 'cron' (Debian/Ubuntu) or 'cronie' (RHEL) for scheduled runs."
+    fi
+    cat > "$CRON_FILE" <<CRON_EOF
+# Linux software & system inventory for Prometheus
+# Managed by deploy-inventory.sh (alloy-bootstrap software-inventory pack)
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+${CRON_SCHEDULE} root ${INSTALL_DIR}/linux_inventory.sh >/dev/null 2>&1
+CRON_EOF
+    chmod 644 "$CRON_FILE"
 
-    # Remove old entry if present, then add new one
-    (crontab -l 2>/dev/null | grep -v "linux_inventory.sh" ; echo "$CRON_COMMENT" ; echo "$CRON_JOB") | crontab -
+    # Older versions used root's crontab — remove that entry so it doesn't run twice
+    if grep -q "linux_inventory.sh" <<< "$(crontab -l 2>/dev/null)"; then
+        crontab -l 2>/dev/null | grep -v "linux_inventory.sh" | crontab - 2>/dev/null || true
+    fi
 
-    log "Cron job created: ${CRON_SCHEDULE}"
+    log "Cron job created: ${CRON_FILE} (${CRON_SCHEDULE})"
 else
     warn "Skipping cron setup (--no-cron)."
 fi
@@ -1740,7 +1795,7 @@ echo "  Script:             ${INSTALL_DIR}/linux_inventory.sh"
 echo "  EOL config:         ${INSTALL_DIR}/eol-products.conf"
 echo "  EOL data:           ${INSTALL_DIR}/eol-full.json"
 echo "  Metrics output:     ${TEXTFILE_DIR}/linux_inventory.prom"
-echo "  Cron schedule:      ${CRON_SCHEDULE}"
+echo "  Cron schedule:      ${CRON_SCHEDULE} (${CRON_FILE})"
 echo ""
 echo "  To re-run manually: ${INSTALL_DIR}/linux_inventory.sh"
 echo "  To uninstall:       $0 --uninstall"

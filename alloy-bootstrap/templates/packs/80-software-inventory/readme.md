@@ -13,7 +13,7 @@ A comprehensive Prometheus-based solution for Linux fleet inventory management, 
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Unknowlars/Grafana-alloy-bootstrap/main/alloy-bootstrap/templates/packs/80-software-inventory/screenshots/End_of_life_tracking.png" alt="Fleet Overview, Security and Certificates" width="90%" />
+  <img src="https://raw.githubusercontent.com/Unknowlars/Grafana-alloy-bootstrap/main/alloy-bootstrap/templates/packs/80-software-inventory/screenshots/End_of_life_tracking.png" alt="End of Life Tracking" width="90%" />
   <p><em>End of Life Tracking</em></p>
 </div>
 
@@ -89,45 +89,41 @@ A comprehensive Prometheus-based solution for Linux fleet inventory management, 
 curl -sL https://raw.githubusercontent.com/Unknowlars/Grafana-alloy-bootstrap/refs/heads/main/alloy-bootstrap/templates/packs/80-software-inventory/deploy-inventory.sh | sudo bash
 ```
 
-### Option 2: Manual Installation
+### Option 2: From a Git Clone
 
 ```bash
-# Clone or download the repository
 git clone https://github.com/Unknowlars/Grafana-alloy-bootstrap.git
-cd alloy-bootstrap/templates/packs/80-software-inventory
-
-# Deploy the script
-sudo install -m 0755 linux_inventory.sh /usr/local/bin/
-
-# Create directories
-sudo mkdir -p /var/lib/prometheus/node-exporter
-
-# Run initial collection
-sudo /usr/local/bin/linux_inventory.sh
-
-# Set up cron (every 6 hours)
-echo "0 */6 * * * root /usr/local/bin/linux_inventory.sh >/dev/null 2>&1" | sudo tee /etc/cron.d/linux-inventory
+cd Grafana-alloy-bootstrap/alloy-bootstrap/templates/packs/80-software-inventory
+sudo ./deploy-inventory.sh
 ```
 
 ### Option 3: Alloy Bootstrap Integration
 
-If you're using the alloy-bootstrap, the pack is automatically deployed when selected during `setup.sh`:
+If you're using alloy-bootstrap, select the `software-inventory` pack in `setup.sh`. It runs the same `deploy-inventory.sh` installer and also adds the Alloy scrape config:
 
 ```bash
-./setup.sh
+sudo ./alloy-bootstrap/setup.sh
 # Select "software-inventory" pack when prompted
 ```
+
+All three options give the same result: dependencies (`jq`, `curl`, `openssl`) installed, script in `/opt/linux-inventory`, cron job in `/etc/cron.d/linux-inventory` (every 6 hours) and an initial run.
+
+> **Upgrading from an older version?** Older installs used `/usr/local/bin/linux_inventory.sh` or
+> `/data/software/application_scripts/software_inventory/` with a root crontab entry. The installer
+> removes the old script and cron entry automatically; an old `/data/software/...` directory can be deleted by hand.
 
 ## Configuration
 
 ### Directory Structure
 
 ```
-/data/software/application_scripts/software_inventory/
+/opt/linux-inventory/
 ├── linux_inventory.sh      # Main collection script
 ├── eol-products.conf       # Custom EOL product overrides (optional)
-├── eol-full.json           # Full endoflife.date API dump (auto-fetched)
-└── eol-cache/              # Per-product cache fallback directory
+├── eol-full.json           # Full endoflife.date API dump (auto-fetched, refreshed weekly)
+└── eol-cache/              # Per-product cache fallback directory (only used without eol-full.json)
+
+/etc/cron.d/linux-inventory # Cron job (every 6 hours)
 ```
 
 ### Output Location
@@ -137,9 +133,13 @@ Metrics are written to:
 /var/lib/prometheus/node-exporter/linux_inventory.prom
 ```
 
+The file is written to a temp file in the same directory and then moved into place, so a scrape never sees a half-written file.
+
+**Series volume:** each installed package produces ~3 series (`linux_installed_package`, `linux_package_install_time_seconds`, `linux_package_size_bytes`), so a typical host with 1,000–2,000 packages adds 3,000–6,000 series.
+
 ### EOL Auto-Discovery
 
-When `eol-full.json` is present (fetched automatically by the installer), the script:
+When `eol-full.json` is present (fetched by the installer and refreshed by the script when older than 7 days), the script:
 
 1. Loads the complete product database from endoflife.date (~430 products)
 2. Scans all installed packages
@@ -187,6 +187,8 @@ The script includes intelligent mapping for 100+ products where package names di
 | `linux_memory_total_bytes` | gauge | Total physical memory |
 | `linux_swap_total_bytes` | gauge | Total swap space |
 | `linux_rootfs_*_bytes` | gauge | Root filesystem size/used/available |
+| `linux_logged_in_users` | gauge | Currently logged in user sessions |
+| `linux_local_user_accounts` | gauge | Local user accounts (UID >= 1000) |
 
 ### Package Inventory
 
@@ -199,6 +201,10 @@ The script includes intelligent mapping for 100+ products where package names di
 | `linux_inventory_size_bytes_total` | gauge | Total size of all packages |
 | `linux_inventory_packages_by_repo` | gauge | Package count per repository |
 | `linux_inventory_packages_by_vendor` | gauge | Package count per vendor |
+| `linux_inventory_packages_by_arch` | gauge | Package count per architecture |
+| `linux_inventory_packages_by_group` | gauge | Package count per group/section |
+| `linux_inventory_oldest_install_seconds` | gauge | Install timestamp of the oldest package |
+| `linux_inventory_newest_install_seconds` | gauge | Install timestamp of the newest package |
 
 ### Updates
 
@@ -220,6 +226,7 @@ The script includes intelligent mapping for 100+ products where package names di
 | `linux_eol_products_checked` | gauge | Total products checked |
 | `linux_eol_products_ok` | gauge | Products still supported |
 | `linux_eol_products_expired` | gauge | Products past EOL |
+| `linux_eol_data_source` | gauge | EOL data source in use (`full_dump` or `per_product_cache`) |
 
 ### Security
 
@@ -240,11 +247,14 @@ The script includes intelligent mapping for 100+ products where package names di
 | `linux_ntp_synced` | gauge | NTP synchronization status |
 | `linux_firewall_active` | gauge | Firewall active status |
 | `linux_listening_port` | gauge | TCP listening ports with process |
+| `linux_docker_info` | gauge | Docker engine version (label) |
 | `linux_docker_*` | gauge | Docker containers and images |
+| `linux_inventory_last_update_seconds` | gauge | Timestamp of the last successful run |
+| `linux_inventory_script_duration_seconds` | gauge | Script run time (without / `_total_` with EOL checks) |
 
 ## Grafana Dashboard
 
-A comprehensive Grafana dashboard is included (`grafana-linux-inventory-dashboard.json`) with:
+A comprehensive Grafana dashboard is included (`grafana-linux-inventory-dashboard.json`). Import it via **Dashboards → New → Import** and pick your Prometheus-compatible datasource (Prometheus, Mimir, VictoriaMetrics); the `datasource` dropdown on the dashboard lets you switch later. It contains:
 
 ### Executive Summary
 - Host count, total packages, pending updates
@@ -289,10 +299,33 @@ The included `config.alloy.tmpl` configures Grafana Alloy to:
 3. Forward to Prometheus remote write endpoint
 
 ```alloy
+// Separate unix exporter instance that ONLY runs the textfile collector.
+// This avoids conflicts with the host-metrics pack's unix exporter.
 prometheus.exporter.unix "software_inventory" {
   set_collectors = ["textfile"]
   textfile {
     directory = "/var/lib/prometheus/node-exporter"
+  }
+}
+
+discovery.relabel "software_inventory" {
+  targets = prometheus.exporter.unix.software_inventory.targets
+  rule {
+    target_label = "instance"
+    replacement  = constants.hostname
+  }
+  rule {
+    target_label = "job"
+    replacement  = "integrations/software_inventory"
+  }
+}
+
+prometheus.relabel "software_inventory" {
+  forward_to = [prometheus.remote_write.local.receiver]
+  rule {
+    source_labels = ["__name__"]
+    regex         = "linux_.*"
+    action        = "keep"
   }
 }
 
@@ -302,6 +335,9 @@ prometheus.scrape "software_inventory" {
   forward_to      = [prometheus.relabel.software_inventory.receiver]
 }
 ```
+
+Outside alloy-bootstrap, replace `prometheus.remote_write.local.receiver` with your own remote_write component. Plain node_exporter users can instead point `--collector.textfile.directory` at `/var/lib/prometheus/node-exporter`.
+
 ## Deployment Options
 
 ### Installer Flags
@@ -311,10 +347,10 @@ deploy-inventory.sh [OPTIONS]
 
 Options:
   --no-cron       Skip cron job creation
-  --no-fetch      Skip EOL API fetch (use if no internet)
+  --no-fetch      Skip EOL API fetch at install (the script still retries weekly)
   --no-run        Skip initial inventory run
   --uninstall     Remove everything
-  --dir <path>    Install directory (default: /data/software/application_scripts/software_inventory)
+  --dir <path>    Install directory (default: /opt/linux-inventory)
   --cron <expr>   Cron schedule (default: "0 */6 * * *")
 ```
 
@@ -329,9 +365,9 @@ sudo ./deploy-inventory.sh --uninstall
 ### No EOL Data
 
 If EOL metrics show `status="no_data"`:
-1. Ensure `jq` is installed
+1. Ensure `jq` and `curl` are installed
 2. Check internet connectivity to endoflife.date
-3. Verify `eol-full.json` exists and is valid JSON
+3. Verify `/opt/linux-inventory/eol-full.json` exists and is valid JSON (`jq empty eol-full.json`)
 4. Check cache directory permissions
 
 ### Missing Packages
@@ -344,13 +380,13 @@ If packages aren't appearing:
 ### Certificate Scanning Fails
 
 If SSL metrics are missing:
-1. Install OpenSSL: `sudo dnf install openssl`
+1. Install OpenSSL: `sudo apt install openssl` / `sudo dnf install openssl`
 2. Check certificate directory permissions
 3. Verify certificates are valid X.509 format
 
 ### Script Execution Time
 
-The script runs EOL checks in parallel for performance. If it's slow:
+If the script is slow:
 1. Check network connectivity to endoflife.date
 2. Use the full dump (`eol-full.json`) instead of per-product cache
 3. Reduce certificate scan depth
@@ -365,18 +401,22 @@ The script runs EOL checks in parallel for performance. If it's slow:
 | API calls (full dump mode) | 0 per run |
 | API calls (legacy mode) | 1 per product |
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed between versions and upgrade notes.
+
 ## Contributing
 
 1. Fork the repository
 2. Create a feature branch
-3. Add tests for new functionality
+3. Test on at least one DEB- and one RPM-based distro
 4. Submit a pull request
 
 
 ## Credits
 
 - EOL data provided by [endoflife.date](https://endoflife.date)
-- Dashboard designed for Grafana 10+
+- Dashboard built for Grafana 12+
 - Compatible with Prometheus, VictoriaMetrics, Mimir
 
 ## Related Projects

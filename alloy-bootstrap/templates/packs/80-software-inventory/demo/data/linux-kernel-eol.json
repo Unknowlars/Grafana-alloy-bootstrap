@@ -1,0 +1,683 @@
+{
+  "name": "linux",
+  "aliases": [
+    "linuxkernel",
+    "linux-kernel"
+  ],
+  "label": "Linux Kernel",
+  "category": "os",
+  "tags": [
+    "linux-foundation",
+    "os"
+  ],
+  "versionCommand": "uname -r",
+  "identifiers": [
+    {
+      "type": "cpe",
+      "id": "cpe:/o:linux:linux_kernel"
+    },
+    {
+      "type": "cpe",
+      "id": "cpe:2.3:o:linux:linux_kernel"
+    }
+  ],
+  "labels": {
+    "eoas": null,
+    "discontinued": null,
+    "eol": "Security Support",
+    "eoes": null
+  },
+  "links": {
+    "icon": "https://cdn.jsdelivr.net/npm/simple-icons/icons/linux.svg",
+    "html": "https://endoflife.date/linux",
+    "releasePolicy": "https://www.kernel.org/"
+  },
+  "releases": [
+    {
+      "name": "7.3",
+      "codename": null,
+      "label": "7.3",
+      "releaseDate": "2026-10-18",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": false,
+      "eolFrom": null,
+      "isMaintained": true,
+      "latest": {
+        "name": "7.3.8",
+        "date": "2026-12-06",
+        "link": "https://kernelnewbies.org/Linux_7.3"
+      },
+      "custom": null
+    },
+    {
+      "name": "7.2",
+      "codename": null,
+      "label": "7.2",
+      "releaseDate": "2026-08-16",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-11-01",
+      "isMaintained": false,
+      "latest": {
+        "name": "7.2.15",
+        "date": "2026-11-01",
+        "link": "https://kernelnewbies.org/Linux_7.2"
+      },
+      "custom": null
+    },
+    {
+      "name": "7.1",
+      "codename": null,
+      "label": "7.1",
+      "releaseDate": "2026-06-14",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-09-02",
+      "isMaintained": false,
+      "latest": {
+        "name": "7.1.13",
+        "date": "2026-09-02",
+        "link": "https://kernelnewbies.org/Linux_7.1"
+      },
+      "custom": null
+    },
+    {
+      "name": "7.0",
+      "codename": null,
+      "label": "7.0",
+      "releaseDate": "2026-04-12",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-06-27",
+      "isMaintained": false,
+      "latest": {
+        "name": "7.0.14",
+        "date": "2026-06-27",
+        "link": "https://kernelnewbies.org/Linux_7.0"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.19",
+      "codename": null,
+      "label": "6.19",
+      "releaseDate": "2026-02-08",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-04-22",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.19.14",
+        "date": "2026-04-22",
+        "link": "https://kernelnewbies.org/Linux_6.19"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.18",
+      "codename": null,
+      "label": "6.18 (LTS)",
+      "releaseDate": "2025-11-30",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": false,
+      "eolFrom": "2028-12-31",
+      "isMaintained": true,
+      "latest": {
+        "name": "6.18.67",
+        "date": "2026-12-06",
+        "link": "https://kernelnewbies.org/Linux_6.18"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.17",
+      "codename": null,
+      "label": "6.17",
+      "releaseDate": "2025-09-28",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-12-18",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.17.13",
+        "date": "2025-12-18",
+        "link": "https://kernelnewbies.org/Linux_6.17"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.16",
+      "codename": null,
+      "label": "6.16",
+      "releaseDate": "2025-07-27",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-10-12",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.16.12",
+        "date": "2025-10-12",
+        "link": "https://kernelnewbies.org/Linux_6.16"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.15",
+      "codename": null,
+      "label": "6.15",
+      "releaseDate": "2025-05-25",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-08-20",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.15.11",
+        "date": "2025-08-20",
+        "link": "https://kernelnewbies.org/Linux_6.15"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.14",
+      "codename": null,
+      "label": "6.14",
+      "releaseDate": "2025-03-24",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-06-10",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.14.11",
+        "date": "2025-06-10",
+        "link": "https://kernelnewbies.org/Linux_6.14"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.13",
+      "codename": null,
+      "label": "6.13",
+      "releaseDate": "2025-01-19",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-04-20",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.13.12",
+        "date": "2025-04-20",
+        "link": "https://kernelnewbies.org/Linux_6.13"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.12",
+      "codename": null,
+      "label": "6.12 (LTS)",
+      "releaseDate": "2024-11-17",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": false,
+      "eolFrom": "2028-12-31",
+      "isMaintained": true,
+      "latest": {
+        "name": "6.12.121",
+        "date": "2026-12-06",
+        "link": "https://kernelnewbies.org/Linux_6.12"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.11",
+      "codename": null,
+      "label": "6.11",
+      "releaseDate": "2024-09-15",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-12-05",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.11.11",
+        "date": "2024-12-05",
+        "link": "https://kernelnewbies.org/Linux_6.11"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.10",
+      "codename": null,
+      "label": "6.10",
+      "releaseDate": "2024-07-14",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-10-10",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.10.14",
+        "date": "2024-10-10",
+        "link": "https://kernelnewbies.org/Linux_6.10"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.9",
+      "codename": null,
+      "label": "6.9",
+      "releaseDate": "2024-05-12",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-07-27",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.9.12",
+        "date": "2024-07-27",
+        "link": "https://kernelnewbies.org/Linux_6.9"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.8",
+      "codename": null,
+      "label": "6.8",
+      "releaseDate": "2024-03-10",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-05-30",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.8.12",
+        "date": "2024-05-30",
+        "link": "https://kernelnewbies.org/Linux_6.8"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.7",
+      "codename": null,
+      "label": "6.7",
+      "releaseDate": "2024-01-07",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-04-03",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.7.12",
+        "date": "2024-04-03",
+        "link": "https://kernelnewbies.org/Linux_6.7"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.6",
+      "codename": null,
+      "label": "6.6 (LTS)",
+      "releaseDate": "2023-10-30",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": false,
+      "eolFrom": "2027-12-31",
+      "isMaintained": true,
+      "latest": {
+        "name": "6.6.164",
+        "date": "2026-12-06",
+        "link": "https://kernelnewbies.org/Linux_6.6"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.5",
+      "codename": null,
+      "label": "6.5",
+      "releaseDate": "2023-08-27",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-11-28",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.5.13",
+        "date": "2023-11-28",
+        "link": "https://kernelnewbies.org/Linux_6.5"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.4",
+      "codename": null,
+      "label": "6.4",
+      "releaseDate": "2023-06-25",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-09-13",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.4.16",
+        "date": "2023-09-13",
+        "link": "https://kernelnewbies.org/Linux_6.4"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.3",
+      "codename": null,
+      "label": "6.3",
+      "releaseDate": "2023-04-23",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-07-11",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.3.13",
+        "date": "2023-07-11",
+        "link": "https://kernelnewbies.org/Linux_6.3"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.2",
+      "codename": null,
+      "label": "6.2",
+      "releaseDate": "2023-02-19",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-05-17",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.2.16",
+        "date": "2023-05-17",
+        "link": "https://kernelnewbies.org/Linux_6.2"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.1",
+      "codename": null,
+      "label": "6.1 (LTS)",
+      "releaseDate": "2022-12-11",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": false,
+      "eolFrom": "2027-12-31",
+      "isMaintained": true,
+      "latest": {
+        "name": "6.1.194",
+        "date": "2026-12-06",
+        "link": "https://kernelnewbies.org/Linux_6.1"
+      },
+      "custom": null
+    },
+    {
+      "name": "6.0",
+      "codename": null,
+      "label": "6.0",
+      "releaseDate": "2022-10-02",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-01-12",
+      "isMaintained": false,
+      "latest": {
+        "name": "6.0.19",
+        "date": "2023-01-12",
+        "link": "https://kernelnewbies.org/Linux_6.0"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.19",
+      "codename": null,
+      "label": "5.19",
+      "releaseDate": "2022-07-31",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2022-10-24",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.19.17",
+        "date": "2022-10-24",
+        "link": "https://kernelnewbies.org/Linux_5.19"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.18",
+      "codename": null,
+      "label": "5.18",
+      "releaseDate": "2022-05-22",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2022-08-21",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.18.19",
+        "date": "2022-08-21",
+        "link": "https://kernelnewbies.org/Linux_5.18"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.17",
+      "codename": null,
+      "label": "5.17",
+      "releaseDate": "2022-03-20",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2022-06-14",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.17.15",
+        "date": "2022-06-14",
+        "link": "https://kernelnewbies.org/Linux_5.17"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.16",
+      "codename": null,
+      "label": "5.16",
+      "releaseDate": "2022-01-09",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2022-04-13",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.16.20",
+        "date": "2022-04-13",
+        "link": "https://kernelnewbies.org/Linux_5.16"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.15",
+      "codename": null,
+      "label": "5.15 (LTS)",
+      "releaseDate": "2021-10-31",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-12-01",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.15.227",
+        "date": "2026-12-01",
+        "link": "https://kernelnewbies.org/Linux_5.15"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.14",
+      "codename": null,
+      "label": "5.14",
+      "releaseDate": "2021-08-29",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2021-11-21",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.14.21",
+        "date": "2021-11-21",
+        "link": "https://kernelnewbies.org/Linux_5.14"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.13",
+      "codename": null,
+      "label": "5.13",
+      "releaseDate": "2021-06-27",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2021-09-18",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.13.19",
+        "date": "2021-09-18",
+        "link": "https://kernelnewbies.org/Linux_5.13"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.12",
+      "codename": null,
+      "label": "5.12",
+      "releaseDate": "2021-04-25",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2021-07-20",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.12.19",
+        "date": "2021-07-20",
+        "link": "https://kernelnewbies.org/Linux_5.12"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.11",
+      "codename": null,
+      "label": "5.11",
+      "releaseDate": "2021-02-14",
+      "isLts": false,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2021-05-19",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.11.22",
+        "date": "2021-05-19",
+        "link": "https://kernelnewbies.org/Linux_5.11"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.10",
+      "codename": null,
+      "label": "5.10 (LTS)",
+      "releaseDate": "2020-12-13",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2026-12-01",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.10.276",
+        "date": "2026-12-01",
+        "link": "https://kernelnewbies.org/Linux_5.10"
+      },
+      "custom": null
+    },
+    {
+      "name": "5.4",
+      "codename": null,
+      "label": "5.4 (LTS)",
+      "releaseDate": "2019-11-25",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2025-12-03",
+      "isMaintained": false,
+      "latest": {
+        "name": "5.4.302",
+        "date": "2025-12-03",
+        "link": "https://kernelnewbies.org/Linux_5.4"
+      },
+      "custom": null
+    },
+    {
+      "name": "4.19",
+      "codename": null,
+      "label": "4.19 (LTS)",
+      "releaseDate": "2018-10-22",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-12-05",
+      "isMaintained": false,
+      "latest": {
+        "name": "4.19.325",
+        "date": "2024-12-05",
+        "link": "https://kernelnewbies.org/Linux_4.19"
+      },
+      "custom": null
+    },
+    {
+      "name": "4.14",
+      "codename": null,
+      "label": "4.14 (LTS)",
+      "releaseDate": "2017-11-12",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2024-01-10",
+      "isMaintained": false,
+      "latest": {
+        "name": "4.14.336",
+        "date": "2024-01-10",
+        "link": "https://kernelnewbies.org/Linux_4.14"
+      },
+      "custom": null
+    },
+    {
+      "name": "4.9",
+      "codename": null,
+      "label": "4.9 (LTS)",
+      "releaseDate": "2016-12-11",
+      "isLts": true,
+      "ltsFrom": null,
+      "isEol": true,
+      "eolFrom": "2023-01-07",
+      "isMaintained": false,
+      "latest": {
+        "name": "4.9.337",
+        "date": "2023-01-07",
+        "link": "https://kernelnewbies.org/Linux_4.9"
+      },
+      "custom": null
+    }
+  ]
+}

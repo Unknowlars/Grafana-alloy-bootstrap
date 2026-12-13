@@ -1,0 +1,579 @@
+linux_system_info{os_id="ubuntu",os_name="Ubuntu",os_version="24.04",os_pretty="Ubuntu 24.04.5 LTS",pkg_manager="apt"} 1
+linux_installed_package{package="adduser",version="3.137ubuntu1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="add and remove users and groups",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="adduser",version="3.137ubuntu1",arch="all"} 1797177981
+linux_package_size_bytes{package="adduser",version="3.137ubuntu1",arch="all"} 462848
+linux_installed_package{package="apt",version="2.8.4ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="APT Development Team",group="admin",summary="commandline package manager",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="apt",version="2.8.4ubuntu0.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="apt",version="2.8.4ubuntu0.1",arch="amd64"} 4206592
+linux_installed_package{package="base-files",version="13ubuntu10.5",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Debian base system miscellaneous files",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="base-files",version="13ubuntu10.5",arch="amd64"} 1795183778
+linux_package_size_bytes{package="base-files",version="13ubuntu10.5",arch="amd64"} 436224
+linux_installed_package{package="base-passwd",version="3.6.3build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Debian base system master password and group files",install_epoch="1795183407"} 1
+linux_package_install_time_seconds{package="base-passwd",version="3.6.3build1",arch="amd64"} 1795183407
+linux_package_size_bytes{package="base-passwd",version="3.6.3build1",arch="amd64"} 260096
+linux_installed_package{package="bash",version="5.2.21-2ubuntu4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="shells",summary="GNU Bourne Again SHell",install_epoch="1795183411"} 1
+linux_package_install_time_seconds{package="bash",version="5.2.21-2ubuntu4",arch="amd64"} 1795183411
+linux_package_size_bytes{package="bash",version="5.2.21-2ubuntu4",arch="amd64"} 1945600
+linux_installed_package{package="bsdutils",version="1:2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="utils",summary="basic utilities from 4.4BSD-Lite",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="bsdutils",version="1:2.39.3-9ubuntu6.6",arch="amd64"} 1795183778
+linux_package_size_bytes{package="bsdutils",version="1:2.39.3-9ubuntu6.6",arch="amd64"} 295936
+linux_installed_package{package="ca-certificates",version="20261130ubuntu0.24.04.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="misc",summary="Common CA certificates",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="ca-certificates",version="20261130ubuntu0.24.04.1",arch="all"} 1797177981
+linux_package_size_bytes{package="ca-certificates",version="20261130ubuntu0.24.04.1",arch="all"} 321536
+linux_installed_package{package="certbot",version="2.9.0-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="web",summary="automatically configure HTTPS using Let's Encrypt",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="certbot",version="2.9.0-1",arch="all"} 1797177983
+linux_package_size_bytes{package="certbot",version="2.9.0-1",arch="all"} 134144
+linux_installed_package{package="containerd",version="2.2.1-0ubuntu1~24.04.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="daemon to control runC",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="containerd",version="2.2.1-0ubuntu1~24.04.4",arch="amd64"} 1797177982
+linux_package_size_bytes{package="containerd",version="2.2.1-0ubuntu1~24.04.4",arch="amd64"} 103240704
+linux_installed_package{package="coreutils",version="9.4-3ubuntu6.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU core utilities",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="coreutils",version="9.4-3ubuntu6.3",arch="amd64"} 1795183778
+linux_package_size_bytes{package="coreutils",version="9.4-3ubuntu6.3",arch="amd64"} 7110656
+linux_installed_package{package="curl",version="8.5.0-2ubuntu10.16",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="web",summary="command line tool for transferring data with URL syntax",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="curl",version="8.5.0-2ubuntu10.16",arch="amd64"} 1797177992
+linux_package_size_bytes{package="curl",version="8.5.0-2ubuntu10.16",arch="amd64"} 536576
+linux_installed_package{package="dash",version="0.5.12-6ubuntu5",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="shells",summary="POSIX-compliant shell",install_epoch="1795183424"} 1
+linux_package_install_time_seconds{package="dash",version="0.5.12-6ubuntu5",arch="amd64"} 1795183424
+linux_package_size_bytes{package="dash",version="0.5.12-6ubuntu5",arch="amd64"} 191488
+linux_installed_package{package="debconf",version="1.5.86ubuntu1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Debian configuration management system",install_epoch="1795183428"} 1
+linux_package_install_time_seconds{package="debconf",version="1.5.86ubuntu1",arch="all"} 1795183428
+linux_package_size_bytes{package="debconf",version="1.5.86ubuntu1",arch="all"} 504832
+linux_installed_package{package="debianutils",version="5.17build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="Miscellaneous utilities specific to Debian",install_epoch="1795183432"} 1
+linux_package_install_time_seconds{package="debianutils",version="5.17build1",arch="amd64"} 1795183432
+linux_package_size_bytes{package="debianutils",version="5.17build1",arch="amd64"} 229376
+linux_installed_package{package="diffutils",version="1:3.10-1ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="File comparison utilities",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="diffutils",version="1:3.10-1ubuntu0.1",arch="amd64"} 1795183778
+linux_package_size_bytes{package="diffutils",version="1:3.10-1ubuntu0.1",arch="amd64"} 462848
+linux_installed_package{package="docker.io",version="29.1.3-0ubuntu3~24.04.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Linux container runtime",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="docker.io",version="29.1.3-0ubuntu3~24.04.2",arch="amd64"} 1797177983
+linux_package_size_bytes{package="docker.io",version="29.1.3-0ubuntu3~24.04.2",arch="amd64"} 137325568
+linux_installed_package{package="dpkg",version="1.22.6ubuntu6.6",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Debian package management system",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="dpkg",version="1.22.6ubuntu6.6",arch="amd64"} 1795183779
+linux_package_size_bytes{package="dpkg",version="1.22.6ubuntu6.6",arch="amd64"} 6387712
+linux_installed_package{package="e2fsprogs",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="ext2/ext3/ext4 file system utilities",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="e2fsprogs",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="e2fsprogs",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1540096
+linux_installed_package{package="findutils",version="4.9.0-5build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="utilities for finding files--find, xargs",install_epoch="1795183449"} 1
+linux_package_install_time_seconds{package="findutils",version="4.9.0-5build1",arch="amd64"} 1795183449
+linux_package_size_bytes{package="findutils",version="4.9.0-5build1",arch="amd64"} 565248
+linux_installed_package{package="gcc-14-base",version="14.2.0-4ubuntu2~24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core developers",group="libs",summary="GCC, the GNU Compiler Collection (base package)",install_epoch="1795183777"} 1
+linux_package_install_time_seconds{package="gcc-14-base",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 1795183777
+linux_package_size_bytes{package="gcc-14-base",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 115712
+linux_installed_package{package="gpgv",version="2.4.4-2ubuntu17.6",arch="amd64",repo="security.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU privacy guard - signature verification tool",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="gpgv",version="2.4.4-2ubuntu17.6",arch="amd64"} 1795183780
+linux_package_size_bytes{package="gpgv",version="2.4.4-2ubuntu17.6",arch="amd64"} 345088
+linux_installed_package{package="grep",version="3.11-4build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU grep, egrep and fgrep",install_epoch="1795183462"} 1
+linux_package_install_time_seconds{package="grep",version="3.11-4build1",arch="amd64"} 1795183462
+linux_package_size_bytes{package="grep",version="3.11-4build1",arch="amd64"} 352256
+linux_installed_package{package="gzip",version="1.12-1ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU compression utilities",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="gzip",version="1.12-1ubuntu3.2",arch="amd64"} 1795183779
+linux_package_size_bytes{package="gzip",version="1.12-1ubuntu3.2",arch="amd64"} 249856
+linux_installed_package{package="hostname",version="3.23+nmu2ubuntu2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="utility to set/show the host name or domain name",install_epoch="1795183470"} 1
+linux_package_install_time_seconds{package="hostname",version="3.23+nmu2ubuntu2",arch="amd64"} 1795183470
+linux_package_size_bytes{package="hostname",version="3.23+nmu2ubuntu2",arch="amd64"} 47104
+linux_installed_package{package="init-system-helpers",version="1.66ubuntu1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="helper tools for all init systems",install_epoch="1795183474"} 1
+linux_package_install_time_seconds{package="init-system-helpers",version="1.66ubuntu1",arch="all"} 1795183474
+linux_package_size_bytes{package="init-system-helpers",version="1.66ubuntu1",arch="all"} 133120
+linux_installed_package{package="iproute2",version="6.1.0-1ubuntu6.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="net",summary="networking and traffic control tools",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="iproute2",version="6.1.0-1ubuntu6.4",arch="amd64"} 1797177981
+linux_package_size_bytes{package="iproute2",version="6.1.0-1ubuntu6.4",arch="amd64"} 3105792
+linux_installed_package{package="iptables",version="1.8.10-3ubuntu2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="net",summary="administration tools for packet filtering and NAT",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="iptables",version="1.8.10-3ubuntu2",arch="amd64"} 1797177982
+linux_package_size_bytes{package="iptables",version="1.8.10-3ubuntu2",arch="amd64"} 2478080
+linux_installed_package{package="jq",version="1.7.1-3ubuntu0.24.04.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="lightweight and flexible command-line JSON processor",install_epoch="1797177993"} 1
+linux_package_install_time_seconds{package="jq",version="1.7.1-3ubuntu0.24.04.3",arch="amd64"} 1797177993
+linux_package_size_bytes{package="jq",version="1.7.1-3ubuntu0.24.04.3",arch="amd64"} 115712
+linux_installed_package{package="krb5-locales",version="1.20.1-6ubuntu2.12",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="localization",summary="internationalization support for MIT Kerberos",install_epoch="1797177991"} 1
+linux_package_install_time_seconds{package="krb5-locales",version="1.20.1-6ubuntu2.12",arch="all"} 1797177991
+linux_package_size_bytes{package="krb5-locales",version="1.20.1-6ubuntu2.12",arch="all"} 106496
+linux_installed_package{package="libacl1",version="2.3.2-1build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="access control list - shared library",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libacl1",version="2.3.2-1build1.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libacl1",version="2.3.2-1build1.1",arch="amd64"} 75776
+linux_installed_package{package="libapt-pkg6.0t64",version="2.8.4ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="APT Development Team",group="libs",summary="package management runtime library",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="libapt-pkg6.0t64",version="2.8.4ubuntu0.1",arch="amd64"} 1795183779
+linux_package_size_bytes{package="libapt-pkg6.0t64",version="2.8.4ubuntu0.1",arch="amd64"} 3328000
+linux_installed_package{package="libassuan0",version="2.5.6-1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="IPC library for the GnuPG components",install_epoch="1795183487"} 1
+linux_package_install_time_seconds{package="libassuan0",version="2.5.6-1build1",arch="amd64"} 1795183487
+linux_package_size_bytes{package="libassuan0",version="2.5.6-1build1",arch="amd64"} 102400
+linux_installed_package{package="libattr1",version="1:2.5.2-1ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="extended attribute handling - shared library",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libattr1",version="1:2.5.2-1ubuntu0.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libattr1",version="1:2.5.2-1ubuntu0.1",arch="amd64"} 62464
+linux_installed_package{package="libaudit-common",version="1:3.1.2-2.1ubuntu0.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Dynamic library for security auditing - common files",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libaudit-common",version="1:3.1.2-2.1ubuntu0.1",arch="all"} 1795183781
+linux_package_size_bytes{package="libaudit-common",version="1:3.1.2-2.1ubuntu0.1",arch="all"} 18432
+linux_installed_package{package="libaudit1",version="1:3.1.2-2.1ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Dynamic library for security auditing",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libaudit1",version="1:3.1.2-2.1ubuntu0.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libaudit1",version="1:3.1.2-2.1ubuntu0.1",arch="amd64"} 155648
+linux_installed_package{package="libblkid1",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="block device ID library",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libblkid1",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libblkid1",version="2.39.3-9ubuntu6.6",arch="amd64"} 296960
+linux_installed_package{package="libbpf1",version="1:1.3.0-2build2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="eBPF helper library (shared library)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libbpf1",version="1:1.3.0-2build2",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libbpf1",version="1:1.3.0-2build2",arch="amd64"} 425984
+linux_installed_package{package="libbrotli1",version="1.1.0-2ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="library implementing brotli encoder and decoder (shared libraries)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libbrotli1",version="1.1.0-2ubuntu0.1",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libbrotli1",version="1.1.0-2ubuntu0.1",arch="amd64"} 863232
+linux_installed_package{package="libbz2-1.0",version="1.0.8-5.1ubuntu0.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="high-quality block-sorting file compressor library - runtime",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libbz2-1.0",version="1.0.8-5.1ubuntu0.1",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libbz2-1.0",version="1.0.8-5.1ubuntu0.1",arch="amd64"} 97280
+linux_installed_package{package="libc-bin",version="2.39-0ubuntu8.12",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="GNU C Library: Binaries",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libc-bin",version="2.39-0ubuntu8.12",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libc-bin",version="2.39-0ubuntu8.12",arch="amd64"} 2237440
+linux_installed_package{package="libc6",version="2.39-0ubuntu8.12",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="GNU C Library: Shared libraries",install_epoch="1795183777"} 1
+linux_package_install_time_seconds{package="libc6",version="2.39-0ubuntu8.12",arch="amd64"} 1795183777
+linux_package_size_bytes{package="libc6",version="2.39-0ubuntu8.12",arch="amd64"} 13755392
+linux_installed_package{package="libcap-ng0",version="0.8.4-2build2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="alternate POSIX capabilities library",install_epoch="1795183522"} 1
+linux_package_install_time_seconds{package="libcap-ng0",version="0.8.4-2build2",arch="amd64"} 1795183522
+linux_package_size_bytes{package="libcap-ng0",version="0.8.4-2build2",arch="amd64"} 61440
+linux_installed_package{package="libcap2",version="1:2.66-5ubuntu2.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="POSIX 1003.1e capabilities (library)",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libcap2",version="1:2.66-5ubuntu2.4",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libcap2",version="1:2.66-5ubuntu2.4",arch="amd64"} 100352
+linux_installed_package{package="libcap2-bin",version="1:2.66-5ubuntu2.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="POSIX 1003.1e capabilities (utilities)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libcap2-bin",version="1:2.66-5ubuntu2.4",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libcap2-bin",version="1:2.66-5ubuntu2.4",arch="amd64"} 139264
+linux_installed_package{package="libcom-err2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="common error description library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libcom-err2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libcom-err2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 58368
+linux_installed_package{package="libcrypt1",version="1:4.4.36-4build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="libcrypt shared library",install_epoch="1795183534"} 1
+linux_package_install_time_seconds{package="libcrypt1",version="1:4.4.36-4build1",arch="amd64"} 1795183534
+linux_package_size_bytes{package="libcrypt1",version="1:4.4.36-4build1",arch="amd64"} 231424
+linux_installed_package{package="libcurl4t64",version="8.5.0-2ubuntu10.16",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="easy-to-use client-side URL transfer library (OpenSSL flavour)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libcurl4t64",version="8.5.0-2ubuntu10.16",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libcurl4t64",version="8.5.0-2ubuntu10.16",arch="amd64"} 950272
+linux_installed_package{package="libdb5.3t64",version="5.3.28+dfsg2-7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Berkeley v5.3 Database Libraries [runtime]",install_epoch="1795183784"} 1
+linux_package_install_time_seconds{package="libdb5.3t64",version="5.3.28+dfsg2-7",arch="amd64"} 1795183784
+linux_package_size_bytes{package="libdb5.3t64",version="5.3.28+dfsg2-7",arch="amd64"} 1803264
+linux_installed_package{package="libdebconfclient0",version="0.271ubuntu3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Debian Configuration Management System (C-implementation library)",install_epoch="1795183538"} 1
+linux_package_install_time_seconds{package="libdebconfclient0",version="0.271ubuntu3",arch="amd64"} 1795183538
+linux_package_size_bytes{package="libdebconfclient0",version="0.271ubuntu3",arch="amd64"} 38912
+linux_installed_package{package="libelf1t64",version="0.190-1.1ubuntu0.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="library to read and write ELF files",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libelf1t64",version="0.190-1.1ubuntu0.2",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libelf1t64",version="0.190-1.1ubuntu0.2",arch="amd64"} 208896
+linux_installed_package{package="libexpat1",version="2.6.1-2ubuntu0.9",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="XML parsing C library - runtime library",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libexpat1",version="2.6.1-2ubuntu0.9",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libexpat1",version="2.6.1-2ubuntu0.9",arch="amd64"} 436224
+linux_installed_package{package="libext2fs2t64",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="ext2/ext3/ext4 file system libraries",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libext2fs2t64",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libext2fs2t64",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 550912
+linux_installed_package{package="libffi8",version="3.4.6-1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Foreign Function Interface library runtime",install_epoch="1795183546"} 1
+linux_package_install_time_seconds{package="libffi8",version="3.4.6-1build1",arch="amd64"} 1795183546
+linux_package_size_bytes{package="libffi8",version="3.4.6-1build1",arch="amd64"} 73728
+linux_installed_package{package="libgcc-s1",version="14.2.0-4ubuntu2~24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core developers",group="libs",summary="GCC support library",install_epoch="1795183777"} 1
+linux_package_install_time_seconds{package="libgcc-s1",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 1795183777
+linux_package_size_bytes{package="libgcc-s1",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 201728
+linux_installed_package{package="libgcrypt20",version="1.10.3-2ubuntu0.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="LGPL Crypto library - runtime library",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libgcrypt20",version="1.10.3-2ubuntu0.2",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libgcrypt20",version="1.10.3-2ubuntu0.2",arch="amd64"} 1433600
+linux_installed_package{package="libgmp10",version="2:6.3.0+dfsg-2ubuntu6.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Multiprecision arithmetic library",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libgmp10",version="2:6.3.0+dfsg-2ubuntu6.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libgmp10",version="2:6.3.0+dfsg-2ubuntu6.1",arch="amd64"} 556032
+linux_installed_package{package="libgnutls30t64",version="3.8.3-1.1ubuntu3.6",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="GNU TLS library - main runtime library",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libgnutls30t64",version="3.8.3-1.1ubuntu3.6",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libgnutls30t64",version="3.8.3-1.1ubuntu3.6",arch="amd64"} 2416640
+linux_installed_package{package="libgpg-error0",version="1.47-3build2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="GnuPG development runtime library",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libgpg-error0",version="1.47-3build2.1",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libgpg-error0",version="1.47-3build2.1",arch="amd64"} 189440
+linux_installed_package{package="libgssapi-krb5-2",version="1.20.1-6ubuntu2.12",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="MIT Kerberos runtime libraries - krb5 GSS-API Mechanism",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libgssapi-krb5-2",version="1.20.1-6ubuntu2.12",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libgssapi-krb5-2",version="1.20.1-6ubuntu2.12",arch="amd64"} 437248
+linux_installed_package{package="libhogweed6t64",version="3.9.1-2.2build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="low level cryptographic library (public-key cryptos)",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libhogweed6t64",version="3.9.1-2.2build1.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libhogweed6t64",version="3.9.1-2.2build1.1",arch="amd64"} 345088
+linux_installed_package{package="libidn2-0",version="2.3.7-2build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Internationalized domain names (IDNA2008/TR46) library",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libidn2-0",version="2.3.7-2build1.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libidn2-0",version="2.3.7-2build1.1",arch="amd64"} 229376
+linux_installed_package{package="libip4tc2",version="1.8.10-3ubuntu2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="netfilter libip4tc library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libip4tc2",version="1.8.10-3ubuntu2",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libip4tc2",version="1.8.10-3ubuntu2",arch="amd64"} 68608
+linux_installed_package{package="libip6tc2",version="1.8.10-3ubuntu2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="netfilter libip6tc library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libip6tc2",version="1.8.10-3ubuntu2",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libip6tc2",version="1.8.10-3ubuntu2",arch="amd64"} 68608
+linux_installed_package{package="libjansson4",version="2.14-2build2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="C library for encoding, decoding and manipulating JSON data",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libjansson4",version="2.14-2build2",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libjansson4",version="2.14-2build2",arch="amd64"} 97280
+linux_installed_package{package="libjq1",version="1.7.1-3ubuntu0.24.04.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="lightweight and flexible command-line JSON processor - shared library",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libjq1",version="1.7.1-3ubuntu0.24.04.3",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libjq1",version="1.7.1-3ubuntu0.24.04.3",arch="amd64"} 371712
+linux_installed_package{package="libk5crypto3",version="1.20.1-6ubuntu2.12",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="MIT Kerberos runtime libraries - Crypto Library",install_epoch="1797177991"} 1
+linux_package_install_time_seconds{package="libk5crypto3",version="1.20.1-6ubuntu2.12",arch="amd64"} 1797177991
+linux_package_size_bytes{package="libk5crypto3",version="1.20.1-6ubuntu2.12",arch="amd64"} 265216
+linux_installed_package{package="libkeyutils1",version="1.6.3-3build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Linux Key Management Utilities (library)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libkeyutils1",version="1.6.3-3build1",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libkeyutils1",version="1.6.3-3build1",arch="amd64"} 41984
+linux_installed_package{package="libkrb5-3",version="1.20.1-6ubuntu2.12",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="MIT Kerberos runtime libraries",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libkrb5-3",version="1.20.1-6ubuntu2.12",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libkrb5-3",version="1.20.1-6ubuntu2.12",arch="amd64"} 1040384
+linux_installed_package{package="libkrb5support0",version="1.20.1-6ubuntu2.12",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="MIT Kerberos runtime libraries - Support library",install_epoch="1797177991"} 1
+linux_package_install_time_seconds{package="libkrb5support0",version="1.20.1-6ubuntu2.12",arch="amd64"} 1797177991
+linux_package_size_bytes{package="libkrb5support0",version="1.20.1-6ubuntu2.12",arch="amd64"} 137216
+linux_installed_package{package="libldap-common",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="OpenLDAP common files for libraries",install_epoch="1797177993"} 1
+linux_package_install_time_seconds{package="libldap-common",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="all"} 1797177993
+linux_package_size_bytes{package="libldap-common",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="all"} 97280
+linux_installed_package{package="libldap2",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="OpenLDAP libraries",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libldap2",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libldap2",version="2.6.10+dfsg-0ubuntu0.24.04.1",arch="amd64"} 553984
+linux_installed_package{package="liblz4-1",version="1.9.4-1build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Fast LZ compression algorithm library - runtime",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="liblz4-1",version="1.9.4-1build1.1",arch="amd64"} 1795183778
+linux_package_size_bytes{package="liblz4-1",version="1.9.4-1build1.1",arch="amd64"} 158720
+linux_installed_package{package="liblzma5",version="5.6.1+really5.4.5-1ubuntu0.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="XZ-format compression library",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="liblzma5",version="5.6.1+really5.4.5-1ubuntu0.4",arch="amd64"} 1795183778
+linux_package_size_bytes{package="liblzma5",version="5.6.1+really5.4.5-1ubuntu0.4",arch="amd64"} 388096
+linux_installed_package{package="libmd0",version="1.1.0-2build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="message digest functions from BSD systems - shared library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libmd0",version="1.1.0-2build1.1",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libmd0",version="1.1.0-2build1.1",arch="amd64"} 80896
+linux_installed_package{package="libmnl0",version="1.0.5-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="minimalistic Netlink communication library",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libmnl0",version="1.0.5-2build1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libmnl0",version="1.0.5-2build1",arch="amd64"} 47104
+linux_installed_package{package="libmount1",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="device mounting library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libmount1",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libmount1",version="2.39.3-9ubuntu6.6",arch="amd64"} 376832
+linux_installed_package{package="libncursesw6",version="6.4+20240113-1ubuntu2.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="shared libraries for terminal handling (wide character support)",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libncursesw6",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libncursesw6",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 432128
+linux_installed_package{package="libnetfilter-conntrack3",version="1.0.9-6build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Netfilter netlink-conntrack library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libnetfilter-conntrack3",version="1.0.9-6build1",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libnetfilter-conntrack3",version="1.0.9-6build1",arch="amd64"} 146432
+linux_installed_package{package="libnettle8t64",version="3.9.1-2.2build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="low level cryptographic library (symmetric and one-way cryptos)",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libnettle8t64",version="3.9.1-2.2build1.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libnettle8t64",version="3.9.1-2.2build1.1",arch="amd64"} 434176
+linux_installed_package{package="libnfnetlink0",version="1.0.2-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Netfilter netlink library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libnfnetlink0",version="1.0.2-2build1",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libnfnetlink0",version="1.0.2-2build1",arch="amd64"} 52224
+linux_installed_package{package="libnftables1",version="1.0.9-1ubuntu0.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Netfilter nftables high level userspace API library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libnftables1",version="1.0.9-1ubuntu0.2",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libnftables1",version="1.0.9-1ubuntu0.2",arch="amd64"} 1039360
+linux_installed_package{package="libnftnl11",version="1.2.6-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Netfilter nftables userspace API library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libnftnl11",version="1.2.6-2build1",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libnftnl11",version="1.2.6-2build1",arch="amd64"} 235520
+linux_installed_package{package="libnghttp2-14",version="1.59.0-1ubuntu0.5",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="library implementing HTTP/2 protocol (shared library)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libnghttp2-14",version="1.59.0-1ubuntu0.5",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libnghttp2-14",version="1.59.0-1ubuntu0.5",arch="amd64"} 205824
+linux_installed_package{package="libnpth0t64",version="1.6-3.1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="replacement for GNU Pth using system threads",install_epoch="1795183605"} 1
+linux_package_install_time_seconds{package="libnpth0t64",version="1.6-3.1build1",arch="amd64"} 1795183605
+linux_package_size_bytes{package="libnpth0t64",version="1.6-3.1build1",arch="amd64"} 43008
+linux_installed_package{package="libonig5",version="6.9.9-1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="regular expressions library",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libonig5",version="6.9.9-1build1",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libonig5",version="6.9.9-1build1",arch="amd64"} 644096
+linux_installed_package{package="libp11-kit0",version="0.25.3-4ubuntu2.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="library for loading and coordinating access to PKCS#11 modules - runtime",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libp11-kit0",version="0.25.3-4ubuntu2.2",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libp11-kit0",version="0.25.3-4ubuntu2.2",arch="amd64"} 1753088
+linux_installed_package{package="libpam-modules",version="1.5.3-5ubuntu5.7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Pluggable Authentication Modules for PAM",install_epoch="1795183784"} 1
+linux_package_install_time_seconds{package="libpam-modules",version="1.5.3-5ubuntu5.7",arch="amd64"} 1795183784
+linux_package_size_bytes{package="libpam-modules",version="1.5.3-5ubuntu5.7",arch="amd64"} 1182720
+linux_installed_package{package="libpam-modules-bin",version="1.5.3-5ubuntu5.7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Pluggable Authentication Modules for PAM - helper binaries",install_epoch="1795183784"} 1
+linux_package_install_time_seconds{package="libpam-modules-bin",version="1.5.3-5ubuntu5.7",arch="amd64"} 1795183784
+linux_package_size_bytes{package="libpam-modules-bin",version="1.5.3-5ubuntu5.7",arch="amd64"} 276480
+linux_installed_package{package="libpam-runtime",version="1.5.3-5ubuntu5.7",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Runtime support for the PAM library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libpam-runtime",version="1.5.3-5ubuntu5.7",arch="all"} 1795183782
+linux_package_size_bytes{package="libpam-runtime",version="1.5.3-5ubuntu5.7",arch="all"} 282624
+linux_installed_package{package="libpam0g",version="1.5.3-5ubuntu5.7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Pluggable Authentication Modules library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libpam0g",version="1.5.3-5ubuntu5.7",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libpam0g",version="1.5.3-5ubuntu5.7",arch="amd64"} 214016
+linux_installed_package{package="libpcre2-8-0",version="10.42-4ubuntu2.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="New Perl Compatible Regular Expression Library- 8 bit runtime files",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libpcre2-8-0",version="10.42-4ubuntu2.2",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libpcre2-8-0",version="10.42-4ubuntu2.2",arch="amd64"} 651264
+linux_installed_package{package="libproc2-0",version="2:4.0.4-4ubuntu3.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="library for accessing process information from /proc",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libproc2-0",version="2:4.0.4-4ubuntu3.3",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libproc2-0",version="2:4.0.4-4ubuntu3.3",arch="amd64"} 240640
+linux_installed_package{package="libpsl5t64",version="0.21.2-1.1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Library for Public Suffix List (shared libraries)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libpsl5t64",version="0.21.2-1.1build1",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libpsl5t64",version="0.21.2-1.1build1",arch="amd64"} 101376
+linux_installed_package{package="libpython3-stdlib",version="3.12.3-0ubuntu2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="interactive high-level object-oriented language (default python3 version)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libpython3-stdlib",version="3.12.3-0ubuntu2.1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libpython3-stdlib",version="3.12.3-0ubuntu2.1",arch="amd64"} 27648
+linux_installed_package{package="libpython3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core Developers",group="python",summary="Minimal subset of the Python language (version 3.12)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libpython3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libpython3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64"} 5310464
+linux_installed_package{package="libpython3.12-stdlib",version="3.12.3-1ubuntu0.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core Developers",group="python",summary="Interactive high-level object-oriented language (standard library, version 3.12)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libpython3.12-stdlib",version="3.12.3-1ubuntu0.18",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libpython3.12-stdlib",version="3.12.3-1ubuntu0.18",arch="amd64"} 9251840
+linux_installed_package{package="libreadline8t64",version="8.2-4build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="GNU readline and history libraries, run-time libraries",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libreadline8t64",version="8.2-4build1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libreadline8t64",version="8.2-4build1",arch="amd64"} 478208
+linux_installed_package{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2build7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="toolkit for RTMP streams (shared library)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2build7",arch="amd64"} 1797177992
+linux_package_size_bytes{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2build7",arch="amd64"} 140288
+linux_installed_package{package="libsasl2-2",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Cyrus SASL - authentication abstraction library",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libsasl2-2",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libsasl2-2",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 151552
+linux_installed_package{package="libsasl2-modules",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Cyrus SASL - pluggable authentication modules",install_epoch="1797177993"} 1
+linux_package_install_time_seconds{package="libsasl2-modules",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 1797177993
+linux_package_size_bytes{package="libsasl2-modules",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 301056
+linux_installed_package{package="libsasl2-modules-db",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Cyrus SASL - pluggable authentication modules (DB)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libsasl2-modules-db",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libsasl2-modules-db",version="2.1.28+dfsg1-5ubuntu3.2",arch="amd64"} 76800
+linux_installed_package{package="libseccomp2",version="2.5.5-1ubuntu3.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="high level interface to Linux seccomp filter",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="libseccomp2",version="2.5.5-1ubuntu3.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="libseccomp2",version="2.5.5-1ubuntu3.1",arch="amd64"} 146432
+linux_installed_package{package="libselinux1",version="3.5-2ubuntu2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="SELinux runtime shared libraries",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libselinux1",version="3.5-2ubuntu2.1",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libselinux1",version="3.5-2ubuntu2.1",arch="amd64"} 204800
+linux_installed_package{package="libsemanage-common",version="3.5-1build5",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Common files for SELinux policy management libraries",install_epoch="1795183647"} 1
+linux_package_install_time_seconds{package="libsemanage-common",version="3.5-1build5",arch="all"} 1795183647
+linux_package_size_bytes{package="libsemanage-common",version="3.5-1build5",arch="all"} 26624
+linux_installed_package{package="libsemanage2",version="3.5-1build5",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="SELinux policy management library",install_epoch="1795183651"} 1
+linux_package_install_time_seconds{package="libsemanage2",version="3.5-1build5",arch="amd64"} 1795183651
+linux_package_size_bytes{package="libsemanage2",version="3.5-1build5",arch="amd64"} 294912
+linux_installed_package{package="libsepol2",version="3.5-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="SELinux library for manipulating binary security policies",install_epoch="1795183655"} 1
+linux_package_install_time_seconds{package="libsepol2",version="3.5-2build1",arch="amd64"} 1795183655
+linux_package_size_bytes{package="libsepol2",version="3.5-2build1",arch="amd64"} 769024
+linux_installed_package{package="libsmartcols1",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="smart column output alignment library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libsmartcols1",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libsmartcols1",version="2.39.3-9ubuntu6.6",arch="amd64"} 176128
+linux_installed_package{package="libsqlite3-0",version="3.45.1-1ubuntu2.12",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="SQLite 3 shared library",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libsqlite3-0",version="3.45.1-1ubuntu2.12",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libsqlite3-0",version="3.45.1-1ubuntu2.12",arch="amd64"} 1774592
+linux_installed_package{package="libss2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="command-line interface parsing library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libss2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libss2",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 70656
+linux_installed_package{package="libssh-4",version="0.10.6-2ubuntu0.6",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="tiny C SSH library (OpenSSL flavor)",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="libssh-4",version="0.10.6-2ubuntu0.6",arch="amd64"} 1797177992
+linux_package_size_bytes{package="libssh-4",version="0.10.6-2ubuntu0.6",arch="amd64"} 514048
+linux_installed_package{package="libssl3t64",version="3.0.13-0ubuntu3.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Secure Sockets Layer toolkit - shared libraries",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="libssl3t64",version="3.0.13-0ubuntu3.18",arch="amd64"} 1797177979
+linux_package_size_bytes{package="libssl3t64",version="3.0.13-0ubuntu3.18",arch="amd64"} 6773760
+linux_installed_package{package="libstdc++6",version="14.2.0-4ubuntu2~24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core developers",group="libs",summary="GNU Standard C++ Library v3",install_epoch="1795183777"} 1
+linux_package_install_time_seconds{package="libstdc++6",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 1795183777
+linux_package_size_bytes{package="libstdc++6",version="14.2.0-4ubuntu2~24.04.1",arch="amd64"} 3184640
+linux_installed_package{package="libsystemd0",version="255.4-1ubuntu8.19",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="systemd utility library",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libsystemd0",version="255.4-1ubuntu8.19",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libsystemd0",version="255.4-1ubuntu8.19",arch="amd64"} 1052672
+linux_installed_package{package="libtasn1-6",version="4.19.0-3ubuntu0.24.04.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Manage ASN.1 structures (runtime)",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libtasn1-6",version="4.19.0-3ubuntu0.24.04.2",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libtasn1-6",version="4.19.0-3ubuntu0.24.04.2",arch="amd64"} 124928
+linux_installed_package{package="libtinfo6",version="6.4+20240113-1ubuntu2.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="shared low-level terminfo library for terminal handling",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libtinfo6",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libtinfo6",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 569344
+linux_installed_package{package="libudev1",version="255.4-1ubuntu8.19",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="libudev shared library",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="libudev1",version="255.4-1ubuntu8.19",arch="amd64"} 1795183779
+linux_package_size_bytes{package="libudev1",version="255.4-1ubuntu8.19",arch="amd64"} 324608
+linux_installed_package{package="libunistring5",version="1.1-2build1.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="Unicode string library for C",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="libunistring5",version="1.1-2build1.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="libunistring5",version="1.1-2build1.1",arch="amd64"} 1799168
+linux_installed_package{package="libuuid1",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="Universally Unique ID library",install_epoch="1795183782"} 1
+linux_package_install_time_seconds{package="libuuid1",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183782
+linux_package_size_bytes{package="libuuid1",version="2.39.3-9ubuntu6.6",arch="amd64"} 87040
+linux_installed_package{package="libxtables12",version="1.8.10-3ubuntu2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="netfilter xtables library",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libxtables12",version="1.8.10-3ubuntu2",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libxtables12",version="1.8.10-3ubuntu2",arch="amd64"} 105472
+linux_installed_package{package="libxxhash0",version="0.8.2-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="shared library for xxhash",install_epoch="1795183701"} 1
+linux_package_install_time_seconds{package="libxxhash0",version="0.8.2-2build1",arch="amd64"} 1795183701
+linux_package_size_bytes{package="libxxhash0",version="0.8.2-2build1",arch="amd64"} 92160
+linux_installed_package{package="libzstd1",version="1.5.5+dfsg2-2build1.1",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="libs",summary="fast lossless compression algorithm",install_epoch="1795183778"} 1
+linux_package_install_time_seconds{package="libzstd1",version="1.5.5+dfsg2-2build1.1",arch="amd64"} 1795183778
+linux_package_size_bytes{package="libzstd1",version="1.5.5+dfsg2-2build1.1",arch="amd64"} 779264
+linux_installed_package{package="login",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="system login tools",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="login",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64"} 1795183779
+linux_package_size_bytes{package="login",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64"} 905216
+linux_installed_package{package="logsave",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="save the output of a command in a log file",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="logsave",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 1795183781
+linux_package_size_bytes{package="logsave",version="1.47.0-2.4~exp1ubuntu4.1",arch="amd64"} 52224
+linux_installed_package{package="lsb-release",version="12.0-2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="misc",summary="Linux Standard Base version reporting utility (minimal implementation)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="lsb-release",version="12.0-2",arch="all"} 1797177981
+linux_package_size_bytes{package="lsb-release",version="12.0-2",arch="all"} 17408
+linux_installed_package{package="mawk",version="1.3.4.20240123-1build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="interpreters",summary="Pattern scanning and text processing language",install_epoch="1795183717"} 1
+linux_package_install_time_seconds{package="mawk",version="1.3.4.20240123-1build1",arch="amd64"} 1795183717
+linux_package_size_bytes{package="mawk",version="1.3.4.20240123-1build1",arch="amd64"} 279552
+linux_installed_package{package="media-types",version="10.1.0",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="net",summary="List of standard media types and their usual file extension",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="media-types",version="10.1.0",arch="all"} 1797177980
+linux_package_size_bytes{package="media-types",version="10.1.0",arch="all"} 95232
+linux_installed_package{package="mount",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="admin",summary="tools for mounting and manipulating filesystems",install_epoch="1795183781"} 1
+linux_package_install_time_seconds{package="mount",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183781
+linux_package_size_bytes{package="mount",version="2.39.3-9ubuntu6.6",arch="amd64"} 357376
+linux_installed_package{package="ncurses-base",version="6.4+20240113-1ubuntu2.2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="misc",summary="basic terminal type definitions",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="ncurses-base",version="6.4+20240113-1ubuntu2.2",arch="all"} 1795183780
+linux_package_size_bytes{package="ncurses-base",version="6.4+20240113-1ubuntu2.2",arch="all"} 393216
+linux_installed_package{package="ncurses-bin",version="6.4+20240113-1ubuntu2.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="terminal-related programs and man pages",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="ncurses-bin",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 1795183779
+linux_package_size_bytes{package="ncurses-bin",version="6.4+20240113-1ubuntu2.2",arch="amd64"} 662528
+linux_installed_package{package="netbase",version="6.4",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="Basic TCP/IP networking system",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="netbase",version="6.4",arch="all"} 1797177980
+linux_package_size_bytes{package="netbase",version="6.4",arch="all"} 36864
+linux_installed_package{package="nginx",version="1.24.0-2ubuntu7.21",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="httpd",summary="small, powerful, scalable web/proxy server",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="nginx",version="1.24.0-2ubuntu7.21",arch="amd64"} 1797177983
+linux_package_size_bytes{package="nginx",version="1.24.0-2ubuntu7.21",arch="amd64"} 1355776
+linux_installed_package{package="nginx-common",version="1.24.0-2ubuntu7.21",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="httpd",summary="small, powerful, scalable web/proxy server - common files",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="nginx-common",version="1.24.0-2ubuntu7.21",arch="all"} 1797177983
+linux_package_size_bytes{package="nginx-common",version="1.24.0-2ubuntu7.21",arch="all"} 247808
+linux_installed_package{package="openssl",version="3.0.13-0ubuntu3.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="Secure Sockets Layer toolkit - cryptographic utility",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="openssl",version="3.0.13-0ubuntu3.18",arch="amd64"} 1797177981
+linux_package_size_bytes{package="openssl",version="3.0.13-0ubuntu3.18",arch="amd64"} 1930240
+linux_installed_package{package="passwd",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="change and administer password and group data",install_epoch="1795183783"} 1
+linux_package_install_time_seconds{package="passwd",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64"} 1795183783
+linux_package_size_bytes{package="passwd",version="1:4.13+dfsg1-4ubuntu3.2",arch="amd64"} 2477056
+linux_installed_package{package="perl-base",version="5.38.2-3.2ubuntu0.7",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="perl",summary="minimal Perl system",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="perl-base",version="5.38.2-3.2ubuntu0.7",arch="amd64"} 1795183779
+linux_package_size_bytes{package="perl-base",version="5.38.2-3.2ubuntu0.7",arch="amd64"} 8109056
+linux_installed_package{package="procps",version="2:4.0.4-4ubuntu3.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="/proc file system utilities",install_epoch="1795183783"} 1
+linux_package_install_time_seconds{package="procps",version="2:4.0.4-4ubuntu3.3",arch="amd64"} 1795183783
+linux_package_size_bytes{package="procps",version="2:4.0.4-4ubuntu3.3",arch="amd64"} 1843200
+linux_installed_package{package="publicsuffix",version="20231001.0357-0.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="net",summary="accurate, machine-readable list of domain name suffixes",install_epoch="1797177992"} 1
+linux_package_install_time_seconds{package="publicsuffix",version="20231001.0357-0.1",arch="all"} 1797177992
+linux_package_size_bytes{package="publicsuffix",version="20231001.0357-0.1",arch="all"} 384000
+linux_installed_package{package="python3",version="3.12.3-0ubuntu2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="interactive high-level object-oriented language (default python3 version)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="python3",version="3.12.3-0ubuntu2.1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="python3",version="3.12.3-0ubuntu2.1",arch="amd64"} 82944
+linux_installed_package{package="python3-acme",version="2.9.0-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="ACME protocol library for Python 3",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-acme",version="2.9.0-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-acme",version="2.9.0-1",arch="all"} 263168
+linux_installed_package{package="python3-certbot",version="2.9.0-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="main library for certbot",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-certbot",version="2.9.0-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-certbot",version="2.9.0-1",arch="all"} 1601536
+linux_installed_package{package="python3-certifi",version="2023.11.17-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="root certificates for validating SSL certs and verifying TLS hosts (python3)",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-certifi",version="2023.11.17-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-certifi",version="2023.11.17-1",arch="all"} 332800
+linux_installed_package{package="python3-cffi-backend",version="1.16.0-2build1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Foreign Function Interface for Python 3 calling C code - runtime",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="python3-cffi-backend",version="1.16.0-2build1",arch="amd64"} 1797177982
+linux_package_size_bytes{package="python3-cffi-backend",version="1.16.0-2build1",arch="amd64"} 221184
+linux_installed_package{package="python3-chardet",version="5.2.0+dfsg-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Universal Character Encoding Detector (Python3)",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-chardet",version="5.2.0+dfsg-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-chardet",version="5.2.0+dfsg-1",arch="all"} 1168384
+linux_installed_package{package="python3-configargparse",version="1.7-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="replacement for argparse with config files and environment variables",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-configargparse",version="1.7-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-configargparse",version="1.7-1",arch="all"} 116736
+linux_installed_package{package="python3-configobj",version="5.0.8-3",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="simple but powerful config file reader and writer for Python 3",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-configobj",version="5.0.8-3",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-configobj",version="5.0.8-3",arch="all"} 165888
+linux_installed_package{package="python3-cryptography",version="41.0.7-4ubuntu0.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Python library exposing cryptographic recipes and primitives (Python 3)",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-cryptography",version="41.0.7-4ubuntu0.4",arch="amd64"} 1797177983
+linux_package_size_bytes{package="python3-cryptography",version="41.0.7-4ubuntu0.4",arch="amd64"} 3321856
+linux_installed_package{package="python3-distro",version="1.9.0-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Linux OS platform information API",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-distro",version="1.9.0-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-distro",version="1.9.0-1",arch="all"} 80896
+linux_installed_package{package="python3-idna",version="3.6-2ubuntu0.2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Python IDNA2008 (RFC 5891) handling (Python 3)",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-idna",version="3.6-2ubuntu0.2",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-idna",version="3.6-2ubuntu0.2",arch="all"} 344064
+linux_installed_package{package="python3-josepy",version="1.14.0-1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="JOSE implementation for Python 3.x",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-josepy",version="1.14.0-1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-josepy",version="1.14.0-1",arch="all"} 104448
+linux_installed_package{package="python3-minimal",version="3.12.3-0ubuntu2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="minimal subset of the Python language (default python3 version)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="python3-minimal",version="3.12.3-0ubuntu2.1",arch="amd64"} 1797177980
+linux_package_size_bytes{package="python3-minimal",version="3.12.3-0ubuntu2.1",arch="amd64"} 114688
+linux_installed_package{package="python3-openssl",version="23.2.0-1ubuntu0.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Python 3 wrapper around the OpenSSL library",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-openssl",version="23.2.0-1ubuntu0.1",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-openssl",version="23.2.0-1ubuntu0.1",arch="all"} 259072
+linux_installed_package{package="python3-parsedatetime",version="2.6-3",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Python 3 module to parse human-readable date/time expressions",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-parsedatetime",version="2.6-3",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-parsedatetime",version="2.6-3",arch="all"} 180224
+linux_installed_package{package="python3-pkg-resources",version="68.1.2-2ubuntu1.2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Package Discovery and Resource Access using pkg_resources",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="python3-pkg-resources",version="68.1.2-2ubuntu1.2",arch="all"} 1797177982
+linux_package_size_bytes{package="python3-pkg-resources",version="68.1.2-2ubuntu1.2",arch="all"} 759808
+linux_installed_package{package="python3-requests",version="2.31.0+dfsg-1ubuntu1.2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="elegant and simple HTTP library for Python3, built for human beings",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-requests",version="2.31.0+dfsg-1ubuntu1.2",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-requests",version="2.31.0+dfsg-1ubuntu1.2",arch="all"} 238592
+linux_installed_package{package="python3-rfc3339",version="1.1-4",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="parser and generator of RFC 3339-compliant timestamps (Python 3)",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-rfc3339",version="1.1-4",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-rfc3339",version="1.1-4",arch="all"} 32768
+linux_installed_package{package="python3-tz",version="2024.1-2",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="Python3 version of the Olson timezone database",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-tz",version="2024.1-2",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-tz",version="2024.1-2",arch="all"} 105472
+linux_installed_package{package="python3-urllib3",version="2.0.7-1ubuntu0.8",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="python",summary="HTTP library with thread-safe connection pooling for Python3",install_epoch="1797177983"} 1
+linux_package_install_time_seconds{package="python3-urllib3",version="2.0.7-1ubuntu0.8",arch="all"} 1797177983
+linux_package_size_bytes{package="python3-urllib3",version="2.0.7-1ubuntu0.8",arch="all"} 472064
+linux_installed_package{package="python3.12",version="3.12.3-1ubuntu0.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core Developers",group="python",summary="Interactive high-level object-oriented language (version 3.12)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="python3.12",version="3.12.3-1ubuntu0.18",arch="amd64"} 1797177981
+linux_package_size_bytes{package="python3.12",version="3.12.3-1ubuntu0.18",arch="amd64"} 757760
+linux_installed_package{package="python3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Core Developers",group="python",summary="Minimal subset of the Python language (version 3.12)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="python3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64"} 1797177980
+linux_package_size_bytes{package="python3.12-minimal",version="3.12.3-1ubuntu0.18",arch="amd64"} 8123392
+linux_installed_package{package="readline-common",version="8.2-4build1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU readline and history libraries, common files",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="readline-common",version="8.2-4build1",arch="all"} 1797177981
+linux_package_size_bytes{package="readline-common",version="8.2-4build1",arch="all"} 78848
+linux_installed_package{package="runc",version="1.3.4-0ubuntu1~24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="devel",summary="Open Container Project - runtime",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="runc",version="1.3.4-0ubuntu1~24.04.1",arch="amd64"} 1797177982
+linux_package_size_bytes{package="runc",version="1.3.4-0ubuntu1~24.04.1",arch="amd64"} 36945920
+linux_installed_package{package="sed",version="4.9-2ubuntu0.24.04.1",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU stream editor for filtering/transforming text",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="sed",version="4.9-2ubuntu0.24.04.1",arch="amd64"} 1795183780
+linux_package_size_bytes{package="sed",version="4.9-2ubuntu0.24.04.1",arch="amd64"} 348160
+linux_installed_package{package="sensible-utils",version="0.0.22",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="Utilities for sensible alternative selection",install_epoch="1795183749"} 1
+linux_package_install_time_seconds{package="sensible-utils",version="0.0.22",arch="all"} 1795183749
+linux_package_size_bytes{package="sensible-utils",version="0.0.22",arch="all"} 64512
+linux_installed_package{package="sysvinit-utils",version="3.08-6ubuntu3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="admin",summary="System-V-like utilities",install_epoch="1795183753"} 1
+linux_package_install_time_seconds{package="sysvinit-utils",version="3.08-6ubuntu3",arch="amd64"} 1795183753
+linux_package_size_bytes{package="sysvinit-utils",version="3.08-6ubuntu3",arch="amd64"} 109568
+linux_installed_package{package="tar",version="1.35+dfsg-3ubuntu0.4",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="utils",summary="GNU version of the tar archiving utility",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="tar",version="1.35+dfsg-3ubuntu0.4",arch="amd64"} 1795183779
+linux_package_size_bytes{package="tar",version="1.35+dfsg-3ubuntu0.4",arch="amd64"} 733184
+linux_installed_package{package="tzdata",version="2026f-0ubuntu0.24.04.1",arch="all",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="localization",summary="time zone and daylight-saving time data",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="tzdata",version="2026f-0ubuntu0.24.04.1",arch="all"} 1797177981
+linux_package_size_bytes{package="tzdata",version="2026f-0ubuntu0.24.04.1",arch="all"} 1424384
+linux_installed_package{package="ubuntu-keyring",version="2023.11.28.1",arch="all",repo="archive.ubuntu.com",vendor="Dimitri John Ledkov",group="misc",summary="GnuPG keys of the Ubuntu archive",install_epoch="1795183762"} 1
+linux_package_install_time_seconds{package="ubuntu-keyring",version="2023.11.28.1",arch="all"} 1795183762
+linux_package_size_bytes{package="ubuntu-keyring",version="2023.11.28.1",arch="all"} 29696
+linux_installed_package{package="unminimize",version="0.2.1",arch="amd64",repo="archive.ubuntu.com",vendor="Utkarsh Gupta",group="devel",summary="Un-minimize your minimial images or setup",install_epoch="1795183785"} 1
+linux_package_install_time_seconds{package="unminimize",version="0.2.1",arch="amd64"} 1795183785
+linux_package_size_bytes{package="unminimize",version="0.2.1",arch="amd64"} 16384
+linux_installed_package{package="util-linux",version="2.39.3-9ubuntu6.6",arch="amd64",repo="unknown",vendor="Ubuntu Developers",group="utils",summary="miscellaneous system utilities",install_epoch="1795183780"} 1
+linux_package_install_time_seconds{package="util-linux",version="2.39.3-9ubuntu6.6",arch="amd64"} 1795183780
+linux_package_size_bytes{package="util-linux",version="2.39.3-9ubuntu6.6",arch="amd64"} 3521536
+linux_installed_package{package="zlib1g",version="1:1.3.dfsg-3.1ubuntu2.3",arch="amd64",repo="archive.ubuntu.com",vendor="Ubuntu Developers",group="libs",summary="compression library - runtime",install_epoch="1795183779"} 1
+linux_package_install_time_seconds{package="zlib1g",version="1:1.3.dfsg-3.1ubuntu2.3",arch="amd64"} 1795183779
+linux_package_size_bytes{package="zlib1g",version="1:1.3.dfsg-3.1ubuntu2.3",arch="amd64"} 166912
+linux_package_update_available{package="bsdutils",new_version="1:2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="gcc-14-base",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_available{package="gpgv",new_version="2.4.4-2ubuntu17.7",arch="amd64"} 1
+linux_package_update_available{package="libblkid1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="libc-bin",new_version="2.39-0ubuntu8.13",arch="amd64"} 1
+linux_package_update_available{package="libc6",new_version="2.39-0ubuntu8.13",arch="amd64"} 1
+linux_package_update_available{package="libgcc-s1",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_available{package="libmount1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="libsmartcols1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="libstdc++6",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_available{package="libuuid1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="libzstd1",new_version="1.5.5+dfsg2-2ubuntu0.1",arch="amd64"} 1
+linux_package_update_available{package="mount",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_available{package="tar",new_version="1.35+dfsg-3ubuntu0.5",arch="amd64"} 1
+linux_package_update_available{package="util-linux",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="bsdutils",new_version="1:2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="gcc-14-base",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_security{package="libblkid1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="libc-bin",new_version="2.39-0ubuntu8.13",arch="amd64"} 1
+linux_package_update_security{package="libc6",new_version="2.39-0ubuntu8.13",arch="amd64"} 1
+linux_package_update_security{package="libgcc-s1",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_security{package="libmount1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="libsmartcols1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="libstdc++6",new_version="14.2.0-4ubuntu2~24.04.2",arch="amd64"} 1
+linux_package_update_security{package="libuuid1",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="libzstd1",new_version="1.5.5+dfsg2-2ubuntu0.1",arch="amd64"} 1
+linux_package_update_security{package="mount",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_package_update_security{package="tar",new_version="1.35+dfsg-3ubuntu0.5",arch="amd64"} 1
+linux_package_update_security{package="util-linux",new_version="2.39.3-9ubuntu6.7",arch="amd64"} 1
+linux_inventory_packages_total 170
+linux_inventory_size_bytes_total 432859136
+linux_inventory_packages_by_repo{repo="security.ubuntu.com"} 1
+linux_inventory_packages_by_repo{repo="archive.ubuntu.com"} 159
+linux_inventory_packages_by_repo{repo="unknown"} 10
+linux_inventory_packages_by_vendor{vendor="Utkarsh Gupta"} 1
+linux_inventory_packages_by_vendor{vendor="Ubuntu Developers"} 159
+linux_inventory_packages_by_vendor{vendor="APT Development Team"} 2
+linux_inventory_packages_by_vendor{vendor="Dimitri John Ledkov"} 1
+linux_inventory_packages_by_vendor{vendor="Ubuntu Core Developers"} 4
+linux_inventory_packages_by_vendor{vendor="Ubuntu Core developers"} 3
+linux_inventory_packages_by_arch{arch="all"} 36
+linux_inventory_packages_by_arch{arch="amd64"} 134
+linux_inventory_packages_by_group{group="libs"} 86
+linux_inventory_packages_by_group{group="devel"} 2
+linux_inventory_packages_by_group{group="shells"} 2
+linux_inventory_packages_by_group{group="utils"} 18
+linux_inventory_packages_by_group{group="perl"} 1
+linux_inventory_packages_by_group{group="misc"} 4
+linux_inventory_packages_by_group{group="web"} 2
+linux_inventory_packages_by_group{group="localization"} 2
+linux_inventory_packages_by_group{group="python"} 25
+linux_inventory_packages_by_group{group="net"} 4
+linux_inventory_packages_by_group{group="httpd"} 2
+linux_inventory_packages_by_group{group="interpreters"} 1
+linux_inventory_packages_by_group{group="admin"} 21
+linux_eol_product_info{product="Ubuntu",cycle="24.04",installed="24.04",eol_date="2029-05-31",latest="24.04.5",status="supported"} 1
+linux_eol_supported_until{product="Ubuntu",cycle="24.04"} 1874880000
+linux_eol_product_info{product="containerd",cycle="2.2",installed="2.2.1",eol_date="2026-11-06",latest="2.2.10",status="eol"} 1
+linux_eol_supported_until{product="containerd",cycle="2.2"} 1793923200
+linux_eol_product_info{product="Docker Engine",cycle="29",installed="29.1.3",eol_date="unknown",latest="29.10.2",status="supported"} 1
+linux_eol_supported_until{product="Docker Engine",cycle="29"} 0
+linux_eol_product_info{product="nginx",cycle="1.24",installed="1.24.0",eol_date="2024-04-23",latest="1.24.0",status="eol"} 1
+linux_eol_supported_until{product="nginx",cycle="1.24"} 1713830400
+linux_eol_product_info{product="OpenSSL",cycle="3.0",installed="3.0.13",eol_date="2026-09-07",latest="3.0.22",status="eol"} 1
+linux_eol_supported_until{product="OpenSSL",cycle="3.0"} 1788739200
+linux_eol_product_info{product="Python",cycle="3.12",installed="3.12.3",eol_date="2028-10-31",latest="3.12.16",status="supported"} 1
+linux_eol_supported_until{product="Python",cycle="3.12"} 1856563200
+linux_eol_data_source{source="full_dump",file="eol-full.json"} 1

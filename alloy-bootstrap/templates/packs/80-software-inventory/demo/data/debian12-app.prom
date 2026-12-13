@@ -1,0 +1,612 @@
+linux_system_info{os_id="debian",os_name="Debian GNU/Linux",os_version="12",os_pretty="Debian GNU/Linux 12 (bookworm)",pkg_manager="apt"} 1
+linux_installed_package{package="adduser",version="3.134",arch="all",repo="deb.debian.org",vendor="Debian Adduser Developers",group="admin",summary="add and remove users and groups",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="adduser",version="3.134",arch="all"} 1795392000
+linux_package_size_bytes{package="adduser",version="3.134",arch="all"} 702464
+linux_installed_package{package="apt",version="2.6.2",arch="amd64",repo="deb.debian.org",vendor="APT Development Team",group="admin",summary="commandline package manager",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="apt",version="2.6.2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="apt",version="2.6.2",arch="amd64"} 4333568
+linux_installed_package{package="base-files",version="12.4+deb12u15",arch="amd64",repo="deb.debian.org",vendor="Santiago Vila",group="admin",summary="Debian base system miscellaneous files",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="base-files",version="12.4+deb12u15",arch="amd64"} 1795392000
+linux_package_size_bytes{package="base-files",version="12.4+deb12u15",arch="amd64"} 349184
+linux_installed_package{package="base-passwd",version="3.6.1",arch="amd64",repo="deb.debian.org",vendor="Colin Watson",group="admin",summary="Debian base system master password and group files",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="base-passwd",version="3.6.1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="base-passwd",version="3.6.1",arch="amd64"} 252928
+linux_installed_package{package="bash",version="5.2.15-2+b13",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="shells",summary="GNU Bourne Again SHell",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="bash",version="5.2.15-2+b13",arch="amd64"} 1795392000
+linux_package_size_bytes{package="bash",version="5.2.15-2+b13",arch="amd64"} 7335936
+linux_installed_package{package="bsdutils",version="1:2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="utils",summary="basic utilities from 4.4BSD-Lite",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="bsdutils",version="1:2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="bsdutils",version="1:2.38.1-5+deb12u3",arch="amd64"} 363520
+linux_installed_package{package="ca-certificates",version="20250419~deb12u2",arch="all",repo="deb.debian.org",vendor="Julien Cristau",group="misc",summary="Common CA certificates",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="ca-certificates",version="20250419~deb12u2",arch="all"} 1797177981
+linux_package_size_bytes{package="ca-certificates",version="20250419~deb12u2",arch="all"} 397312
+linux_installed_package{package="containerd",version="1.6.20~ds1-1+deb12u3",arch="amd64",repo="deb.debian.org",vendor="Debian Go Packaging Team",group="admin",summary="open and reliable container runtime",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="containerd",version="1.6.20~ds1-1+deb12u3",arch="amd64"} 1797177977
+linux_package_size_bytes{package="containerd",version="1.6.20~ds1-1+deb12u3",arch="amd64"} 100754432
+linux_installed_package{package="coreutils",version="9.1-1",arch="amd64",repo="deb.debian.org",vendor="Michael Stone",group="utils",summary="GNU core utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="coreutils",version="9.1-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="coreutils",version="9.1-1",arch="amd64"} 18495488
+linux_installed_package{package="curl",version="7.88.1-10+deb12u15",arch="amd64",repo="deb.debian.org",vendor="Alessandro Ghedini",group="web",summary="command line tool for transferring data with URL syntax",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="curl",version="7.88.1-10+deb12u15",arch="amd64"} 1797177986
+linux_package_size_bytes{package="curl",version="7.88.1-10+deb12u15",arch="amd64"} 500736
+linux_installed_package{package="dash",version="0.5.12-2",arch="amd64",repo="deb.debian.org",vendor="Andrej Shadura",group="shells",summary="POSIX-compliant shell",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="dash",version="0.5.12-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="dash",version="0.5.12-2",arch="amd64"} 195584
+linux_installed_package{package="debconf",version="1.5.82",arch="all",repo="deb.debian.org",vendor="Debconf Developers",group="admin",summary="Debian configuration management system",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="debconf",version="1.5.82",arch="all"} 1795392000
+linux_package_size_bytes{package="debconf",version="1.5.82",arch="all"} 502784
+linux_installed_package{package="debian-archive-keyring",version="2023.3+deb12u2",arch="all",repo="deb.debian.org",vendor="Debian Release Team",group="misc",summary="GnuPG archive keys of the Debian archive",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="debian-archive-keyring",version="2023.3+deb12u2",arch="all"} 1795392000
+linux_package_size_bytes{package="debian-archive-keyring",version="2023.3+deb12u2",arch="all"} 300032
+linux_installed_package{package="debianutils",version="5.7-0.5~deb12u1",arch="amd64",repo="deb.debian.org",vendor="Clint Adams",group="utils",summary="Miscellaneous utilities specific to Debian",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="debianutils",version="5.7-0.5~deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="debianutils",version="5.7-0.5~deb12u1",arch="amd64"} 248832
+linux_installed_package{package="diffutils",version="1:3.8-4",arch="amd64",repo="deb.debian.org",vendor="Santiago Vila",group="utils",summary="File comparison utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="diffutils",version="1:3.8-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="diffutils",version="1:3.8-4",arch="amd64"} 1636352
+linux_installed_package{package="dmsetup",version="2:1.02.185-2",arch="amd64",repo="deb.debian.org",vendor="Debian LVM Team",group="admin",summary="Linux Kernel Device Mapper userspace library",install_epoch="1797177976"} 1
+linux_package_install_time_seconds{package="dmsetup",version="2:1.02.185-2",arch="amd64"} 1797177976
+linux_package_size_bytes{package="dmsetup",version="2:1.02.185-2",arch="amd64"} 251904
+linux_installed_package{package="docker.io",version="20.10.24+dfsg1-1+deb12u1+b6",arch="amd64",repo="deb.debian.org",vendor="Debian Go Packaging Team",group="admin",summary="Linux container runtime",install_epoch="1797177978"} 1
+linux_package_install_time_seconds{package="docker.io",version="20.10.24+dfsg1-1+deb12u1+b6",arch="amd64"} 1797177978
+linux_package_size_bytes{package="docker.io",version="20.10.24+dfsg1-1+deb12u1+b6",arch="amd64"} 151117824
+linux_installed_package{package="dpkg",version="1.21.23",arch="amd64",repo="deb.debian.org",vendor="Dpkg Developers",group="admin",summary="Debian package management system",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="dpkg",version="1.21.23",arch="amd64"} 1795392000
+linux_package_size_bytes{package="dpkg",version="1.21.23",arch="amd64"} 6562816
+linux_installed_package{package="e2fsprogs",version="1.47.0-2+b2",arch="amd64",repo="deb.debian.org",vendor="Theodore Y. Ts'o",group="admin",summary="ext2/ext3/ext4 file system utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="e2fsprogs",version="1.47.0-2+b2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="e2fsprogs",version="1.47.0-2+b2",arch="amd64"} 1532928
+linux_installed_package{package="findutils",version="4.9.0-4",arch="amd64",repo="deb.debian.org",vendor="Andreas Metzler",group="utils",summary="utilities for finding files--find, xargs",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="findutils",version="4.9.0-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="findutils",version="4.9.0-4",arch="amd64"} 1787904
+linux_installed_package{package="gcc-12-base",version="12.2.0-14+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GCC Maintainers",group="libs",summary="GCC, the GNU Compiler Collection (base package)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="gcc-12-base",version="12.2.0-14+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="gcc-12-base",version="12.2.0-14+deb12u1",arch="amd64"} 102400
+linux_installed_package{package="gpgv",version="2.2.40-1.1+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Debian GnuPG Maintainers",group="utils",summary="GNU privacy guard - signature verification tool",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="gpgv",version="2.2.40-1.1+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="gpgv",version="2.2.40-1.1+deb12u2",arch="amd64"} 940032
+linux_installed_package{package="grep",version="3.8-5",arch="amd64",repo="deb.debian.org",vendor="Anibal Monsalve Salazar",group="utils",summary="GNU grep, egrep and fgrep",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="grep",version="3.8-5",arch="amd64"} 1795392000
+linux_package_size_bytes{package="grep",version="3.8-5",arch="amd64"} 1274880
+linux_installed_package{package="gzip",version="1.12-1",arch="amd64",repo="deb.debian.org",vendor="Milan Kupcevic",group="utils",summary="GNU compression utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="gzip",version="1.12-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="gzip",version="1.12-1",arch="amd64"} 258048
+linux_installed_package{package="hostname",version="3.23+nmu1",arch="amd64",repo="deb.debian.org",vendor="Michael Meskes",group="admin",summary="utility to set/show the host name or domain name",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="hostname",version="3.23+nmu1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="hostname",version="3.23+nmu1",arch="amd64"} 47104
+linux_installed_package{package="init-system-helpers",version="1.65.2+deb12u1",arch="all",repo="deb.debian.org",vendor="Debian systemd Maintainers",group="admin",summary="helper tools for all init systems",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="init-system-helpers",version="1.65.2+deb12u1",arch="all"} 1795392000
+linux_package_size_bytes{package="init-system-helpers",version="1.65.2+deb12u1",arch="all"} 136192
+linux_installed_package{package="iptables",version="1.8.9-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="net",summary="administration tools for packet filtering and NAT",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="iptables",version="1.8.9-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="iptables",version="1.8.9-2",arch="amd64"} 2465792
+linux_installed_package{package="jq",version="1.6-2.1+deb12u3",arch="amd64",repo="deb.debian.org",vendor="ChangZhuo Chen (陳昌倬)",group="utils",summary="lightweight and flexible command-line JSON processor",install_epoch="1797177987"} 1
+linux_package_install_time_seconds{package="jq",version="1.6-2.1+deb12u3",arch="amd64"} 1797177987
+linux_package_size_bytes{package="jq",version="1.6-2.1+deb12u3",arch="amd64"} 113664
+linux_installed_package{package="libacl1",version="2.3.1-3",arch="amd64",repo="deb.debian.org",vendor="Guillem Jover",group="libs",summary="access control list - shared library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libacl1",version="2.3.1-3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libacl1",version="2.3.1-3",arch="amd64"} 74752
+linux_installed_package{package="libapt-pkg6.0",version="2.6.2",arch="amd64",repo="deb.debian.org",vendor="APT Development Team",group="libs",summary="package management runtime library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libapt-pkg6.0",version="2.6.2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libapt-pkg6.0",version="2.6.2",arch="amd64"} 3376128
+linux_installed_package{package="libatomic1",version="12.2.0-14+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GCC Maintainers",group="libs",summary="support library providing __atomic built-in functions",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libatomic1",version="12.2.0-14+deb12u1",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libatomic1",version="12.2.0-14+deb12u1",arch="amd64"} 46080
+linux_installed_package{package="libattr1",version="1:2.5.1-4",arch="amd64",repo="deb.debian.org",vendor="Guillem Jover",group="libs",summary="extended attribute handling - shared library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libattr1",version="1:2.5.1-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libattr1",version="1:2.5.1-4",arch="amd64"} 60416
+linux_installed_package{package="libaudit-common",version="1:3.0.9-1",arch="all",repo="deb.debian.org",vendor="Laurent Bigonville",group="libs",summary="Dynamic library for security auditing - common files",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libaudit-common",version="1:3.0.9-1",arch="all"} 1795392000
+linux_package_size_bytes{package="libaudit-common",version="1:3.0.9-1",arch="all"} 22528
+linux_installed_package{package="libaudit1",version="1:3.0.9-1",arch="amd64",repo="deb.debian.org",vendor="Laurent Bigonville",group="libs",summary="Dynamic library for security auditing",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libaudit1",version="1:3.0.9-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libaudit1",version="1:3.0.9-1",arch="amd64"} 153600
+linux_installed_package{package="libblkid1",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="libs",summary="block device ID library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libblkid1",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libblkid1",version="2.38.1-5+deb12u3",arch="amd64"} 407552
+linux_installed_package{package="libbrotli1",version="1.0.9-2+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Tomasz Buchert",group="libs",summary="library implementing brotli encoder and decoder (shared libraries)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libbrotli1",version="1.0.9-2+deb12u1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libbrotli1",version="1.0.9-2+deb12u1",arch="amd64"} 801792
+linux_installed_package{package="libbz2-1.0",version="1.0.8-5+b1",arch="amd64",repo="deb.debian.org",vendor="Anibal Monsalve Salazar",group="libs",summary="high-quality block-sorting file compressor library - runtime",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libbz2-1.0",version="1.0.8-5+b1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libbz2-1.0",version="1.0.8-5+b1",arch="amd64"} 108544
+linux_installed_package{package="libc-ares2",version="1.18.1-3",arch="amd64",repo="deb.debian.org",vendor="Gregor Jasny",group="libs",summary="asynchronous name resolver",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libc-ares2",version="1.18.1-3",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libc-ares2",version="1.18.1-3",arch="amd64"} 173056
+linux_installed_package{package="libc-bin",version="2.36-9+deb12u14",arch="amd64",repo="deb.debian.org",vendor="GNU Libc Maintainers",group="libs",summary="GNU C Library: Binaries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libc-bin",version="2.36-9+deb12u14",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libc-bin",version="2.36-9+deb12u14",arch="amd64"} 2091008
+linux_installed_package{package="libc6",version="2.36-9+deb12u14",arch="amd64",repo="deb.debian.org",vendor="GNU Libc Maintainers",group="libs",summary="GNU C Library: Shared libraries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libc6",version="2.36-9+deb12u14",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libc6",version="2.36-9+deb12u14",arch="amd64"} 13313024
+linux_installed_package{package="libcap-ng0",version="0.8.3-1+b3",arch="amd64",repo="deb.debian.org",vendor="Håvard F. Aasen",group="libs",summary="alternate POSIX capabilities library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libcap-ng0",version="0.8.3-1+b3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libcap-ng0",version="0.8.3-1+b3",arch="amd64"} 66560
+linux_installed_package{package="libcap2",version="1:2.66-4+deb12u3+b1",arch="amd64",repo="deb.debian.org",vendor="Christian Kastner",group="libs",summary="POSIX 1003.1e capabilities (library)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libcap2",version="1:2.66-4+deb12u3+b1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libcap2",version="1:2.66-4+deb12u3+b1",arch="amd64"} 97280
+linux_installed_package{package="libcom-err2",version="1.47.0-2+b2",arch="amd64",repo="deb.debian.org",vendor="Theodore Y. Ts'o",group="libs",summary="common error description library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libcom-err2",version="1.47.0-2+b2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libcom-err2",version="1.47.0-2+b2",arch="amd64"} 56320
+linux_installed_package{package="libcrypt1",version="1:4.4.33-2",arch="amd64",repo="deb.debian.org",vendor="Marco d'Itri",group="libs",summary="libcrypt shared library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libcrypt1",version="1:4.4.33-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libcrypt1",version="1:4.4.33-2",arch="amd64"} 238592
+linux_installed_package{package="libcurl4",version="7.88.1-10+deb12u15",arch="amd64",repo="deb.debian.org",vendor="Alessandro Ghedini",group="libs",summary="easy-to-use client-side URL transfer library (OpenSSL flavour)",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libcurl4",version="7.88.1-10+deb12u15",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libcurl4",version="7.88.1-10+deb12u15",arch="amd64"} 860160
+linux_installed_package{package="libdb5.3",version="5.3.28+dfsg2-1",arch="amd64",repo="deb.debian.org",vendor="Bastian Germann",group="libs",summary="Berkeley v5.3 Database Libraries [runtime]",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libdb5.3",version="5.3.28+dfsg2-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libdb5.3",version="5.3.28+dfsg2-1",arch="amd64"} 1876992
+linux_installed_package{package="libdebconfclient0",version="0.270",arch="amd64",repo="deb.debian.org",vendor="Debian Install System Team",group="libs",summary="Debian Configuration Management System (C-implementation library)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libdebconfclient0",version="0.270",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libdebconfclient0",version="0.270",arch="amd64"} 37888
+linux_installed_package{package="libdevmapper1.02.1",version="2:1.02.185-2",arch="amd64",repo="deb.debian.org",vendor="Debian LVM Team",group="libs",summary="Linux Kernel Device Mapper userspace library",install_epoch="1797177976"} 1
+linux_package_install_time_seconds{package="libdevmapper1.02.1",version="2:1.02.185-2",arch="amd64"} 1797177976
+linux_package_size_bytes{package="libdevmapper1.02.1",version="2:1.02.185-2",arch="amd64"} 485376
+linux_installed_package{package="libexpat1",version="2.5.0-1+deb12u5",arch="amd64",repo="deb.debian.org",vendor="Laszlo Boszormenyi (GCS)",group="libs",summary="XML parsing C library - runtime library",install_epoch="1797177978"} 1
+linux_package_install_time_seconds{package="libexpat1",version="2.5.0-1+deb12u5",arch="amd64"} 1797177978
+linux_package_size_bytes{package="libexpat1",version="2.5.0-1+deb12u5",arch="amd64"} 423936
+linux_installed_package{package="libext2fs2",version="1.47.0-2+b2",arch="amd64",repo="deb.debian.org",vendor="Theodore Y. Ts'o",group="libs",summary="ext2/ext3/ext4 file system libraries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libext2fs2",version="1.47.0-2+b2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libext2fs2",version="1.47.0-2+b2",arch="amd64"} 547840
+linux_installed_package{package="libffi8",version="3.4.4-1",arch="amd64",repo="deb.debian.org",vendor="Debian GCC Maintainers",group="libs",summary="Foreign Function Interface library runtime",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libffi8",version="3.4.4-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libffi8",version="3.4.4-1",arch="amd64"} 69632
+linux_installed_package{package="libgcc-s1",version="12.2.0-14+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GCC Maintainers",group="libs",summary="GCC support library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libgcc-s1",version="12.2.0-14+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libgcc-s1",version="12.2.0-14+deb12u1",arch="amd64"} 143360
+linux_installed_package{package="libgcrypt20",version="1.10.1-3+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GnuTLS Maintainers",group="libs",summary="LGPL Crypto library - runtime library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libgcrypt20",version="1.10.1-3+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libgcrypt20",version="1.10.1-3+deb12u1",arch="amd64"} 1630208
+linux_installed_package{package="libgmp10",version="2:6.2.1+dfsg1-1.1",arch="amd64",repo="deb.debian.org",vendor="Debian Science Team",group="libs",summary="Multiprecision arithmetic library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libgmp10",version="2:6.2.1+dfsg1-1.1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libgmp10",version="2:6.2.1+dfsg1-1.1",arch="amd64"} 875520
+linux_installed_package{package="libgnutls30",version="3.7.9-2+deb12u7",arch="amd64",repo="deb.debian.org",vendor="Debian GnuTLS Maintainers",group="libs",summary="GNU TLS library - main runtime library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libgnutls30",version="3.7.9-2+deb12u7",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libgnutls30",version="3.7.9-2+deb12u7",arch="amd64"} 3477504
+linux_installed_package{package="libgpg-error0",version="1.46-1",arch="amd64",repo="deb.debian.org",vendor="Debian GnuPG Maintainers",group="libs",summary="GnuPG development runtime library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libgpg-error0",version="1.46-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libgpg-error0",version="1.46-1",arch="amd64"} 196608
+linux_installed_package{package="libgssapi-krb5-2",version="1.20.1-2+deb12u5",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="libs",summary="MIT Kerberos runtime libraries - krb5 GSS-API Mechanism",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libgssapi-krb5-2",version="1.20.1-2+deb12u5",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libgssapi-krb5-2",version="1.20.1-2+deb12u5",arch="amd64"} 435200
+linux_installed_package{package="libhogweed6",version="3.8.1-2",arch="amd64",repo="deb.debian.org",vendor="Magnus Holmgren",group="libs",summary="low level cryptographic library (public-key cryptos)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libhogweed6",version="3.8.1-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libhogweed6",version="3.8.1-2",arch="amd64"} 474112
+linux_installed_package{package="libicu72",version="72.1-3+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Laszlo Boszormenyi (GCS)",group="libs",summary="International Components for Unicode",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libicu72",version="72.1-3+deb12u1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libicu72",version="72.1-3+deb12u1",arch="amd64"} 37038080
+linux_installed_package{package="libidn2-0",version="2.3.3-1+b1",arch="amd64",repo="deb.debian.org",vendor="Debian Libidn team",group="libs",summary="Internationalized domain names (IDNA2008/TR46) library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libidn2-0",version="2.3.3-1+b1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libidn2-0",version="2.3.3-1+b1",arch="amd64"} 449536
+linux_installed_package{package="libip4tc2",version="1.8.9-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="netfilter libip4tc library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libip4tc2",version="1.8.9-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libip4tc2",version="1.8.9-2",arch="amd64"} 67584
+linux_installed_package{package="libip6tc2",version="1.8.9-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="netfilter libip6tc library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libip6tc2",version="1.8.9-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libip6tc2",version="1.8.9-2",arch="amd64"} 67584
+linux_installed_package{package="libjemalloc2",version="5.3.0-1",arch="amd64",repo="deb.debian.org",vendor="Faidon Liambotis",group="libs",summary="general-purpose scalable concurrent malloc(3) implementation",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libjemalloc2",version="5.3.0-1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libjemalloc2",version="5.3.0-1",arch="amd64"} 892928
+linux_installed_package{package="libjq1",version="1.6-2.1+deb12u3",arch="amd64",repo="deb.debian.org",vendor="ChangZhuo Chen (陳昌倬)",group="utils",summary="lightweight and flexible command-line JSON processor - shared library",install_epoch="1797177987"} 1
+linux_package_install_time_seconds{package="libjq1",version="1.6-2.1+deb12u3",arch="amd64"} 1797177987
+linux_package_size_bytes{package="libjq1",version="1.6-2.1+deb12u3",arch="amd64"} 374784
+linux_installed_package{package="libk5crypto3",version="1.20.1-2+deb12u5",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="libs",summary="MIT Kerberos runtime libraries - Crypto Library",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="libk5crypto3",version="1.20.1-2+deb12u5",arch="amd64"} 1797177979
+linux_package_size_bytes{package="libk5crypto3",version="1.20.1-2+deb12u5",arch="amd64"} 267264
+linux_installed_package{package="libkeyutils1",version="1.6.3-2",arch="amd64",repo="deb.debian.org",vendor="Christian Kastner",group="libs",summary="Linux Key Management Utilities (library)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libkeyutils1",version="1.6.3-2",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libkeyutils1",version="1.6.3-2",arch="amd64"} 40960
+linux_installed_package{package="libkrb5-3",version="1.20.1-2+deb12u5",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="libs",summary="MIT Kerberos runtime libraries",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libkrb5-3",version="1.20.1-2+deb12u5",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libkrb5-3",version="1.20.1-2+deb12u5",arch="amd64"} 1102848
+linux_installed_package{package="libkrb5support0",version="1.20.1-2+deb12u5",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="libs",summary="MIT Kerberos runtime libraries - Support library",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="libkrb5support0",version="1.20.1-2+deb12u5",arch="amd64"} 1797177979
+linux_package_size_bytes{package="libkrb5support0",version="1.20.1-2+deb12u5",arch="amd64"} 137216
+linux_installed_package{package="libldap-2.5-0",version="2.5.13+dfsg-5",arch="amd64",repo="deb.debian.org",vendor="Debian OpenLDAP Maintainers",group="libs",summary="OpenLDAP libraries",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libldap-2.5-0",version="2.5.13+dfsg-5",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libldap-2.5-0",version="2.5.13+dfsg-5",arch="amd64"} 566272
+linux_installed_package{package="libldap-common",version="2.5.13+dfsg-5",arch="all",repo="deb.debian.org",vendor="Debian OpenLDAP Maintainers",group="libs",summary="OpenLDAP common files for libraries",install_epoch="1797177987"} 1
+linux_package_install_time_seconds{package="libldap-common",version="2.5.13+dfsg-5",arch="all"} 1797177987
+linux_package_size_bytes{package="libldap-common",version="2.5.13+dfsg-5",arch="all"} 94208
+linux_installed_package{package="liblz4-1",version="1.9.4-1",arch="amd64",repo="deb.debian.org",vendor="Nobuhiro Iwamatsu",group="libs",summary="Fast LZ compression algorithm library - runtime",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="liblz4-1",version="1.9.4-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="liblz4-1",version="1.9.4-1",arch="amd64"} 173056
+linux_installed_package{package="liblzf1",version="3.6-3",arch="amd64",repo="deb.debian.org",vendor="Timo Röhling",group="libs",summary="Very small data compression library",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="liblzf1",version="3.6-3",arch="amd64"} 1797177981
+linux_package_size_bytes{package="liblzf1",version="3.6-3",arch="amd64"} 39936
+linux_installed_package{package="liblzma5",version="5.4.1-1+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Sebastian Andrzej Siewior",group="libs",summary="XZ-format compression library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="liblzma5",version="5.4.1-1+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="liblzma5",version="5.4.1-1+deb12u2",arch="amd64"} 340992
+linux_installed_package{package="libmd0",version="1.0.4-2",arch="amd64",repo="deb.debian.org",vendor="Guillem Jover",group="libs",summary="message digest functions from BSD systems - shared library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libmd0",version="1.0.4-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libmd0",version="1.0.4-2",arch="amd64"} 80896
+linux_installed_package{package="libmnl0",version="1.0.4-3",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="minimalistic Netlink communication library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libmnl0",version="1.0.4-3",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libmnl0",version="1.0.4-3",arch="amd64"} 47104
+linux_installed_package{package="libmount1",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="libs",summary="device mounting library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libmount1",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libmount1",version="2.38.1-5+deb12u3",arch="amd64"} 464896
+linux_installed_package{package="libncursesw6",version="6.4-4",arch="amd64",repo="deb.debian.org",vendor="Craig Small",group="libs",summary="shared libraries for terminal handling (wide character support)",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="libncursesw6",version="6.4-4",arch="amd64"} 1797177979
+linux_package_size_bytes{package="libncursesw6",version="6.4-4",arch="amd64"} 421888
+linux_installed_package{package="libnetfilter-conntrack3",version="1.0.9-3",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="Netfilter netlink-conntrack library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libnetfilter-conntrack3",version="1.0.9-3",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libnetfilter-conntrack3",version="1.0.9-3",arch="amd64"} 142336
+linux_installed_package{package="libnettle8",version="3.8.1-2",arch="amd64",repo="deb.debian.org",vendor="Magnus Holmgren",group="libs",summary="low level cryptographic library (symmetric and one-way cryptos)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libnettle8",version="3.8.1-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libnettle8",version="3.8.1-2",arch="amd64"} 532480
+linux_installed_package{package="libnfnetlink0",version="1.0.2-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="Netfilter netlink library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libnfnetlink0",version="1.0.2-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libnfnetlink0",version="1.0.2-2",arch="amd64"} 52224
+linux_installed_package{package="libnftnl11",version="1.2.4-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="Netfilter nftables userspace API library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libnftnl11",version="1.2.4-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libnftnl11",version="1.2.4-2",arch="amd64"} 238592
+linux_installed_package{package="libnghttp2-14",version="1.52.0-1+deb12u3",arch="amd64",repo="deb.debian.org",vendor="Tomasz Buchert",group="libs",summary="library implementing HTTP/2 protocol (shared library)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libnghttp2-14",version="1.52.0-1+deb12u3",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libnghttp2-14",version="1.52.0-1+deb12u3",arch="amd64"} 225280
+linux_installed_package{package="libnode108",version="18.20.4+dfsg-1~deb12u3",arch="amd64",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="libs",summary="evented I/O for V8 javascript - runtime library",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="libnode108",version="18.20.4+dfsg-1~deb12u3",arch="amd64"} 1797177982
+linux_package_size_bytes{package="libnode108",version="18.20.4+dfsg-1~deb12u3",arch="amd64"} 47549440
+linux_installed_package{package="libnsl2",version="1.3.0-2",arch="amd64",repo="deb.debian.org",vendor="GNU Libc Maintainers",group="libs",summary="Public client interface for NIS(YP) and NIS+",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libnsl2",version="1.3.0-2",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libnsl2",version="1.3.0-2",arch="amd64"} 130048
+linux_installed_package{package="libonig5",version="6.9.8-1",arch="amd64",repo="deb.debian.org",vendor="Jörg Frings-Fürst",group="libs",summary="regular expressions library",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libonig5",version="6.9.8-1",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libonig5",version="6.9.8-1",arch="amd64"} 681984
+linux_installed_package{package="libp11-kit0",version="0.24.1-2",arch="amd64",repo="deb.debian.org",vendor="Debian GnuTLS Maintainers",group="libs",summary="library for loading and coordinating access to PKCS#11 modules - runtime",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libp11-kit0",version="0.24.1-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libp11-kit0",version="0.24.1-2",arch="amd64"} 1441792
+linux_installed_package{package="libpam-modules",version="1.5.2-6+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="admin",summary="Pluggable Authentication Modules for PAM",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libpam-modules",version="1.5.2-6+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libpam-modules",version="1.5.2-6+deb12u2",arch="amd64"} 1055744
+linux_installed_package{package="libpam-modules-bin",version="1.5.2-6+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="admin",summary="Pluggable Authentication Modules for PAM - helper binaries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libpam-modules-bin",version="1.5.2-6+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libpam-modules-bin",version="1.5.2-6+deb12u2",arch="amd64"} 232448
+linux_installed_package{package="libpam-runtime",version="1.5.2-6+deb12u2",arch="all",repo="deb.debian.org",vendor="Sam Hartman",group="admin",summary="Runtime support for the PAM library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libpam-runtime",version="1.5.2-6+deb12u2",arch="all"} 1795392000
+linux_package_size_bytes{package="libpam-runtime",version="1.5.2-6+deb12u2",arch="all"} 897024
+linux_installed_package{package="libpam0g",version="1.5.2-6+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Sam Hartman",group="libs",summary="Pluggable Authentication Modules library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libpam0g",version="1.5.2-6+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libpam0g",version="1.5.2-6+deb12u2",arch="amd64"} 220160
+linux_installed_package{package="libpcre2-8-0",version="10.42-1+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Matthew Vernon",group="libs",summary="New Perl Compatible Regular Expression Library- 8 bit runtime files",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libpcre2-8-0",version="10.42-1+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libpcre2-8-0",version="10.42-1+deb12u2",arch="amd64"} 701440
+linux_installed_package{package="libpsl5",version="0.21.2-1",arch="amd64",repo="deb.debian.org",vendor="Tim Rühsen",group="libs",summary="Library for Public Suffix List (shared libraries)",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libpsl5",version="0.21.2-1",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libpsl5",version="0.21.2-1",arch="amd64"} 98304
+linux_installed_package{package="libpython3-stdlib",version="3.11.2-1+b1",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="interactive high-level object-oriented language (default python3 version)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libpython3-stdlib",version="3.11.2-1+b1",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libpython3-stdlib",version="3.11.2-1+b1",arch="amd64"} 27648
+linux_installed_package{package="libpython3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="Minimal subset of the Python language (version 3.11)",install_epoch="1797177978"} 1
+linux_package_install_time_seconds{package="libpython3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64"} 1797177978
+linux_package_size_bytes{package="libpython3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64"} 5357568
+linux_installed_package{package="libpython3.11-stdlib",version="3.11.2-6+deb12u9",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="Interactive high-level object-oriented language (standard library, version 3.11)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libpython3.11-stdlib",version="3.11.2-6+deb12u9",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libpython3.11-stdlib",version="3.11.2-6+deb12u9",arch="amd64"} 8534016
+linux_installed_package{package="libreadline8",version="8.2-1.3",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="libs",summary="GNU readline and history libraries, run-time libraries",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libreadline8",version="8.2-1.3",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libreadline8",version="8.2-1.3",arch="amd64"} 486400
+linux_installed_package{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2+b2",arch="amd64",repo="deb.debian.org",vendor="Debian Multimedia Maintainers",group="libs",summary="toolkit for RTMP streams (shared library)",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2+b2",arch="amd64"} 1797177986
+linux_package_size_bytes{package="librtmp1",version="2.4+20151223.gitfa8646d.1-2+b2",arch="amd64"} 149504
+linux_installed_package{package="libsasl2-2",version="2.1.28+dfsg-10+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian Cyrus Team",group="libs",summary="Cyrus SASL - authentication abstraction library",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libsasl2-2",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libsasl2-2",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 171008
+linux_installed_package{package="libsasl2-modules",version="2.1.28+dfsg-10+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian Cyrus Team",group="libs",summary="Cyrus SASL - pluggable authentication modules",install_epoch="1797177987"} 1
+linux_package_install_time_seconds{package="libsasl2-modules",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 1797177987
+linux_package_size_bytes{package="libsasl2-modules",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 290816
+linux_installed_package{package="libsasl2-modules-db",version="2.1.28+dfsg-10+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian Cyrus Team",group="libs",summary="Cyrus SASL - pluggable authentication modules (DB)",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libsasl2-modules-db",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libsasl2-modules-db",version="2.1.28+dfsg-10+deb12u1",arch="amd64"} 78848
+linux_installed_package{package="libseccomp2",version="2.5.4-1+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Kees Cook",group="libs",summary="high level interface to Linux seccomp filter",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libseccomp2",version="2.5.4-1+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libseccomp2",version="2.5.4-1+deb12u1",arch="amd64"} 151552
+linux_installed_package{package="libselinux1",version="3.4-1+b6",arch="amd64",repo="deb.debian.org",vendor="Debian SELinux maintainers",group="libs",summary="SELinux runtime shared libraries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libselinux1",version="3.4-1+b6",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libselinux1",version="3.4-1+b6",arch="amd64"} 203776
+linux_installed_package{package="libsemanage-common",version="3.4-1",arch="all",repo="deb.debian.org",vendor="Debian SELinux maintainers",group="libs",summary="Common files for SELinux policy management libraries",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libsemanage-common",version="3.4-1",arch="all"} 1795392000
+linux_package_size_bytes{package="libsemanage-common",version="3.4-1",arch="all"} 37888
+linux_installed_package{package="libsemanage2",version="3.4-1+b5",arch="amd64",repo="deb.debian.org",vendor="Debian SELinux maintainers",group="libs",summary="SELinux policy management library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libsemanage2",version="3.4-1+b5",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libsemanage2",version="3.4-1+b5",arch="amd64"} 304128
+linux_installed_package{package="libsepol2",version="3.4-2.1",arch="amd64",repo="deb.debian.org",vendor="Debian SELinux maintainers",group="libs",summary="SELinux library for manipulating binary security policies",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libsepol2",version="3.4-2.1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libsepol2",version="3.4-2.1",arch="amd64"} 793600
+linux_installed_package{package="libsmartcols1",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="libs",summary="smart column output alignment library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libsmartcols1",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libsmartcols1",version="2.38.1-5+deb12u3",arch="amd64"} 295936
+linux_installed_package{package="libsqlite3-0",version="3.40.1-2+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Laszlo Boszormenyi (GCS)",group="libs",summary="SQLite 3 shared library",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libsqlite3-0",version="3.40.1-2+deb12u2",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libsqlite3-0",version="3.40.1-2+deb12u2",arch="amd64"} 1722368
+linux_installed_package{package="libss2",version="1.47.0-2+b2",arch="amd64",repo="deb.debian.org",vendor="Theodore Y. Ts'o",group="libs",summary="command-line interface parsing library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libss2",version="1.47.0-2+b2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libss2",version="1.47.0-2+b2",arch="amd64"} 72704
+linux_installed_package{package="libssh2-1",version="1.10.0-3+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Nicolas Mora",group="libs",summary="SSH2 client-side library",install_epoch="1797177986"} 1
+linux_package_install_time_seconds{package="libssh2-1",version="1.10.0-3+deb12u1",arch="amd64"} 1797177986
+linux_package_size_bytes{package="libssh2-1",version="1.10.0-3+deb12u1",arch="amd64"} 361472
+linux_installed_package{package="libssl3",version="3.0.22-1~deb12u2",arch="amd64",repo="deb.debian.org",vendor="Debian OpenSSL Team",group="libs",summary="Secure Sockets Layer toolkit - shared libraries",install_epoch="1797177978"} 1
+linux_package_install_time_seconds{package="libssl3",version="3.0.22-1~deb12u2",arch="amd64"} 1797177978
+linux_package_size_bytes{package="libssl3",version="3.0.22-1~deb12u2",arch="amd64"} 6187008
+linux_installed_package{package="libstdc++6",version="12.2.0-14+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GCC Maintainers",group="libs",summary="GNU Standard C++ Library v3",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libstdc++6",version="12.2.0-14+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libstdc++6",version="12.2.0-14+deb12u1",arch="amd64"} 2750464
+linux_installed_package{package="libsystemd0",version="252.39-1~deb12u2",arch="amd64",repo="deb.debian.org",vendor="Debian systemd Maintainers",group="libs",summary="systemd utility library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libsystemd0",version="252.39-1~deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libsystemd0",version="252.39-1~deb12u2",arch="amd64"} 930816
+linux_installed_package{package="libtasn1-6",version="4.19.0-2+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian GnuTLS Maintainers",group="libs",summary="Manage ASN.1 structures (runtime)",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libtasn1-6",version="4.19.0-2+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libtasn1-6",version="4.19.0-2+deb12u1",arch="amd64"} 118784
+linux_installed_package{package="libtinfo6",version="6.4-4",arch="amd64",repo="deb.debian.org",vendor="Craig Small",group="libs",summary="shared low-level terminfo library for terminal handling",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libtinfo6",version="6.4-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libtinfo6",version="6.4-4",arch="amd64"} 553984
+linux_installed_package{package="libtirpc-common",version="1.3.3+ds-1",arch="all",repo="deb.debian.org",vendor="Josue Ortega",group="libs",summary="transport-independent RPC library - common files",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libtirpc-common",version="1.3.3+ds-1",arch="all"} 1797177980
+linux_package_size_bytes{package="libtirpc-common",version="1.3.3+ds-1",arch="all"} 35840
+linux_installed_package{package="libtirpc3",version="1.3.3+ds-1",arch="amd64",repo="deb.debian.org",vendor="Josue Ortega",group="libs",summary="transport-independent RPC library",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="libtirpc3",version="1.3.3+ds-1",arch="amd64"} 1797177980
+linux_package_size_bytes{package="libtirpc3",version="1.3.3+ds-1",arch="amd64"} 231424
+linux_installed_package{package="libudev1",version="252.39-1~deb12u2",arch="amd64",repo="deb.debian.org",vendor="Debian systemd Maintainers",group="libs",summary="libudev shared library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libudev1",version="252.39-1~deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libudev1",version="252.39-1~deb12u2",arch="amd64"} 245760
+linux_installed_package{package="libunistring2",version="1.0-2",arch="amd64",repo="deb.debian.org",vendor="Jörg Frings-Fürst",group="libs",summary="Unicode string library for C",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libunistring2",version="1.0-2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libunistring2",version="1.0-2",arch="amd64"} 1850368
+linux_installed_package{package="libuuid1",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="libs",summary="Universally Unique ID library",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libuuid1",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libuuid1",version="2.38.1-5+deb12u3",arch="amd64"} 80896
+linux_installed_package{package="libuv1",version="1.44.2-1+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Dominique Dumont",group="libs",summary="asynchronous event notification library - runtime library",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="libuv1",version="1.44.2-1+deb12u1",arch="amd64"} 1797177981
+linux_package_size_bytes{package="libuv1",version="1.44.2-1+deb12u1",arch="amd64"} 301056
+linux_installed_package{package="libxtables12",version="1.8.9-2",arch="amd64",repo="deb.debian.org",vendor="Debian Netfilter Packaging Team",group="libs",summary="netfilter xtables library",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="libxtables12",version="1.8.9-2",arch="amd64"} 1797177977
+linux_package_size_bytes{package="libxtables12",version="1.8.9-2",arch="amd64"} 103424
+linux_installed_package{package="libxxhash0",version="0.8.1-1",arch="amd64",repo="deb.debian.org",vendor="Josue Ortega",group="libs",summary="shared library for xxhash",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libxxhash0",version="0.8.1-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libxxhash0",version="0.8.1-1",arch="amd64"} 101376
+linux_installed_package{package="libzstd1",version="1.5.4+dfsg2-5",arch="amd64",repo="deb.debian.org",vendor="RPM packaging team",group="libs",summary="fast lossless compression algorithm",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="libzstd1",version="1.5.4+dfsg2-5",arch="amd64"} 1795392000
+linux_package_size_bytes{package="libzstd1",version="1.5.4+dfsg2-5",arch="amd64"} 803840
+linux_installed_package{package="login",version="1:4.13+dfsg1-1+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Shadow package maintainers",group="admin",summary="system login tools",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="login",version="1:4.13+dfsg1-1+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="login",version="1:4.13+dfsg1-1+deb12u2",arch="amd64"} 2611200
+linux_installed_package{package="logsave",version="1.47.0-2+b2",arch="amd64",repo="deb.debian.org",vendor="Theodore Y. Ts'o",group="admin",summary="save the output of a command in a log file",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="logsave",version="1.47.0-2+b2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="logsave",version="1.47.0-2+b2",arch="amd64"} 51200
+linux_installed_package{package="mawk",version="1.3.4.20200120-3.1",arch="amd64",repo="deb.debian.org",vendor="Boyuan Yang",group="interpreters",summary="Pattern scanning and text processing language",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="mawk",version="1.3.4.20200120-3.1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="mawk",version="1.3.4.20200120-3.1",arch="amd64"} 269312
+linux_installed_package{package="media-types",version="10.0.0",arch="all",repo="deb.debian.org",vendor="Mime-Support Packagers",group="net",summary="List of standard media types and their usual file extension",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="media-types",version="10.0.0",arch="all"} 1797177979
+linux_package_size_bytes{package="media-types",version="10.0.0",arch="all"} 94208
+linux_installed_package{package="mount",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="admin",summary="tools for mounting and manipulating filesystems",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="mount",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="mount",version="2.38.1-5+deb12u3",arch="amd64"} 402432
+linux_installed_package{package="ncurses-base",version="6.4-4",arch="all",repo="deb.debian.org",vendor="Craig Small",group="misc",summary="basic terminal type definitions",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="ncurses-base",version="6.4-4",arch="all"} 1795392000
+linux_package_size_bytes{package="ncurses-base",version="6.4-4",arch="all"} 388096
+linux_installed_package{package="ncurses-bin",version="6.4-4",arch="amd64",repo="deb.debian.org",vendor="Craig Small",group="utils",summary="terminal-related programs and man pages",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="ncurses-bin",version="6.4-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="ncurses-bin",version="6.4-4",arch="amd64"} 651264
+linux_installed_package{package="netbase",version="6.4",arch="all",repo="deb.debian.org",vendor="Marco d'Itri",group="admin",summary="Basic TCP/IP networking system",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="netbase",version="6.4",arch="all"} 1797177977
+linux_package_size_bytes{package="netbase",version="6.4",arch="all"} 36864
+linux_installed_package{package="node-acorn",version="8.8.1+ds+~cs25.17.7-2",arch="all",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="ECMAScript parser for Node.js",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="node-acorn",version="8.8.1+ds+~cs25.17.7-2",arch="all"} 1797177982
+linux_package_size_bytes{package="node-acorn",version="8.8.1+ds+~cs25.17.7-2",arch="all"} 932864
+linux_installed_package{package="node-busboy",version="1.6.0+~cs2.6.0-2",arch="all",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="Node.js module for parsing incoming HTML form data",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="node-busboy",version="1.6.0+~cs2.6.0-2",arch="all"} 1797177982
+linux_package_size_bytes{package="node-busboy",version="1.6.0+~cs2.6.0-2",arch="all"} 91136
+linux_installed_package{package="node-cjs-module-lexer",version="1.2.2+dfsg-5",arch="all",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="Fast lexer to extract named exports from CommonJS modules",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="node-cjs-module-lexer",version="1.2.2+dfsg-5",arch="all"} 1797177982
+linux_package_size_bytes{package="node-cjs-module-lexer",version="1.2.2+dfsg-5",arch="all"} 163840
+linux_installed_package{package="node-undici",version="5.15.0+dfsg1+~cs20.10.9.3-1+deb12u4",arch="all",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="Node.js HTTP/1.1 client",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="node-undici",version="5.15.0+dfsg1+~cs20.10.9.3-1+deb12u4",arch="all"} 1797177982
+linux_package_size_bytes{package="node-undici",version="5.15.0+dfsg1+~cs20.10.9.3-1+deb12u4",arch="all"} 1519616
+linux_installed_package{package="node-xtend",version="4.0.2-3",arch="all",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="Node.js library to easily extend an object",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="node-xtend",version="4.0.2-3",arch="all"} 1797177981
+linux_package_size_bytes{package="node-xtend",version="4.0.2-3",arch="all"} 16384
+linux_installed_package{package="nodejs",version="18.20.4+dfsg-1~deb12u3",arch="amd64",repo="deb.debian.org",vendor="Debian Javascript Maintainers",group="javascript",summary="evented I/O for V8 javascript - runtime executable",install_epoch="1797177982"} 1
+linux_package_install_time_seconds{package="nodejs",version="18.20.4+dfsg-1~deb12u3",arch="amd64"} 1797177982
+linux_package_size_bytes{package="nodejs",version="18.20.4+dfsg-1~deb12u3",arch="amd64"} 4028416
+linux_installed_package{package="openssl",version="3.0.22-1~deb12u2",arch="amd64",repo="deb.debian.org",vendor="Debian OpenSSL Team",group="utils",summary="Secure Sockets Layer toolkit - cryptographic utility",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="openssl",version="3.0.22-1~deb12u2",arch="amd64"} 1797177981
+linux_package_size_bytes{package="openssl",version="3.0.22-1~deb12u2",arch="amd64"} 2370560
+linux_installed_package{package="passwd",version="1:4.13+dfsg1-1+deb12u2",arch="amd64",repo="deb.debian.org",vendor="Shadow package maintainers",group="admin",summary="change and administer password and group data",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="passwd",version="1:4.13+dfsg1-1+deb12u2",arch="amd64"} 1795392000
+linux_package_size_bytes{package="passwd",version="1:4.13+dfsg1-1+deb12u2",arch="amd64"} 2894848
+linux_installed_package{package="perl-base",version="5.36.0-7+deb12u4",arch="amd64",repo="deb.debian.org",vendor="Niko Tyni",group="perl",summary="minimal Perl system",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="perl-base",version="5.36.0-7+deb12u4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="perl-base",version="5.36.0-7+deb12u4",arch="amd64"} 7826432
+linux_installed_package{package="publicsuffix",version="20230209.2326-1",arch="all",repo="deb.debian.org",vendor="Daniel Kahn Gillmor",group="net",summary="accurate, machine-readable list of domain name suffixes",install_epoch="1797177987"} 1
+linux_package_install_time_seconds{package="publicsuffix",version="20230209.2326-1",arch="all"} 1797177987
+linux_package_size_bytes{package="publicsuffix",version="20230209.2326-1",arch="all"} 347136
+linux_installed_package{package="python3",version="3.11.2-1+b1",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="interactive high-level object-oriented language (default python3 version)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="python3",version="3.11.2-1+b1",arch="amd64"} 1797177980
+linux_package_size_bytes{package="python3",version="3.11.2-1+b1",arch="amd64"} 82944
+linux_installed_package{package="python3-minimal",version="3.11.2-1+b1",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="minimal subset of the Python language (default python3 version)",install_epoch="1797177979"} 1
+linux_package_install_time_seconds{package="python3-minimal",version="3.11.2-1+b1",arch="amd64"} 1797177979
+linux_package_size_bytes{package="python3-minimal",version="3.11.2-1+b1",arch="amd64"} 113664
+linux_installed_package{package="python3.11",version="3.11.2-6+deb12u9",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="Interactive high-level object-oriented language (version 3.11)",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="python3.11",version="3.11.2-6+deb12u9",arch="amd64"} 1797177980
+linux_package_size_bytes{package="python3.11",version="3.11.2-6+deb12u9",arch="amd64"} 666624
+linux_installed_package{package="python3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64",repo="deb.debian.org",vendor="Matthias Klose",group="python",summary="Minimal subset of the Python language (version 3.11)",install_epoch="1797177978"} 1
+linux_package_install_time_seconds{package="python3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64"} 1797177978
+linux_package_size_bytes{package="python3.11-minimal",version="3.11.2-6+deb12u9",arch="amd64"} 6904832
+linux_installed_package{package="readline-common",version="8.2-1.3",arch="all",repo="deb.debian.org",vendor="Matthias Klose",group="utils",summary="GNU readline and history libraries, common files",install_epoch="1797177980"} 1
+linux_package_install_time_seconds{package="readline-common",version="8.2-1.3",arch="all"} 1797177980
+linux_package_size_bytes{package="readline-common",version="8.2-1.3",arch="all"} 91136
+linux_installed_package{package="redis-server",version="5:7.0.15-1~deb12u10",arch="amd64",repo="deb.debian.org",vendor="Chris Lamb",group="database",summary="Persistent key-value database with network interface",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="redis-server",version="5:7.0.15-1~deb12u10",arch="amd64"} 1797177981
+linux_package_size_bytes{package="redis-server",version="5:7.0.15-1~deb12u10",arch="amd64"} 187392
+linux_installed_package{package="redis-tools",version="5:7.0.15-1~deb12u10",arch="amd64",repo="deb.debian.org",vendor="Chris Lamb",group="database",summary="Persistent key-value database with network interface (client)",install_epoch="1797177981"} 1
+linux_package_install_time_seconds{package="redis-tools",version="5:7.0.15-1~deb12u10",arch="amd64"} 1797177981
+linux_package_size_bytes{package="redis-tools",version="5:7.0.15-1~deb12u10",arch="amd64"} 5977088
+linux_installed_package{package="runc",version="1.1.5+ds1-1+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Debian Go Packaging Team",group="admin",summary="Open Container Project - runtime",install_epoch="1797177976"} 1
+linux_package_install_time_seconds{package="runc",version="1.1.5+ds1-1+deb12u1",arch="amd64"} 1797177976
+linux_package_size_bytes{package="runc",version="1.1.5+ds1-1+deb12u1",arch="amd64"} 8840192
+linux_installed_package{package="sed",version="4.9-1+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Clint Adams",group="utils",summary="GNU stream editor for filtering/transforming text",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="sed",version="4.9-1+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="sed",version="4.9-1+deb12u1",arch="amd64"} 1010688
+linux_installed_package{package="sysvinit-utils",version="3.06-4",arch="amd64",repo="deb.debian.org",vendor="Debian sysvinit maintainers",group="admin",summary="System-V-like utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="sysvinit-utils",version="3.06-4",arch="amd64"} 1795392000
+linux_package_size_bytes{package="sysvinit-utils",version="3.06-4",arch="amd64"} 102400
+linux_installed_package{package="tar",version="1.34+dfsg-1.2+deb12u1",arch="amd64",repo="deb.debian.org",vendor="Janos Lenart",group="utils",summary="GNU version of the tar archiving utility",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="tar",version="1.34+dfsg-1.2+deb12u1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="tar",version="1.34+dfsg-1.2+deb12u1",arch="amd64"} 3219456
+linux_installed_package{package="tini",version="0.19.0-1+b3",arch="amd64",repo="deb.debian.org",vendor="ChangZhuo Chen (陳昌倬)",group="utils",summary="tiny but valid init for containers",install_epoch="1797177977"} 1
+linux_package_install_time_seconds{package="tini",version="0.19.0-1+b3",arch="amd64"} 1797177977
+linux_package_size_bytes{package="tini",version="0.19.0-1+b3",arch="amd64"} 748544
+linux_installed_package{package="tzdata",version="2026f-0+deb12u1",arch="all",repo="deb.debian.org",vendor="GNU Libc Maintainers",group="localization",summary="time zone and daylight-saving time data",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="tzdata",version="2026f-0+deb12u1",arch="all"} 1795392000
+linux_package_size_bytes{package="tzdata",version="2026f-0+deb12u1",arch="all"} 2632704
+linux_installed_package{package="usr-is-merged",version="37~deb12u1",arch="all",repo="deb.debian.org",vendor="Marco d'Itri",group="oldlibs",summary="Transitional package to assert a merged-/usr system",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="usr-is-merged",version="37~deb12u1",arch="all"} 1795392000
+linux_package_size_bytes{package="usr-is-merged",version="37~deb12u1",arch="all"} 13312
+linux_installed_package{package="util-linux",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="utils",summary="miscellaneous system utilities",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="util-linux",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="util-linux",version="2.38.1-5+deb12u3",arch="amd64"} 5097472
+linux_installed_package{package="util-linux-extra",version="2.38.1-5+deb12u3",arch="amd64",repo="deb.debian.org",vendor="util-linux packagers",group="utils",summary="interactive login tools",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="util-linux-extra",version="2.38.1-5+deb12u3",arch="amd64"} 1795392000
+linux_package_size_bytes{package="util-linux-extra",version="2.38.1-5+deb12u3",arch="amd64"} 374784
+linux_installed_package{package="zlib1g",version="1:1.2.13.dfsg-1",arch="amd64",repo="deb.debian.org",vendor="Mark Brown",group="libs",summary="compression library - runtime",install_epoch="1795392000"} 1
+linux_package_install_time_seconds{package="zlib1g",version="1:1.2.13.dfsg-1",arch="amd64"} 1795392000
+linux_package_size_bytes{package="zlib1g",version="1:1.2.13.dfsg-1",arch="amd64"} 172032
+linux_package_update_available{package="bsdutils",new_version="1:2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="libblkid1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="libc-bin",new_version="2.36-9+deb12u15",arch="amd64"} 1
+linux_package_update_available{package="libc6",new_version="2.36-9+deb12u15",arch="amd64"} 1
+linux_package_update_available{package="libmount1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="libpam-modules-bin",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_available{package="libpam-modules",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_available{package="libpam-runtime",new_version="1.5.2-6+deb12u3",arch="all"} 1
+linux_package_update_available{package="libpam0g",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_available{package="libsmartcols1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="libuuid1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="libzstd1",new_version="1.5.4+dfsg2-5+deb12u1",arch="amd64"} 1
+linux_package_update_available{package="mount",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="util-linux-extra",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="util-linux",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_available{package="zlib1g",new_version="1:1.2.13.dfsg-1+deb12u1",arch="amd64"} 1
+linux_package_update_security{package="bsdutils",new_version="1:2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="libblkid1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="libc-bin",new_version="2.36-9+deb12u15",arch="amd64"} 1
+linux_package_update_security{package="libc6",new_version="2.36-9+deb12u15",arch="amd64"} 1
+linux_package_update_security{package="libmount1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="libpam-modules-bin",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_security{package="libpam-modules",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_security{package="libpam-runtime",new_version="1.5.2-6+deb12u3",arch="all"} 1
+linux_package_update_security{package="libpam0g",new_version="1.5.2-6+deb12u3",arch="amd64"} 1
+linux_package_update_security{package="libsmartcols1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="libuuid1",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="libzstd1",new_version="1.5.4+dfsg2-5+deb12u1",arch="amd64"} 1
+linux_package_update_security{package="mount",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="util-linux-extra",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="util-linux",new_version="2.38.1-5+deb12u4",arch="amd64"} 1
+linux_package_update_security{package="zlib1g",new_version="1:1.2.13.dfsg-1+deb12u1",arch="amd64"} 1
+linux_inventory_packages_total 158
+linux_inventory_size_bytes_total 526714880
+linux_inventory_packages_by_repo{repo="deb.debian.org"} 158
+linux_inventory_packages_by_vendor{vendor="Christian Kastner"} 2
+linux_inventory_packages_by_vendor{vendor="Debian Cyrus Team"} 3
+linux_inventory_packages_by_vendor{vendor="Guillem Jover"} 3
+linux_inventory_packages_by_vendor{vendor="Nobuhiro Iwamatsu"} 1
+linux_inventory_packages_by_vendor{vendor="Debian Science Team"} 1
+linux_inventory_packages_by_vendor{vendor="Matthew Vernon"} 1
+linux_inventory_packages_by_vendor{vendor="Debian LVM Team"} 2
+linux_inventory_packages_by_vendor{vendor="Andreas Metzler"} 1
+linux_inventory_packages_by_vendor{vendor="Mark Brown"} 1
+linux_inventory_packages_by_vendor{vendor="Janos Lenart"} 1
+linux_inventory_packages_by_vendor{vendor="Bastian Germann"} 1
+linux_inventory_packages_by_vendor{vendor="Jörg Frings-Fürst"} 2
+linux_inventory_packages_by_vendor{vendor="Santiago Vila"} 2
+linux_inventory_packages_by_vendor{vendor="Julien Cristau"} 1
+linux_inventory_packages_by_vendor{vendor="APT Development Team"} 2
+linux_inventory_packages_by_vendor{vendor="Colin Watson"} 1
+linux_inventory_packages_by_vendor{vendor="Debian Libidn team"} 1
+linux_inventory_packages_by_vendor{vendor="Debian Javascript Maintainers"} 2
+linux_inventory_packages_by_vendor{vendor="Debian Netfilter Packaging Team"} 8
+linux_inventory_packages_by_vendor{vendor="Craig Small"} 4
+linux_inventory_packages_by_vendor{vendor="Michael Stone"} 1
+linux_inventory_packages_by_vendor{vendor="Magnus Holmgren"} 2
+linux_inventory_packages_by_vendor{vendor="Shadow package maintainers"} 2
+linux_inventory_packages_by_vendor{vendor="Theodore Y. Ts'o"} 5
+linux_inventory_packages_by_vendor{vendor="Debian Javascript Maintainers"} 5
+linux_inventory_packages_by_vendor{vendor="Nicolas Mora"} 1
+linux_inventory_packages_by_vendor{vendor="Boyuan Yang"} 1
+linux_inventory_packages_by_vendor{vendor="Faidon Liambotis"} 1
+linux_inventory_packages_by_vendor{vendor="Clint Adams"} 2
+linux_inventory_packages_by_vendor{vendor="Debconf Developers"} 1
+linux_inventory_packages_by_vendor{vendor="Niko Tyni"} 1
+linux_inventory_packages_by_vendor{vendor="Debian Release Team"} 1
+linux_inventory_packages_by_vendor{vendor="Josue Ortega"} 3
+linux_inventory_packages_by_vendor{vendor="Daniel Kahn Gillmor"} 1
+linux_inventory_packages_by_vendor{vendor="Laurent Bigonville"} 2
+linux_inventory_packages_by_vendor{vendor="Andrej Shadura"} 1
+linux_inventory_packages_by_vendor{vendor="Marco d'Itri"} 3
+linux_inventory_packages_by_vendor{vendor="Michael Meskes"} 1
+linux_inventory_packages_by_vendor{vendor="Chris Lamb"} 2
+linux_inventory_packages_by_vendor{vendor="Tomasz Buchert"} 2
+linux_inventory_packages_by_vendor{vendor="Debian Multimedia Maintainers"} 1
+linux_inventory_packages_by_vendor{vendor="Debian GCC Maintainers"} 5
+linux_inventory_packages_by_vendor{vendor="Gregor Jasny"} 1
+linux_inventory_packages_by_vendor{vendor="Debian GnuPG Maintainers"} 2
+linux_inventory_packages_by_vendor{vendor="Mime-Support Packagers"} 1
+linux_inventory_packages_by_vendor{vendor="Alessandro Ghedini"} 2
+linux_inventory_packages_by_vendor{vendor="Debian Go Packaging Team"} 3
+linux_inventory_packages_by_vendor{vendor="Tim Rühsen"} 1
+linux_inventory_packages_by_vendor{vendor="Debian Install System Team"} 1
+linux_inventory_packages_by_vendor{vendor="util-linux packagers"} 8
+linux_inventory_packages_by_vendor{vendor="GNU Libc Maintainers"} 4
+linux_inventory_packages_by_vendor{vendor="Debian OpenSSL Team"} 2
+linux_inventory_packages_by_vendor{vendor="Laszlo Boszormenyi (GCS)"} 3
+linux_inventory_packages_by_vendor{vendor="Debian SELinux maintainers"} 4
+linux_inventory_packages_by_vendor{vendor="Timo Röhling"} 1
+linux_inventory_packages_by_vendor{vendor="Kees Cook"} 1
+linux_inventory_packages_by_vendor{vendor="Debian systemd Maintainers"} 3
+linux_inventory_packages_by_vendor{vendor="Milan Kupcevic"} 1
+linux_inventory_packages_by_vendor{vendor="Debian GnuTLS Maintainers"} 4
+linux_inventory_packages_by_vendor{vendor="ChangZhuo Chen (陳昌倬)"} 3
+linux_inventory_packages_by_vendor{vendor="Matthias Klose"} 10
+linux_inventory_packages_by_vendor{vendor="RPM packaging team"} 1
+linux_inventory_packages_by_vendor{vendor="Sebastian Andrzej Siewior"} 1
+linux_inventory_packages_by_vendor{vendor="Dominique Dumont"} 1
+linux_inventory_packages_by_vendor{vendor="Debian OpenLDAP Maintainers"} 2
+linux_inventory_packages_by_vendor{vendor="Håvard F. Aasen"} 1
+linux_inventory_packages_by_vendor{vendor="Anibal Monsalve Salazar"} 2
+linux_inventory_packages_by_vendor{vendor="Debian Adduser Developers"} 1
+linux_inventory_packages_by_vendor{vendor="Sam Hartman"} 8
+linux_inventory_packages_by_vendor{vendor="Dpkg Developers"} 1
+linux_inventory_packages_by_vendor{vendor="Debian sysvinit maintainers"} 1
+linux_inventory_packages_by_arch{arch="all"} 22
+linux_inventory_packages_by_arch{arch="amd64"} 136
+linux_inventory_packages_by_group{group="libs"} 90
+linux_inventory_packages_by_group{group="shells"} 2
+linux_inventory_packages_by_group{group="oldlibs"} 1
+linux_inventory_packages_by_group{group="utils"} 18
+linux_inventory_packages_by_group{group="perl"} 1
+linux_inventory_packages_by_group{group="misc"} 3
+linux_inventory_packages_by_group{group="web"} 1
+linux_inventory_packages_by_group{group="database"} 2
+linux_inventory_packages_by_group{group="localization"} 1
+linux_inventory_packages_by_group{group="python"} 7
+linux_inventory_packages_by_group{group="net"} 3
+linux_inventory_packages_by_group{group="interpreters"} 1
+linux_inventory_packages_by_group{group="admin"} 22
+linux_inventory_packages_by_group{group="javascript"} 6
+linux_eol_product_info{product="Debian",cycle="12",installed="12",eol_date="2028-06-30",latest="12.15",status="supported"} 1
+linux_eol_supported_until{product="Debian",cycle="12"} 1845936000
+linux_eol_product_info{product="containerd",cycle="1.6",installed="1.6.20",eol_date="2025-08-23",latest="1.6.39",status="eol"} 1
+linux_eol_supported_until{product="containerd",cycle="1.6"} 1755907200
+linux_eol_product_info{product="Docker Engine",cycle="20.10",installed="20.10.24",eol_date="2023-12-10",latest="20.10.27",status="eol"} 1
+linux_eol_supported_until{product="Docker Engine",cycle="20.10"} 1702166400
+linux_eol_product_info{product="Node.js",cycle="18",installed="18.20.4",eol_date="2025-04-30",latest="18.20.8",status="eol"} 1
+linux_eol_supported_until{product="Node.js",cycle="18"} 1745971200
+linux_eol_product_info{product="OpenSSL",cycle="3.0",installed="3.0.22",eol_date="2026-09-07",latest="3.0.22",status="eol"} 1
+linux_eol_supported_until{product="OpenSSL",cycle="3.0"} 1788739200
+linux_eol_product_info{product="Python",cycle="3.11",installed="3.11.2",eol_date="2027-10-31",latest="3.11.18",status="supported"} 1
+linux_eol_supported_until{product="Python",cycle="3.11"} 1824940800
+linux_eol_product_info{product="Redis",cycle="7.0",installed="7.0.15",eol_date="2024-07-29",latest="7.0.15",status="eol"} 1
+linux_eol_supported_until{product="Redis",cycle="7.0"} 1722211200
+linux_eol_data_source{source="full_dump",file="eol-full.json"} 1
